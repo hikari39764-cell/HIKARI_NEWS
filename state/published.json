@@ -4640,6 +4640,19 @@
    "source": "はてなブログ（はてブIT人気）",
    "note": "AIで成績は上がるのに身につかない。その理由と対策を考える",
    "reminded": []
+  },
+  {
+   "id": "1e7f81c23ed3d484",
+   "url": "https://automaton-media.com/articles/interviewsjp/20261127-481245/",
+   "title": "『Slay the Spire 2』を142億回プレイしたAI「AlphaDefect」：人間と違う「リスクの取り方」から見えるバランス検証のヒント",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-11-29",
+   "slot": "learn",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "企画に活かせる視点：AIのプレイ傾向は「強すぎる選択肢」を見つける手がかりになる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -5180,6 +5193,13 @@
    "slot": "22",
    "date": "2026-11-28",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261129-learn-063643",
+   "slot": "learn",
+   "date": "2026-11-29",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -8071,6 +8091,90 @@
    "track": "planner",
    "level": "基礎",
    "q": "運営型ゲームの広告指標「CPI」が表すものは？"
+  },
+  {
+   "id": "5088f5f74a09",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードをコンパイルしたとき、(1) と (2) の行についてどうなる？"
+  },
+  {
+   "id": "d6d700278306",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "ECS（Entity Component System）の 3 つの要素の役割として、最も適切な組み合わせは？"
+  },
+  {
+   "id": "13dc79f20d5b",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "y 軸が上向きの 2D 座標系で、点 P = (1, 0) に次の変換を、書かれた順に適用する。A：「原点を中心に反時計回りに 90° 回転 → x 方向に +2 平行移動」、B："
+  },
+  {
+   "id": "394fea515336",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "ポリゴンの「バックフェイスカリング（背面カリング）」の説明として正しいのは？"
+  },
+  {
+   "id": "44a82c24c3c4",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "上のループを、data をそのまま使う場合と、事前に std::sort で昇順に並べ替えてから実行する場合で比べる。コンパイラが if を条件分岐命令のまま出力する一般的な CP"
+  },
+  {
+   "id": "e527408515dc",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "可変リフレッシュレート（VRR）のディスプレイ向けに、DXGI で「ティアリングを許可して Present する」対応を入れたい。フリップモデルのスワップチェーンを使い、ウィンドウ"
+  },
+  {
+   "id": "6971d349b0e9",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "このコンピュートシェーダーを、Count が 64 の倍数でない値（例：100）で、Dispatch(2, 1, 1) として実行する。問題点と対処として最も適切なのは？"
+  },
+  {
+   "id": "32765806d448",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "D3D12_HEAP_TYPE_UPLOAD のヒープに作るリソース（CPU が書いて GPU が読むバッファ）について、仕様上、初期リソースステートとして必須なのは？"
+  },
+  {
+   "id": "977021d26392",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "デバッガのブレークポイントで止めたあとや、重いロードの直後のフレームでは、デルタタイムが 5 秒のような極端に大きな値になることがある。そのまま物理や移動に使うと、キャラクターが壁"
+  },
+  {
+   "id": "15e07cb7e163",
+   "topic": "biz",
+   "track": "planner",
+   "level": "発展",
+   "q": "運営型ゲームの新規ユーザーを計測したところ、インストール 10,000 人 → チュートリアル開始 8,000 人 → チュートリアル完了 4,000 人 → 翌日（D1）も起動 "
+  },
+  {
+   "id": "b7f930870693",
+   "topic": "ux",
+   "track": "planner",
+   "level": "応用",
+   "q": "2D アクションの足場の端で、プレイヤーが「端から落ち始めた直後の、ほんの少し遅れたタイミング」でジャンプボタンを押しても跳べず、「押したのに反応しない」という不満が出ている。入力"
+  },
+  {
+   "id": "9fb9b95b1c26",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "発展",
+   "q": "ファンタジー RPG で「世界を滅ぼす魔王を倒す」という目的は示されているが、テストプレイヤーから「世界の危機と言われても実感がわかない」という声が多い。物語づくりの「ステークス（"
   }
  ],
  "themes": [
@@ -8137,16 +8241,20 @@
   {
    "date": "2026-11-28",
    "title": "やさしい罠"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "待ち合わせに間に合わない"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 87,
-  "mechanic": 87,
-  "theme": 87,
-  "constraint": 87,
-  "feeling": 85,
-  "prompt": 85
+  "genre": 92,
+  "mechanic": 92,
+  "theme": 92,
+  "constraint": 92,
+  "feeling": 90,
+  "prompt": 90
  },
  "last_daily_mail": "2026-11-28",
  "specials": [
