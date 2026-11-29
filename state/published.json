@@ -4903,6 +4903,19 @@
    "source": "Joshua Barretto's blog（Hacker News）",
    "note": "HNで約440pt。AI時代に「理解して進む」ことの価値を、現場の例で考える",
    "reminded": []
+  },
+  {
+   "id": "28413f0476e761a8",
+   "url": "https://automaton-media.com/articles/special-column/20261129-481548/",
+   "title": "『霜夜ゆく』に学ぶ「捨てる」設計：何を、どの順で手放すか。その選択が地上で効いてくる",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-11-30",
+   "slot": "learn",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "企画に活かせる視点：「捨てる」選択を、あとの場面で効かせる。",
+   "reminded": []
   }
  ],
  "batches": [
@@ -5478,6 +5491,13 @@
    "slot": "22",
    "date": "2026-11-29",
    "count": 4,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261130-learn-063728",
+   "slot": "learn",
+   "date": "2026-11-30",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -8516,6 +8536,90 @@
    "track": "planner",
    "level": "発展",
    "q": "ファンタジー RPG で「世界を滅ぼす魔王を倒す」という目的は示されているが、テストプレイヤーから「世界の危機と言われても実感がわかない」という声が多い。物語づくりの「ステークス（"
+  },
+  {
+   "id": "f4c5651c10e8",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "float 型の変数 f の「ビット列」を、そのまま uint32_t として取り出したい。C++20 で、標準が意図どおりの結果を保証する書き方は？"
+  },
+  {
+   "id": "8a2fa1a2ae38",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードを実行したときの説明として正しいのは？（C++17 以降、必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "54cb15da2879",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "D3D12_HEAP_TYPE_READBACK のヒープに作るバッファ（GPU が書き、CPU が読み出す用途）について、仕様上正しいのは？"
+  },
+  {
+   "id": "63e66631b480",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "フレネル反射の Schlick 近似 F = F0 + (1 − F0) × (1 − cosθ)^5 で、θ は法線と視線のなす角、F0 は垂直に見たときの反射率とする。視線が表"
+  },
+  {
+   "id": "b470d6be27ff",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "ゲームのアップデートで、セーブデータの構造体にフィールドを1つ追加した。すでに配布済みの旧バージョンのセーブも読み込めるようにするための、基本的な設計として最も適切なのは？"
+  },
+  {
+   "id": "c3148ace880c",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "オープンワールドで、ワールド原点から 100 km ほど離れた場所に行くと、カメラやオブジェクトが細かく震え、動きがカクつくようになった。座標を 32 ビット float で持って"
+  },
+  {
+   "id": "788f32e4a388",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "2D ゲームで、軸に平行な長方形（AABB）A と B が重なっているかを判定したい。正しい考え方は？"
+  },
+  {
+   "id": "4f46ad930c3d",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "2D ゲームで、小さなスプライト画像を大量に描く。画像を1枚の大きなテクスチャ（テクスチャアトラス）にまとめる、主な性能上の利点は？"
+  },
+  {
+   "id": "9beeca55c5b4",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "2D の3次ベジェ曲線があり、制御点は P0 = (0, 0)、P1 = (0, 4)、P2 = (4, 4)、P3 = (4, 0)。パラメータ t = 0.5 の点の座標は？（"
+  },
+  {
+   "id": "af2a2fb786a2",
+   "topic": "design",
+   "track": "planner",
+   "level": "基礎",
+   "q": "ゲームデザインで、プレイヤーに「短期・中期・長期」の目標を重ねて用意する主な狙いは？"
+  },
+  {
+   "id": "0c08065e94e3",
+   "topic": "level",
+   "track": "planner",
+   "level": "応用",
+   "q": "新しく作ったステージを10人にプレイテストしてもらった。設計上のクリア時間は約10分だが、平均は18分で、人によって大きくばらついた。多くの人が「どこかで長く迷った」と言っている。"
+  },
+  {
+   "id": "80abfa79a563",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "応用",
+   "q": "オープンワールドRPGで、戦闘中の敵が「見つけたぞ！」といった短い台詞（バーク）を言う。テストプレイで、同じ台詞が何度も続いて聞こえて興ざめするという意見が多かった。設計としてもっ"
   }
  ],
  "themes": [
@@ -8586,16 +8690,20 @@
   {
    "date": "2026-11-29",
    "title": "待ち合わせに間に合わない"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "残り香"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 92,
-  "mechanic": 92,
-  "theme": 92,
-  "constraint": 92,
-  "feeling": 90,
-  "prompt": 90
+  "genre": 97,
+  "mechanic": 97,
+  "theme": 97,
+  "constraint": 97,
+  "feeling": 95,
+  "prompt": 95
  },
  "last_daily_mail": "2026-11-29",
  "specials": [
