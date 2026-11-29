@@ -4851,6 +4851,58 @@
    "source": "Level Design Book",
    "note": "なぜ今でも価値があるか：どのエンジンでも通用する、レベル制作の最初の手順と目安が分かる",
    "reminded": []
+  },
+  {
+   "id": "6e610c586e583ab3",
+   "url": "https://qiita.com/Huurin21/items/907089d8d3ab50beae4c",
+   "title": "実コードが動く学習ゲームをUnityで自作。Roslynの無限ループ対策が参考になる",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-11-29",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（@Huurin21）",
+   "note": "学習ゲームの採点と、無限ループでも固まらない仕組みの作り方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "cae189c43968a150",
+   "url": "https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da",
+   "title": "古い指示書をAIは9割信じる。一文足すだけで「コードに従う率」が4%から91%に",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-11-29",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（@mizuki_wakabayashi）／論文 arXiv:2610.30571",
+   "note": "Qiitaで人気。AIに任せる時、指示書の「古さ」が最大の落とし穴になる",
+   "reminded": []
+  },
+  {
+   "id": "e920ccdbeeb2b5ed",
+   "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+   "title": "「ルールを書く」より「検証を自動化する」。AIの禁止事項はフックとリントで守らせる",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-11-29",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（@karamage）",
+   "note": "Zennで人気。AIに「守らせる」ための考え方を、失敗談から学べる",
+   "reminded": []
+  },
+  {
+   "id": "29eecc57a238cbae",
+   "url": "https://blog.jsbarretto.com/post/understanding",
+   "title": "「AIに丸投げ」の前に。理解しないまま進むと、エンジニアの力が痩せるという主張",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-11-29",
+   "slot": "22",
+   "deadline": null,
+   "source": "Joshua Barretto's blog（Hacker News）",
+   "note": "HNで約440pt。AI時代に「理解して進む」ことの価値を、現場の例で考える",
+   "reminded": []
   }
  ],
  "batches": [
@@ -5417,6 +5469,13 @@
   {
    "branch": "claude/special-20261129-special-181730",
    "slot": "special",
+   "date": "2026-11-29",
+   "count": 4,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261129-22-211401",
+   "slot": "22",
    "date": "2026-11-29",
    "count": 4,
    "status": "ok"
@@ -6473,6 +6532,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "定数データをシェーダーに渡す",
+   "date": "2026-11-29"
+  },
+  {
+   "term": "メタリック・ラフネスワークフロー",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "PBR（物理ベースレンダリング）の基本",
+   "date": "2026-11-29"
+  },
+  {
+   "term": "フレネル反射とSchlick近似",
+   "level": "発展",
+   "area": "shader",
+   "theme": "PBR（物理ベースレンダリング）の基本",
+   "date": "2026-11-29"
+  },
+  {
+   "term": "GGX法線分布関数（NDF）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "PBR（物理ベースレンダリング）の基本",
    "date": "2026-11-29"
   }
  ],
@@ -8517,7 +8597,7 @@
   "feeling": 90,
   "prompt": 90
  },
- "last_daily_mail": "2026-11-28",
+ "last_daily_mail": "2026-11-29",
  "specials": [
   {
    "date": "2026-11-16",
