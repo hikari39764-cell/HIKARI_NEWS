@@ -4734,6 +4734,123 @@
    "source": "Game*Spark（gamebusiness.jp）",
    "note": "発売後の不満をどう直したか。操作感の小さな違和感を放置しない大切さ",
    "reminded": []
+  },
+  {
+   "id": "c0b6038f078440f0",
+   "url": "https://zenn.dev/wa_rp_studio/articles/godot4-hitch-outside-headless",
+   "title": "処理落ちの原因は「計測ログ」だった。Godot 4のカクつき調査記録",
+   "category": "tech",
+   "importance": 5,
+   "date": "2026-11-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / wa_rp_studio",
+   "note": "「計測が重さの原因」だった実例。リリース前に確認したい点が分かる",
+   "reminded": []
+  },
+  {
+   "id": "ab3fc755c04a4163",
+   "url": "https://zenn.dev/logicdevsupport/articles/unity-partial-cover-visibility",
+   "title": "敵の視界判定は「見えたか」ではなく「どれだけ見えているか」で作る",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-11-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / LogicDevSupport",
+   "note": "敵AIの視界判定が自然になる考え方。コードと数値例つきで試せる",
+   "reminded": []
+  },
+  {
+   "id": "ebe56212044ae1d0",
+   "url": "https://zenn.dev/logicdevsupport/articles/unity-target-selection-hysteresis",
+   "title": "視線が「ちらつかない」ターゲット選び。マージンと保持時間の作り方",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-11-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / LogicDevSupport",
+   "note": "ロックオンや注視先の「ちらつき」を直す定石。数値の目安つき",
+   "reminded": []
+  },
+  {
+   "id": "f83b9030ef644ca0",
+   "url": "https://zenn.dev/fuyu/articles/e6d813ae36ee89",
+   "title": "木の形を保存せず「いつも同じ」に再現する。ハッシュ関数による決定論的な生成",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-11-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / fuyu",
+   "note": "シードと座標から世界を作る発想が分かる。実物を観察して規則にする手順も学べる",
+   "reminded": []
+  },
+  {
+   "id": "7a74bc9337e8563b",
+   "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+   "title": "AIの「確認」に必ず推奨を付けさせる。Claude Codeの判断を後で答え合わせする運用",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-11-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / activecore（Sei）",
+   "note": "試すなら：CLAUDE.mdに「推奨を1つ先に書く」と1行足し、1週間後に振り返る",
+   "reminded": []
+  },
+  {
+   "id": "3997487c01242104",
+   "url": "https://zenn.dev/duogamedev/articles/mixamo-blender-pixelart",
+   "title": "Mixamoの3D動作をドット絵アニメに。Blender MCPとClaudeで作る手順",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-11-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / 夫婦でゲーム開発",
+   "note": "試すなら：Mixamoの走りモーション1つで、縮小→4色化→4倍拡大まで通してみる",
+   "reminded": []
+  },
+  {
+   "id": "0c499107f78692cf",
+   "url": "https://zenn.dev/zivaengine/articles/57a824f911a7fd",
+   "title": "GodotのAIを「並列」で動かす。ZivaのParallelモードが衝突を避ける仕組み",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-11-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / Ziva（zivaengine）",
+   "note": "AIを並行させるときの「作業場所を分ける」考え方が学べる。要Proプラン",
+   "reminded": []
+  },
+  {
+   "id": "198f5e8fe383d2b1",
+   "url": "https://zenn.dev/erimgarak/articles/aaf8824ca1bd0f",
+   "title": "Unity×AIツールの地図（2026年11月）。公式CLIが1.0になり、どれを選ぶか",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-11-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / erimgarak",
+   "note": "試すなら：まず自分のUnityが6以降かを確認。Gitで戻せる状態で小さく試す",
+   "reminded": []
+  },
+  {
+   "id": "6907439db8d554cc",
+   "url": "https://book.leveldesignbook.com/process/blockout",
+   "title": "レベルデザインの第一歩は「ブロックアウト」。箱で作ってすぐ歩いて確かめる",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-11-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Level Design Book",
+   "note": "なぜ今でも価値があるか：どのエンジンでも通用する、レベル制作の最初の手順と目安が分かる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -5288,6 +5405,13 @@
    "slot": "10",
    "date": "2026-11-29",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261129-17-161628",
+   "slot": "17",
+   "date": "2026-11-29",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -6321,6 +6445,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "ビット操作とフラグ管理",
+   "date": "2026-11-29"
+  },
+  {
+   "term": "定数バッファビュー（CBV）と256バイト境界",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "定数データをシェーダーに渡す",
+   "date": "2026-11-29"
+  },
+  {
+   "term": "ルート定数",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "定数データをシェーダーに渡す",
+   "date": "2026-11-29"
+  },
+  {
+   "term": "ルートCBVとアップロードバッファのサブ割り当て",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "定数データをシェーダーに渡す",
    "date": "2026-11-29"
   }
  ],
