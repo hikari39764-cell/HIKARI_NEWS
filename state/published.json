@@ -1115,7 +1115,8 @@
    "note": "参加条件：誰でも参加可。個人・チーム・エンジン不問、期間中の新作に限る",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -3200,7 +3201,9 @@
    "deadline": "2026-12-06",
    "source": "サイバーエージェント 学生向け採用ページ",
    "note": "参加条件：2028年入社可・ゲーム開発経験あり。受講無料で交通費支給",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "5f70e6fa0463993b",
@@ -4653,6 +4656,84 @@
    "source": "AUTOMATON",
    "note": "企画に活かせる視点：AIのプレイ傾向は「強すぎる選択肢」を見つける手がかりになる",
    "reminded": []
+  },
+  {
+   "id": "71c7aad5f1d4cec4",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "title": "イラストはAIに「コード」で描かせる。SVGなら後から直せる",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-11-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "Simon Willison's Weblog",
+   "note": "素材をAIに頼むとき、画像ではなく「コード」で出させる発想が学べる",
+   "reminded": []
+  },
+  {
+   "id": "00b58e4385b88b96",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "title": "「この出力はAIの学習に使う」と伝えるとClaude Codeはどう変わるか",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-11-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "xinyadu.github.io（個人ブログ・HNで話題）",
+   "note": "AIの「手抜き疑惑」を数字でほどく。結果の読み方の練習になる",
+   "reminded": []
+  },
+  {
+   "id": "a47ff2eccf687aa7",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "title": "Hugging Faceのモデルに潜んだマルウェア。GGUFの「チャットテンプレート」が入口",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-11-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "Malspark（セキュリティ調査ブログ）",
+   "note": "ローカルLLMを試す前に。モデルのダウンロードで気をつける3つの点",
+   "reminded": []
+  },
+  {
+   "id": "3bd89446feb60c39",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003495/",
+   "title": "GPT-6.2の使用量カウントに誤り。修正後はAstraで上限に約40％早く到達",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-11-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia AI+",
+   "note": "AIの使用枠は動く。試験前・ジャム前に確認したい変更点",
+   "reminded": []
+  },
+  {
+   "id": "fd0a5eb4a8ee6257",
+   "url": "https://www.gamebusiness.jp/article/2026/11/28/28905.html",
+   "title": "『NIKKE』PCランチャー改ざん事案。ドメイン失効→CDNのスクリプト改ざん→配布までの流れ",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-11-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "Game*Spark（gamebusiness.jp）",
+   "note": "配信側にまわる学生にも関係あり。外部読み込みの管理を見直す材料に",
+   "reminded": []
+  },
+  {
+   "id": "fdff1b3d2cc46383",
+   "url": "https://www.gamebusiness.jp/article/2026/11/29/28909.html",
+   "title": "『トルネコの大冒険』リマスター、発売後の更新で操作感を改善。スクエニ「想定を上回る販売」",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-11-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "Game*Spark（gamebusiness.jp）",
+   "note": "発売後の不満をどう直したか。操作感の小さな違和感を放置しない大切さ",
+   "reminded": []
   }
  ],
  "batches": [
@@ -5200,6 +5281,13 @@
    "slot": "learn",
    "date": "2026-11-29",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261129-10-091512",
+   "slot": "10",
+   "date": "2026-11-29",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -6213,6 +6301,27 @@
    "area": "shader",
    "theme": "構造化バッファ（StructuredBuffer系）",
    "date": "2026-11-28"
+  },
+  {
+   "term": "ビットフラグ（enum class とビット演算）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "ビット操作とフラグ管理",
+   "date": "2026-11-29"
+  },
+  {
+   "term": "std::bit_cast（ビット列の型変換）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "ビット操作とフラグ管理",
+   "date": "2026-11-29"
+  },
+  {
+   "term": "std::countr_zero で立っているビットだけを列挙する",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "ビット操作とフラグ管理",
+   "date": "2026-11-29"
   }
  ],
  "quiz": [
