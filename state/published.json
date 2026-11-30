@@ -4985,6 +4985,110 @@
    "source": "4Gamer（Access Accepted第880回）／GDC",
    "note": "レイオフ、AI、エンジンの勢力図。進路を考える前に数字で現実を押さえる",
    "reminded": []
+  },
+  {
+   "id": "056aa1e544361d54",
+   "url": "https://zenn.dev/shige7000/articles/70f7ee2cd59c6c",
+   "title": "敵AIに「最後に見えた場所」を覚えさせる。UEで追跡と捜索を分ける設計",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-11-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / 長洲港町電気工事",
+   "note": "学べること：追う対象と探す座標を分けるだけで、見失った敵の挙動が自然になる",
+   "reminded": []
+  },
+  {
+   "id": "d54d077bff30a604",
+   "url": "https://zenn.dev/logicdevsupport/articles/unity-predictive-aim-lead",
+   "title": "動く相手の「少し先」を狙う。弾が当たる点を2次方程式で求めるUnity実装",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-11-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / logicdevsupport",
+   "note": "学べること：「少し先を狙う」を式とデバッグ表示で作る。弾の速さが決まっていれば当てられる",
+   "reminded": []
+  },
+  {
+   "id": "ca1b1a8f2c1145ed",
+   "url": "https://zenn.dev/hssolution/articles/6b6974208d53e6",
+   "title": "タイル更新を「256パターンの早見表」にする。Godot製採掘ゲームの高速化",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-11-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / hssolution",
+   "note": "学べること：入力が有限なら「先に表にして引く」。条件外は元の処理に戻す安全設計も参考に",
+   "reminded": []
+  },
+  {
+   "id": "acd1f0fce7c09432",
+   "url": "https://cgworld.jp/flashnews/01-202611-HT-SDF.html",
+   "title": "トゥーン顔の影を8枚のマスクから作る。顔影SDFツールで分かる仕組み",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-11-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "CGWORLD",
+   "note": "学べること：顔の影をマスク8枚＋SDFで制御する、トゥーン表現の制作フロー",
+   "reminded": []
+  },
+  {
+   "id": "1f24d896cd7c47c3",
+   "url": "https://zenn.dev/nexta_/articles/3ed734d642d1a7",
+   "title": "AIの長い回答が「分からない」のは長さのせいじゃない。原因分類と、効いた直し方",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-11-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / Nexta Tech Blog（bik）",
+   "note": "試すならこうする：自分で直した例を見せ、「どこが違う？」と聞いて、1行だけルール化する",
+   "reminded": []
+  },
+  {
+   "id": "5d53151ef8848193",
+   "url": "https://qiita.com/nuco_d/items/281e0383bf23d851890d",
+   "title": "肥大したCLAUDE.mdを259行から25行へ。「毎回読む」と「必要なときだけ読む」の分け方",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-11-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita / nuco_d",
+   "note": "試すならこうする：消せる行に印→置き場所を仕分け→/context allで前後を比べる",
+   "reminded": []
+  },
+  {
+   "id": "6fe60ac990e7d0a0",
+   "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
+   "title": "新しい現場の「予習」をAIで。理解のすり合わせに時間を使うオンボーディング術",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-11-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn / DRESS CODE TECH BLOG",
+   "note": "試すならこうする：参加前にAIで用語集と関係図を作り、予想を書いて質問に変える",
+   "reminded": []
+  },
+  {
+   "id": "d31ec3be62fe7d61",
+   "url": "https://gameaccessibilityguidelines.com/",
+   "title": "遊べない人を減らす実践リスト『Game Accessibility Guidelines』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-11-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "Game Accessibility Guidelines",
+   "note": "なぜ今でも価値があるか：作る前から使えるチェックリスト。基本編だけで設計が変わる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -5574,6 +5678,13 @@
    "slot": "10",
    "date": "2026-11-30",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261130-17-161654",
+   "slot": "17",
+   "date": "2026-11-30",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -6670,6 +6781,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "ヘッダと翻訳単位：ODRとビルド時間",
+   "date": "2026-11-30"
+  },
+  {
+   "term": "ビデオメモリの予算",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "GPUメモリの予算管理（レジデンシー）",
+   "date": "2026-11-30"
+  },
+  {
+   "term": "予算変更の通知",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "GPUメモリの予算管理（レジデンシー）",
+   "date": "2026-11-30"
+  },
+  {
+   "term": "レジデンシー優先度",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "GPUメモリの予算管理（レジデンシー）",
    "date": "2026-11-30"
   }
  ],
