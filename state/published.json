@@ -5180,6 +5180,32 @@
    "source": "任天堂 新卒採用サイト",
    "note": "対象は理工系の在学生／セミナーは選考に影響せず／1月分は1/19正午までに予約",
    "reminded": []
+  },
+  {
+   "id": "bc8c8cf542a2fd23",
+   "url": "https://80.lv/articles/creating-snow-deformation-system-for-large-terrains-in-godot/",
+   "title": "Godot製『Frost Kin』の雪表現：1枚の「足跡マップ」を地形・3D雪・移動速度で共有する設計",
+   "category": "programmer",
+   "importance": 4,
+   "date": "2026-12-01",
+   "slot": "learn",
+   "deadline": null,
+   "source": "80 Level（『Frost Kin』開発者の解説）",
+   "note": "足跡マップ1枚を全システムで共有する発想と、最悪60msを削った4つの手",
+   "reminded": []
+  },
+  {
+   "id": "4c7c4ddf43be3012",
+   "url": "https://automaton-media.com/articles/newsjp/20261130-481699/",
+   "title": "『No Asteroids』はなぜ伸びたか：「500万m³・90日・酸素」だけで成り立つ採掘インクリメンタルの設計",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-01",
+   "slot": "learn",
+   "deadline": null,
+   "source": "AUTOMATON（Steamストアページも確認）",
+   "note": "「1つの数字＋期限＋消耗する資源」で成り立つ小さなゲームの作り方を読む",
+   "reminded": []
   }
  ],
  "batches": [
@@ -5790,6 +5816,13 @@
    "slot": "22",
    "date": "2026-11-30",
    "count": 7,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261201-learn-064044",
+   "slot": "learn",
+   "date": "2026-12-01",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -8975,6 +9008,90 @@
    "track": "planner",
    "level": "応用",
    "q": "オープンワールドRPGで、戦闘中の敵が「見つけたぞ！」といった短い台詞（バーク）を言う。テストプレイで、同じ台詞が何度も続いて聞こえて興ざめするという意見が多かった。設計としてもっ"
+  },
+  {
+   "id": "3b2de46159d8",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "std::string_view（C++17）について正しい説明は？"
+  },
+  {
+   "id": "505410eab98f",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "DirectX 12 で、使い回しているコマンドリストを ID3D12GraphicsCommandList::Reset で再び記録できる状態にした。描画コマンドを記録する前の、"
+  },
+  {
+   "id": "c8585103ee66",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "DirectX 12 アプリが、ビデオメモリ（VRAM）について「OS がこのプロセスに割り当てている使用量の目安（Budget）」と「現在の使用量（CurrentUsage）」を"
+  },
+  {
+   "id": "434e95c9a7eb",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のピクセルシェーダーは、1回の描画の中に複数のマテリアルの三角形が混ざっていて、同じウェーブ内のピクセルが互いに違う matID を持つことがある。Shader Model 5."
+  },
+  {
+   "id": "7507f732c5c1",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "アーキタイプ型の ECS（同じコンポーネント構成のエンティティを、同じチャンクという連続したメモリ領域にまとめて持つ方式。Unity の Entities など）で、実行中に既存の"
+  },
+  {
+   "id": "e3b6538276bf",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "X 軸が画面の右向き、Y 軸が上向きの 3D 座標系で、正の Z 軸が「画面の奥（見ている人から遠ざかる向き）」を向くのは、左手座標系と右手座標系のどちら？ また、Direct3D"
+  },
+  {
+   "id": "ecad5af3a518",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "2 つの単位クォータニオン q0、q1（内積は正で、2 つの姿勢はある程度離れている）を補間する。(A) slerp と、(B) 線形補間してから正規化する nlerp（norma"
+  },
+  {
+   "id": "dc4b113edd31",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "100 フレームを測定したところ、平均フレームタイムは 11 ms（約 91 fps）と良好だった。それなのに、プレイヤーからは「ときどき一瞬止まる」という報告が多い。フレームごと"
+  },
+  {
+   "id": "c6590e547216",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次の行列転置は、N が大きいと遅い。主な理由と、定番の改善として正しいのは？"
+  },
+  {
+   "id": "51aeb6abf8ee",
+   "topic": "level",
+   "track": "planner",
+   "level": "発展",
+   "q": "探索型のダンジョンの分かれ道で、片方の先が行き止まりになっている。プレイテストでは「行き止まりは時間の無駄で、ハズレを引いた気分になる」という声が多かった。レベルデザインの対応とし"
+  },
+  {
+   "id": "d44c2eed4ca1",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "基礎",
+   "q": "ゲームの冒頭を、いきなり大規模な戦闘の真っただ中から始め、「なぜこうなったのか」という事情は、プレイが進んでから少しずつ明かしていく。物語づくりで、この手法を何という？"
+  },
+  {
+   "id": "8917f9938e1c",
+   "topic": "biz",
+   "track": "planner",
+   "level": "基礎",
+   "q": "ある月の初めに 1,000 人いたアクティブユーザーのうち、その月の終わりまでに 250 人が遊ばなくなった（月中に増えた新規ユーザーは数えない）。この月の「月次チャーン率（離脱率"
   }
  ],
  "themes": [
@@ -9049,16 +9166,20 @@
   {
    "date": "2026-11-30",
    "title": "残り香"
+  },
+  {
+   "date": "2026-12-01",
+   "title": "足あとだけが残る"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 97,
-  "mechanic": 97,
-  "theme": 97,
-  "constraint": 97,
-  "feeling": 95,
-  "prompt": 95
+  "genre": 102,
+  "mechanic": 102,
+  "theme": 102,
+  "constraint": 102,
+  "feeling": 100,
+  "prompt": 100
  },
  "last_daily_mail": "2026-11-30",
  "specials": [
