@@ -1083,7 +1083,8 @@
    "note": "参加条件：日本の学生（18歳以上・最大20名のチーム可）。企画書で応募",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -1099,7 +1100,8 @@
    "note": "参加条件：全国の学生（個人または2〜4名）。未発売のオリジナル作品に限る",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -4078,7 +4080,8 @@
    "source": "公募ガイド（主催：カプコン）",
    "note": "対象：国内の学生／個人〜20名／エントリー後に企画書を提出",
    "reminded": [
-    3
+    3,
+    0
    ]
   },
   {
@@ -4093,7 +4096,8 @@
    "source": "サイバーエージェント 採用情報（公式）",
    "note": "対象：28卒ビジネスコース／大阪で対面のみ／11/30 12:00までに応募",
    "reminded": [
-    3
+    3,
+    0
    ]
   },
   {
@@ -4916,6 +4920,71 @@
    "source": "AUTOMATON",
    "note": "企画に活かせる視点：「捨てる」選択を、あとの場面で効かせる。",
    "reminded": []
+  },
+  {
+   "id": "b670605e30b72fe7",
+   "url": "https://www.gamebusiness.jp/article/2026/11/27/28890.html",
+   "title": "UnrealをAIに操作させる検証：シーケンサー3本の生成が約18分→約11分に",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-11-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "GameBusiness.jp（Unreal Fest Tokyo 2026 講演レポート）",
+   "note": "AIにエディターを任せたら何が効いて何が失敗したか、数字つきで分かる",
+   "reminded": []
+  },
+  {
+   "id": "755b4c0f23b28e29",
+   "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/",
+   "title": "プログラミングの楽しみは失われた？ AI時代に求められる6つの役割",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-11-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "キーマンズネット（ITmedia）／Qiita Conference 2026 Autumn",
+   "note": "ジュニア採用27%→9%の現実と、残る6つの役割を数字で知る",
+   "reminded": []
+  },
+  {
+   "id": "1fb03e3763e43ede",
+   "url": "https://gigazine.net/news/20261130-openai-cost-control-mode/",
+   "title": "OpenAIの新モデルは「考える量」が減った？ 外部分析が示す推論トークンの低下",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-11-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "GIGAZINE（元分析：Bottomless）",
+   "note": "新しい版が賢いとは限らない。数字でモデルを見る目を養う",
+   "reminded": []
+  },
+  {
+   "id": "bc605e29139f104b",
+   "url": "https://www.gamebusiness.jp/article/2026/11/27/28893.html",
+   "title": "アクションゲームの「手触り」を作る設計：ヒットストップ、入力、カメラの具体策",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-11-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "GameBusiness.jp（Unreal Fest Tokyo 2026 講演レポート）",
+   "note": "気持ちいい操作は数字で作れる。今日の試作に足せる調整が見つかる",
+   "reminded": []
+  },
+  {
+   "id": "7b43dbd4e3a5a579",
+   "url": "https://www.4gamer.net/games/036/G003691/20261127056/",
+   "title": "GDC最新調査：開発者の3人に1人がレイオフ経験、生成AI利用は40%、Godotは増加",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-11-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（Access Accepted第880回）／GDC",
+   "note": "レイオフ、AI、エンジンの勢力図。進路を考える前に数字で現実を押さえる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -5498,6 +5567,13 @@
    "slot": "learn",
    "date": "2026-11-30",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261130-10-091531",
+   "slot": "10",
+   "date": "2026-11-30",
+   "count": 5,
    "status": "ok"
   }
  ],
@@ -6574,6 +6650,27 @@
    "area": "shader",
    "theme": "PBR（物理ベースレンダリング）の基本",
    "date": "2026-11-29"
+  },
+  {
+   "term": "ODR（One Definition Rule）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "ヘッダと翻訳単位：ODRとビルド時間",
+   "date": "2026-11-30"
+  },
+  {
+   "term": "inline変数（C++17）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "ヘッダと翻訳単位：ODRとビルド時間",
+   "date": "2026-11-30"
+  },
+  {
+   "term": "extern template（明示的インスタンス化宣言）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "ヘッダと翻訳単位：ODRとビルド時間",
+   "date": "2026-11-30"
   }
  ],
  "quiz": [
