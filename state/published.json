@@ -5507,6 +5507,19 @@
    "source": "AUTOMATON",
    "note": "無料で触れる国産C++エンジンの条件と公開日が分かる。エンジン比較の題材にも",
    "reminded": []
+  },
+  {
+   "id": "17b8966b4e2bd4f4",
+   "url": "https://www.gamedeveloper.com/programming/behind-dromed-and-shocked-the-tools-that-made-thief-and-system-shock",
+   "title": "『Thief』『System Shock』のエディター DromEd／ShockEd：デザイナーの道具とシステムはどう作られたか",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-02",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Game Developer",
+   "note": "デザイナーの道具が、ゲームの設計そのものだった",
+   "reminded": []
   }
  ],
  "batches": [
@@ -6152,6 +6165,13 @@
    "slot": "22",
    "date": "2026-12-01",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261202-learn-063655",
+   "slot": "learn",
+   "date": "2026-12-02",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -9484,6 +9504,90 @@
    "track": "planner",
    "level": "基礎",
    "q": "ある月の初めに 1,000 人いたアクティブユーザーのうち、その月の終わりまでに 250 人が遊ばなくなった（月中に増えた新規ユーザーは数えない）。この月の「月次チャーン率（離脱率"
+  },
+  {
+   "id": "ee1b897affd9",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードをコンパイルしたとき、どうなる？"
+  },
+  {
+   "id": "db1d5f7cd298",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "毎フレーム呼ばれる関数が、近くにいる敵を集めるために、関数の中で std::vector<Enemy*> を作って push_back し、関数の終わりで破棄している。メモリ確保の"
+  },
+  {
+   "id": "3cba2590bf39",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードについて正しい説明は？"
+  },
+  {
+   "id": "db9cd208c300",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "描画の直前に、ルートシグネチャのディスクリプタテーブルへ SRV を割り当てたい。ID3D12GraphicsCommandList::SetGraphicsRootDescrip"
+  },
+  {
+   "id": "8ac480c3e868",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "フリップモデルのスワップチェーン（DXGI_SWAP_EFFECT_FLIP_DISCARD）を使うゲームで、4x MSAA を使いたい。方法として正しいのは？"
+  },
+  {
+   "id": "bfecb8a651ce",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の cbuffer が使う領域は、16 バイトのレジスタ単位で数えると何レジスタ分になる？（HLSL の標準のパッキング規則どおりとする）"
+  },
+  {
+   "id": "a649d04cb18f",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "HLSL の smoothstep(a, b, x) の説明として正しいのは？（a < b とする）"
+  },
+  {
+   "id": "d5b107e219ac",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "DX12 のゲームで、シーン切り替えで不要になったテクスチャを、直前のフレームで描画に使ったあとすぐに Release() して破棄している。ごくまれに描画が崩れたり、デバイスが落"
+  },
+  {
+   "id": "91e3cc4b58a3",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "カメラのワールド行列 W（カメラ自身の位置と向きを、ワールド空間に置く変換）が分かっている。ワールド座標の点をカメラ空間に変換する「ビュー行列」として正しいのは？"
+  },
+  {
+   "id": "c56c2a3f7129",
+   "topic": "ux",
+   "track": "planner",
+   "level": "基礎",
+   "q": "ゲームの HUD で、HP バーと HP の数値、スタミナバー、ミニマップ、所持金が同じ間隔でばらばらに並んでいて、どれが関係する情報なのか分かりにくい。関連する情報同士を近くにま"
+  },
+  {
+   "id": "fb830a54d2f3",
+   "topic": "design",
+   "track": "planner",
+   "level": "基礎",
+   "q": "リチャード・バートルが、MUD（文字ベースのオンラインゲーム）の観察から提案した、プレイヤーの 4 タイプの分類がある。「マップの隅々まで歩き回り、隠し要素やシステムの仕組みを見つ"
+  },
+  {
+   "id": "5447248c4704",
+   "topic": "biz",
+   "track": "planner",
+   "level": "応用",
+   "q": "ショップ画面の新デザイン B が購入率を上げるかを A/B テストで確かめている。予定の期間は 14 日間だが、担当者は毎日結果を確認し、「有意差あり（p < 0.05）」と出た "
   }
  ],
  "themes": [
@@ -9562,16 +9666,20 @@
   {
    "date": "2026-12-01",
    "title": "足あとだけが残る"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "静かな合図"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 102,
-  "mechanic": 102,
-  "theme": 102,
-  "constraint": 102,
-  "feeling": 100,
-  "prompt": 100
+  "genre": 107,
+  "mechanic": 107,
+  "theme": 107,
+  "constraint": 107,
+  "feeling": 105,
+  "prompt": 105
  },
  "last_daily_mail": "2026-12-01",
  "specials": [
