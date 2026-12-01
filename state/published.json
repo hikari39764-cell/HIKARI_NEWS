@@ -5325,6 +5325,110 @@
    "source": "4Gamer（インタビュー）",
    "note": "リアル→アニメ調への手直しと、容量を抑える工夫。シェーダーに興味があるなら必読",
    "reminded": []
+  },
+  {
+   "id": "e126d81ebc344cab",
+   "url": "https://gpfault.net/posts/roughness.html",
+   "title": "PBRの「ラフネス」の正体。GGXのαは「楕円体の縦横比」で、スライダー値は2乗されている",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "gpfault.net",
+   "note": "「ラフネス0.5」が何を意味するのかを、図形の形で理解できる",
+   "reminded": []
+  },
+  {
+   "id": "3d1139b148e4b9ce",
+   "url": "https://real-mrbeam.github.io/2026/11/25/Preemptive-UDIM-Atlases.html",
+   "title": "UE5のNaniteで「マテリアル数」が描画の重さになる。UDIMアトラスで草木をまとめた実例",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "開発者ブログ（Trollheim: Gnomes）",
+   "note": "Naniteで「ポリゴンは自由でもマテリアル数は自由ではない」理由と対処",
+   "reminded": []
+  },
+  {
+   "id": "82f75e90b920fbbf",
+   "url": "https://cgworld.jp/regular/202611-ueui-04.html",
+   "title": "UEのUI制作入門：ボタンのホバー・クリックをBlueprintで実装する手順",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "CGWORLD",
+   "note": "ホバー・クリックの反応を付ける手順を、そのまま手を動かして試せる",
+   "reminded": []
+  },
+  {
+   "id": "af51a34358172439",
+   "url": "https://gpuopen.com/learn/amd-rt-mlas-vulkan/",
+   "title": "レイトレの加速構造を「入れ子」にする。AMDのRT-MLASでメモリが約13分の1に",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "AMD GPUOpen",
+   "note": "BLAS／TLASの「次の一手」と、そのトレードオフを数字で見られる",
+   "reminded": []
+  },
+  {
+   "id": "cb17c71ec60425a0",
+   "url": "https://developers.gmo.jp/technology/87631/",
+   "title": "レビューで同じ指摘を繰り返すなら、Linterを自作する。AI時代のルール置き場の決め方",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "GMOインターネットグループ 開発者ブログ",
+   "note": "試すなら：AIに2回以上直させた指摘を、1つだけ検査ルールにしてみる",
+   "reminded": []
+  },
+  {
+   "id": "4e15eb520b569c38",
+   "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+   "title": "AIが画面を見てテストする時代のE2E。「自然言語」と「決め打ち操作」を混ぜて書く",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn",
+   "note": "試すなら：AIに任せる操作と、固定する操作を分けて書いてみる",
+   "reminded": []
+  },
+  {
+   "id": "571f3e23ed3cf0a6",
+   "url": "https://tech.mirrativ.stream/entry/2026/12/01/110310",
+   "title": "AIに「推測で埋めさせない」テスト設計。ミラティブのQA基盤が決めた4つのルール",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "Mirrativ Tech Blog",
+   "note": "試すなら：AIには「推測で埋めず、質問として出して」と指示する",
+   "reminded": []
+  },
+  {
+   "id": "fd3089c41fb73ae1",
+   "url": "https://gameprogrammingpatterns.com/component.html",
+   "title": "巨大なキャラクタークラスを分ける。『Game Programming Patterns』のComponentの章",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "Game Programming Patterns（Robert Nystrom）",
+   "note": "UnityやGodotの設計が、なぜ「部品の組み合わせ」なのかが分かる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -5949,6 +6053,13 @@
    "slot": "10",
    "date": "2026-12-01",
    "count": 9,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261201-17-161445",
+   "slot": "17",
+   "date": "2026-12-01",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -7108,6 +7219,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "戻り値とコピーエリジョン",
+   "date": "2026-12-01"
+  },
+  {
+   "term": "BC1（ブロック圧縮の基本）",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "テクスチャ圧縮（BCn）",
+   "date": "2026-12-01"
+  },
+  {
+   "term": "BC5（2チャンネル圧縮と法線マップ）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "テクスチャ圧縮（BCn）",
+   "date": "2026-12-01"
+  },
+  {
+   "term": "圧縮ミップの仮想サイズと物理サイズ",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "テクスチャ圧縮（BCn）",
    "date": "2026-12-01"
   }
  ],
