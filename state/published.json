@@ -3246,7 +3246,8 @@
    "note": "参加条件：個人・チーム可、エンジン自由。コードを公開して作る",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -4112,7 +4113,8 @@
    "source": "リクナビ（掲載企業：バンダイナムコエンターテインメント）",
    "note": "対象：28卒（文理不問）／オンライン・先着／12/4開催",
    "reminded": [
-    7
+    7,
+    3
    ]
   },
   {
@@ -5206,6 +5208,123 @@
    "source": "AUTOMATON（Steamストアページも確認）",
    "note": "「1つの数字＋期限＋消耗する資源」で成り立つ小さなゲームの作り方を読む",
    "reminded": []
+  },
+  {
+   "id": "1ce9d49b2793cc51",
+   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "title": "同じLLMでも「ハーネス」次第で別物に。コーディングエージェントの中身を図解で読む",
+   "category": "ai",
+   "importance": 5,
+   "date": "2026-12-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "Maarten Grootendorst（Newsletter）／HNで話題",
+   "note": "Claude Codeなどの「中身」が分かる。長い作業でAIが迷子になる理由も見える",
+   "reminded": []
+  },
+  {
+   "id": "bfe2889e22dfdeff",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "title": "AIエージェントに任せられるかは「テストの速さ」で決まる。Antigravity責任者の指摘",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "Google ブログ（Antigravity責任者インタビュー）",
+   "note": "AIに任せるなら先に整えるのは「テスト」。今日の個人開発にも効く話",
+   "reminded": []
+  },
+  {
+   "id": "e093bb0035b60f22",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "title": "オープンモデルは最先端に2〜5か月差。Hugging Face「State of Open Source 2026秋」の数字",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "Hugging Face ブログ",
+   "note": "「ローカルAIは今どこまで来た？」を数字で把握できる、年次レポート",
+   "reminded": []
+  },
+  {
+   "id": "4dbb5820bd85079e",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "title": "Ai2の完全オープンな小型モデル「Olmicro」。275M〜2.7Bで、長文でもメモリを抑える構造",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "Ai2（Hugging Face ブログ）",
+   "note": "学習データまで公開。長い文脈でメモリが増えにくい仕組みを学べる",
+   "reminded": []
+  },
+  {
+   "id": "0e3bf56e0ae9b22b",
+   "url": "https://cirg.org/statements/1/",
+   "title": "AnthropicがAIで見つけた格子暗号への量子攻撃。暗号研究者グループの評価は「現行標準はまだ安全」",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "CIRG（Cryptography Incident Review Group）",
+   "note": "「AIが暗号を破った？」の噂を、研究者の評価で冷静に読み解く",
+   "reminded": []
+  },
+  {
+   "id": "c0b59fa867a5b315",
+   "url": "https://automaton-media.com/articles/newsjp/20261201-481806/",
+   "title": "Valveが2027年2月の「Steam Nextフェス」を開催中止。審査の遅れと参加数の急増が理由",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON（Valveの発表を報道）",
+   "note": "体験版でウィッシュリストを集める計画なら要確認。次の機会は2027年6月",
+   "reminded": []
+  },
+  {
+   "id": "952c36f10a295536",
+   "url": "https://togetter.com/li/2776972",
+   "title": "『GTA6』は「両手が塞がっている」ときの動きまで違う？ 生活描写の細かさがXで話題",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "細部の積み重ねが「生活がある」を作る。持ち物で動きが変わる設計に注目",
+   "reminded": []
+  },
+  {
+   "id": "4579a5e04b21565e",
+   "url": "https://gamemakers.jp/article/2026_11_30_152308/",
+   "title": "世界4億超のニンテンドーアカウント、基盤を止めずに作り直した方法",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "ゲームメーカーズ（YAPC::Tokyo 2026 の発表を報道）",
+   "note": "ゲームを支える裏側の開発。止めずに作り直すための3ステップが具体的",
+   "reminded": []
+  },
+  {
+   "id": "fb1e6b354f4d1f33",
+   "url": "https://www.4gamer.net/games/857/G085718/20261110032/",
+   "title": "『モンギル』のアニメ調表現：物理ベースの見た目を、顔・輪郭・反射の手直しで寄せていく",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（インタビュー）",
+   "note": "リアル→アニメ調への手直しと、容量を抑える工夫。シェーダーに興味があるなら必読",
+   "reminded": []
   }
  ],
  "batches": [
@@ -5823,6 +5942,13 @@
    "slot": "learn",
    "date": "2026-12-01",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261201-10-091542",
+   "slot": "10",
+   "date": "2026-12-01",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -6962,6 +7088,27 @@
    "area": "shader",
    "theme": "ビット操作とGPUの乱数",
    "date": "2026-11-30"
+  },
+  {
+   "term": "戻り値最適化（RVO）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "戻り値とコピーエリジョン",
+   "date": "2026-12-01"
+  },
+  {
+   "term": "NRVOと return std::move の落とし穴",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "戻り値とコピーエリジョン",
+   "date": "2026-12-01"
+  },
+  {
+   "term": "コピー・ムーブ不可の型を値で返す",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "戻り値とコピーエリジョン",
+   "date": "2026-12-01"
   }
  ],
  "quiz": [
