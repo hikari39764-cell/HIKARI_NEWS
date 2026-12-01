@@ -5429,6 +5429,84 @@
    "source": "Game Programming Patterns（Robert Nystrom）",
    "note": "UnityやGodotの設計が、なぜ「部品の組み合わせ」なのかが分かる",
    "reminded": []
+  },
+  {
+   "id": "6d9cd56ea41dcaa6",
+   "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
+   "title": "ローグライクをVimの中に作る。シード固定・リプレイ保存・Botでの難易度調整の実例",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-01",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn / Shougo",
+   "note": "シード固定とBot試遊で、ランダム生成ゲームを「測れる」ようにする作り方が学べる",
+   "reminded": []
+  },
+  {
+   "id": "0440e59a06e8f8a2",
+   "url": "https://zenn.dev/abist_inno/articles/f37b3e90678e05",
+   "title": "3D Gaussian Splattingの学習を中身から理解する。Rust×wgpuで作った実装の解説",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-01",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn / Abist Innovation Center",
+   "note": "写真から3Dを「学習して作る」仕組みを、コード付きで一歩ずつ追える",
+   "reminded": []
+  },
+  {
+   "id": "b637414e4d186240",
+   "url": "https://tech.iimon.co.jp/entry/2026/12/01",
+   "title": "正確すぎて正しくない。完璧なSFCエミュレーターが作れない本当の理由",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-01",
+   "slot": "22",
+   "deadline": null,
+   "source": "iimon TECH BLOG（はてブで話題）",
+   "note": "「精度を上げるほど正しくなる」とは限らない理由が、ゲーム機の仕組みから分かる",
+   "reminded": []
+  },
+  {
+   "id": "6b53cb21eb03de14",
+   "url": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+   "title": "「C++はライブラリ環境で後れをとっている」。HNで議論になったBoost関係者の主張",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-01",
+   "slot": "22",
+   "deadline": null,
+   "source": "Vinnie Falco（Hacker News）",
+   "note": "C++を学ぶ前に知りたい「言語より周辺環境が壁になる」という論点が分かる",
+   "reminded": []
+  },
+  {
+   "id": "cf0ee519750a53ee",
+   "url": "https://togetter.com/li/2777046",
+   "title": "「AIが答えを出す時代に何を評価されるか」。東大の数学者の投稿とXの反応",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-01",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "AI時代に問われる「自分の言葉で説明する力」を、制作や就活に引き寄せて考えられる",
+   "reminded": []
+  },
+  {
+   "id": "e3e38beec157307f",
+   "url": "https://automaton-media.com/articles/newsjp/20261201-481976/",
+   "title": "国産ゲームエンジン「OROCHI5」のWindows開発環境が無料に。12月15日に公開予定",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-01",
+   "slot": "22",
+   "deadline": "2026-12-15",
+   "source": "AUTOMATON",
+   "note": "無料で触れる国産C++エンジンの条件と公開日が分かる。エンジン比較の題材にも",
+   "reminded": []
   }
  ],
  "batches": [
@@ -6067,6 +6145,13 @@
    "slot": "special",
    "date": "2026-12-01",
    "count": 4,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261201-22-211443",
+   "slot": "22",
+   "date": "2026-12-01",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -7247,6 +7332,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "テクスチャ圧縮（BCn）",
+   "date": "2026-12-01"
+  },
+  {
+   "term": "テクスチャ配列",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "テクスチャ配列とキューブマップ",
+   "date": "2026-12-01"
+  },
+  {
+   "term": "キューブマップ",
+   "level": "発展",
+   "area": "shader",
+   "theme": "テクスチャ配列とキューブマップ",
+   "date": "2026-12-01"
+  },
+  {
+   "term": "SampleGrad（勾配を指定した読み出し）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "テクスチャ配列とキューブマップ",
    "date": "2026-12-01"
   }
  ],
@@ -9467,7 +9573,7 @@
   "feeling": 100,
   "prompt": 100
  },
- "last_daily_mail": "2026-11-30",
+ "last_daily_mail": "2026-12-01",
  "specials": [
   {
    "date": "2026-11-16",
