@@ -5520,6 +5520,110 @@
    "source": "Game Developer",
    "note": "デザイナーの道具が、ゲームの設計そのものだった",
    "reminded": []
+  },
+  {
+   "id": "a20805e4e2a8c492",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "title": "Claudeのキャッシュは5分で切れる。休憩のたびに請求の約23%が「作り直し」に消える分析",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-02",
+   "slot": "10",
+   "deadline": null,
+   "source": "Requesty（Hacker News 318pt）",
+   "note": "離席のあとだけ高くなる理由と、すぐ試せる節約策が数字で分かる",
+   "reminded": []
+  },
+  {
+   "id": "e34c82620f855410",
+   "url": "https://gigazine.net/news/20261201-aa-3d-explorer/",
+   "title": "AIに同じ指示で3Dゲームを作らせ、そのまま遊んで比べる「AA-3D Explorer」",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-02",
+   "slot": "10",
+   "deadline": null,
+   "source": "GIGAZINE（元はArtificial Analysis）",
+   "note": "AIが作った3Dゲームをその場で遊んで、出来の差を体感できる",
+   "reminded": []
+  },
+  {
+   "id": "cebc6b377b93e05e",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003614/",
+   "title": "AIエージェントの暴走を「外から」止める。AWS Greenlightが使う数理論理のルール検証",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-02",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia NEWS",
+   "note": "AIに任せる範囲を「仕組みで」決める発想は、自作ツールにもそのまま使える",
+   "reminded": []
+  },
+  {
+   "id": "ced071965c2ec024",
+   "url": "https://weights-as-code.pages.dev/",
+   "title": "LLMが「重みをコードで書いた」言語モデル。統計表を作る圧縮器でperplexity 46.4",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-02",
+   "slot": "10",
+   "deadline": null,
+   "source": "weights-as-code（Hacker News 528pt）",
+   "note": "「重みは学習するもの」という常識を疑う、変わり種だが読み応えのある研究",
+   "reminded": []
+  },
+  {
+   "id": "5f8894e6a08141fd",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
+   "title": "CursorがGrok Buildに改称。数十〜数百のエージェントを並べて動かす新設計",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-02",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia AI+",
+   "note": "いつものエディタが変わる。並列エージェント時代の使い方を先取りできる",
+   "reminded": []
+  },
+  {
+   "id": "4f999294bc9e2f1b",
+   "url": "https://www.4gamer.net/games/991/G999104/20261201022/",
+   "title": "パブリッシャー契約は「分配率」より「何をしてくれるか」。弁護士が語る契約書の見方",
+   "category": "industry",
+   "importance": 5,
+   "date": "2026-12-02",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（IDC2026講演レポート）",
+   "note": "出す前に知っておけば防げる契約トラブルを、具体例で学べる",
+   "reminded": []
+  },
+  {
+   "id": "36fa4e47dd7c54eb",
+   "url": "https://www.4gamer.net/games/817/G081722/20261127029/",
+   "title": "UE5製『NTE』の夜景と天候を軽く美しくする工夫。GPU時間約40%減とモバイル対応の裏側",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-02",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（UnrealFestTokyo2026）",
+   "note": "夜景と天候を軽くする工夫を、UE5の実戦事例で学べる",
+   "reminded": []
+  },
+  {
+   "id": "cfb6ce44db96b5f8",
+   "url": "https://www.4gamer.net/games/029/G102993/20261124015/",
+   "title": "プレイテスト数万人の『Guns and Dragons』。キャラと武器を分けた設計と、マルチ調整の勘所",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-02",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（インタビュー）",
+   "note": "ソロと協力の難度をそろえる調整手順が、数字つきで分かる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -6172,6 +6276,13 @@
    "slot": "learn",
    "date": "2026-12-02",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261202-10-091617",
+   "slot": "10",
+   "date": "2026-12-02",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -7374,6 +7485,27 @@
    "area": "shader",
    "theme": "テクスチャ配列とキューブマップ",
    "date": "2026-12-01"
+  },
+  {
+   "term": "steady_clock（単調増加するクロック）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "時間の扱い（std::chrono）",
+   "date": "2026-12-02"
+  },
+  {
+   "term": "duration と float への変換",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "時間の扱い（std::chrono）",
+   "date": "2026-12-02"
+  },
+  {
+   "term": "sleep_until とchronoリテラルによるフレーム待機",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "時間の扱い（std::chrono）",
+   "date": "2026-12-02"
   }
  ],
  "quiz": [
