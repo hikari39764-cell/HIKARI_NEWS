@@ -5806,6 +5806,32 @@
    "source": "Zenn（トレンド）／Hacobell Developers",
    "note": "リプレイやアンドゥを作りたい人へ。「状態」より「操作」を持つ設計の利点と代償",
    "reminded": []
+  },
+  {
+   "id": "e6d3b411c377aaba",
+   "url": "https://developer.microsoft.com/en-us/games/articles/2026/11/great-games-that-load-faster-with-advanced-shader-delivery/",
+   "title": "Xbox の Advanced Shader Delivery がセルフサービス化：シェーダーのコンパイルを「配信前」に済ませる",
+   "category": "programmer",
+   "importance": 4,
+   "date": "2026-12-03",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Microsoft Xbox Developer Blog",
+   "note": "プログラマーとして押さえたい点：シェーダー待ちを「配信側」で解決する流れ",
+   "reminded": []
+  },
+  {
+   "id": "69319dd64800b722",
+   "url": "https://arxiv.org/abs/2611.33106",
+   "title": "チェスAIに「持ち時間」を見せたら、焦ってミスするようになった：人間らしいCPUの作り方",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-03",
+   "slot": "learn",
+   "deadline": null,
+   "source": "arXiv（Dziwniel & Lu）／AUTOMATON",
+   "note": "企画に活かせる視点：CPU は「強く」より「人間らしく間違える」設計に",
+   "reminded": []
   }
  ],
  "batches": [
@@ -6486,6 +6512,13 @@
    "slot": "22",
    "date": "2026-12-02",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261203-learn-063727",
+   "slot": "learn",
+   "date": "2026-12-03",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -9965,6 +9998,90 @@
    "track": "planner",
    "level": "応用",
    "q": "ショップ画面の新デザイン B が購入率を上げるかを A/B テストで確かめている。予定の期間は 14 日間だが、担当者は毎日結果を確認し、「有意差あり（p < 0.05）」と出た "
+  },
+  {
+   "id": "dea89675fb4b",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "C++11 の enum class（スコープ付き列挙型）が、従来の enum と違う点として正しいのは？"
+  },
+  {
+   "id": "762cfcb226fa",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードで ms.count() の値は？"
+  },
+  {
+   "id": "6ebf96d1a5f1",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードの説明として正しいのは？"
+  },
+  {
+   "id": "a92f08b4afd5",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "DirectX 12 のコピー用コマンドリスト（D3D12_COMMAND_LIST_TYPE_COPY）に記録できる操作として正しいのは？"
+  },
+  {
+   "id": "53e3182b9f65",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "ID3D12PipelineLibrary の主な用途として正しいのは？"
+  },
+  {
+   "id": "d26a0bbc7b16",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の HLSL コードで、float3(a, b, c) の値はどれ？"
+  },
+  {
+   "id": "fc2164212e36",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "敵 AI をビヘイビアツリーで作っている。「攻撃できるなら攻撃、無理なら接近、それも無理なら待機」と、優先順位の高い行動から順に試し、最初に成功したものだけを実行したい。ルート付近"
+  },
+  {
+   "id": "af9c371a082a",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "斜面があり、その単位法線は n = (0.6, 0.8)。キャラクターが速度 v = (0, −5) で斜面に押しつけられている。斜面に沿って滑る速度（v から法線方向の成分を取り"
+  },
+  {
+   "id": "3c0b2570f603",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "DX12 で、ある描画パスの「GPU 上での処理時間」を測りたい。方法として最も適切なのは？"
+  },
+  {
+   "id": "7b886c394b2a",
+   "topic": "level",
+   "track": "planner",
+   "level": "発展",
+   "q": "任天堂のレベルデザインで知られる、「起承転結」にならったステージ構成（導入→発展→転→結）で、「転」にあたるものとして最も適切なのは？"
+  },
+  {
+   "id": "1d3d155cc4f4",
+   "topic": "ux",
+   "track": "planner",
+   "level": "発展",
+   "q": "ゲームの字幕やメニューの文字（標準的な大きさ）を、背景と見分けやすくしたい。WCAG 2.2 の達成基準 1.4.3（レベル AA）が、通常サイズの文字に求める最低限のコントラスト"
+  },
+  {
+   "id": "264b383102b6",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "応用",
+   "q": "慎重で心配性な主人公の性格を、説明の台詞に頼らず、プレイヤーに印象づけたい。物語づくりの手法「フォイル（foil）」を使うなら、最も適切なのは？"
   }
  ],
  "themes": [
@@ -10047,16 +10164,20 @@
   {
    "date": "2026-12-02",
    "title": "静かな合図"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "ちいさな停電"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 107,
-  "mechanic": 107,
-  "theme": 107,
-  "constraint": 107,
-  "feeling": 105,
-  "prompt": 105
+  "genre": 112,
+  "mechanic": 112,
+  "theme": 112,
+  "constraint": 112,
+  "feeling": 110,
+  "prompt": 110
  },
  "last_daily_mail": "2026-12-02",
  "specials": [
