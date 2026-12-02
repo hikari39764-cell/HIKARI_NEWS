@@ -5624,6 +5624,123 @@
    "source": "4Gamer（インタビュー）",
    "note": "ソロと協力の難度をそろえる調整手順が、数字つきで分かる",
    "reminded": []
+  },
+  {
+   "id": "25eb87581f724168",
+   "url": "https://80.lv/articles/how-to-create-hologram-effects-in-unity-urp-with-shader-graph/",
+   "title": "Shader Graphでシーン全体にホログラム風の見た目をかける。URPのフルスクリーン手法",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "80.lv（Kaz Chang）",
+   "note": "UVの作り直しから輪郭・ドット・線まで、シェーダーで「見た目の層」を重ねる発想が学べる",
+   "reminded": []
+  },
+  {
+   "id": "789c9e628168659c",
+   "url": "https://80.lv/articles/dragon-s-dogma-2-devs-on-switch-2-optimization-and-expanding-the-world-for-dark-arisen/",
+   "title": "『ドラゴンズドグマ 2』のCPU負荷は「小さな最適化の積み重ね」で下げた。Switch 2移植の考え方も",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "80.lv（Capcom開発者インタビュー）",
+   "note": "「CPUが軽くなるとGPUが詰まる」。最適化が1か所で終わらない理由が分かる",
+   "reminded": []
+  },
+  {
+   "id": "dde8cc6659da9645",
+   "url": "https://github.com/anael-seghezzi/Maratis-Tiny-C-library/wiki/Roberts-quasirandom-sequences-in-fixed-point",
+   "title": "点を均等にばらまく「Rシーケンス」を整数演算で。floatだと50万回で崩れる理由と直し方",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "Maratis Tiny C library（Wiki）",
+   "note": "「足すだけで偏りなく並ぶ」。精度劣化を整数のオーバーフローで避ける発想",
+   "reminded": []
+  },
+  {
+   "id": "d08d9291e47b715d",
+   "url": "https://godotengine.org/article/godot-apple-vision-pro/",
+   "title": "Godot 4.8でApple Vision Proに対応。没入型ゲームとボリューム表示、入力の選び方",
+   "category": "tech",
+   "importance": 2,
+   "date": "2026-12-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "Godot Engine公式ブログ",
+   "note": "Godot 4.8の新対応。没入型とボリュームの違い、入力方式の選び方が一枚で分かる",
+   "reminded": []
+  },
+  {
+   "id": "79b1dcfac2352813",
+   "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+   "title": "Claude Codeに「キーワード→ファイルパス表」を渡すと、探す時間が約25秒→約8秒に",
+   "category": "ai_howto",
+   "importance": 5,
+   "date": "2026-12-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（Happy Elements）",
+   "note": "試すならこうする：AIが迷った機能を3つ選び、対応表を作って「探す時間」を測る",
+   "reminded": []
+  },
+  {
+   "id": "222a8ca4cd6930d1",
+   "url": "https://qiita.com/TaichiYamasaki/items/9226c32f8877616722e7",
+   "title": "CLAUDE.mdは「令和のExcelマクロ」。同じルールを複数の場所に書くと何が起きるか、170回の実験",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@TaichiYamasaki）",
+   "note": "試すならこうする：同じルールが2か所以上にないか検索し、1か所に統一する",
+   "reminded": []
+  },
+  {
+   "id": "3e49df3686a3469b",
+   "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261202",
+   "title": "AI同士をつないで分かった、人が黙ってやっていた「影響範囲で絞る」判断。食べログQAの検証",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "食べログ Tech Blog",
+   "note": "試すならこうする：AIの指摘を却下したら、その理由を一文メモして次回の指示に足す",
+   "reminded": []
+  },
+  {
+   "id": "52b9a0d1e202e783",
+   "url": "https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8",
+   "title": "AIの出力を読まずに承認していた自分に気づいた。1年分のチャットログから作った7つの歯止め",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（和田 健太郎）",
+   "note": "試すならこうする：AIに渡す前に「触る範囲」と「完了条件」を2行で書く",
+   "reminded": []
+  },
+  {
+   "id": "f6b81be9d33e56ca",
+   "url": "https://www.red3d.com/cwr/steer/gdc99/",
+   "title": "キャラが「生き物らしく」動く基本。Reynoldsの『Steering Behaviors』（1999）",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "Craig W. Reynolds（red3d.com）",
+   "note": "数十年たっても敵AIの基礎。まずSeekとArrivalだけ実装すれば動きが変わる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -6283,6 +6400,13 @@
    "slot": "10",
    "date": "2026-12-02",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261202-17-161621",
+   "slot": "17",
+   "date": "2026-12-02",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -7505,6 +7629,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "時間の扱い（std::chrono）",
+   "date": "2026-12-02"
+  },
+  {
+   "term": "カリングモードと表裏判定",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "ラスタライザーステート（面の向きと深度の扱い）",
+   "date": "2026-12-02"
+  },
+  {
+   "term": "深度バイアス",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "ラスタライザーステート（面の向きと深度の扱い）",
+   "date": "2026-12-02"
+  },
+  {
+   "term": "保守的ラスタライゼーション",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "ラスタライザーステート（面の向きと深度の扱い）",
    "date": "2026-12-02"
   }
  ],
