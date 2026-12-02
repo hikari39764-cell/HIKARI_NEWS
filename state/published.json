@@ -5741,6 +5741,71 @@
    "source": "Craig W. Reynolds（red3d.com）",
    "note": "数十年たっても敵AIの基礎。まずSeekとArrivalだけ実装すれば動きが変わる",
    "reminded": []
+  },
+  {
+   "id": "66f019ea2c0d4673",
+   "url": "https://qiita.com/rpiuser1923/items/03f55c2e850999d06230",
+   "title": "文化祭の入場システムが開始3分前にダウン。原因は「空」と「未定義」の取り違え",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-02",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（人気記事）",
+   "note": "学生が実際に体験した本番トラブル。「空」と「未定義」の違いは自作ゲームでも踏みやすい",
+   "reminded": []
+  },
+  {
+   "id": "d66befc74f51e577",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599/",
+   "title": "AIが書いた脆弱性パッチ、約4回に3回は欠陥あり。もっともらしい誤案で成功率が7%に",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-02",
+   "slot": "22",
+   "deadline": null,
+   "source": "ITmedia（はてブ人気）／1Password Off-by-1 Labs の論文",
+   "note": "AIにバグ修正を頼むときの「渡し方」と「確かめ方」が数字で分かる",
+   "reminded": []
+  },
+  {
+   "id": "927d25c9bec775af",
+   "url": "https://togetter.com/li/2776191",
+   "title": "価格.comが960万行をAIで作り直す。X上で「要求仕様は？」と懸念が集まった理由",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-02",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）／カカクコムの公開資料への反応",
+   "note": "大規模AI開発で何が問われているか。「正解の定義」はゲーム制作でも先に決めたい",
+   "reminded": []
+  },
+  {
+   "id": "4f6cf397732271c3",
+   "url": "https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html",
+   "title": "「動く」と「面白い」は別。ゲーム開発者が1年かけて作ったAIエージェント体制の変遷",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-02",
+   "slot": "22",
+   "deadline": null,
+   "source": "Hacker News（59pt）／RJ Corwin のブログ",
+   "note": "「完了判定は別セッション」「手触りはスライダーで人が決める」が、自作にもすぐ使える",
+   "reminded": []
+  },
+  {
+   "id": "0e6b547264c03d3c",
+   "url": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
+   "title": "「今の値」だけ持つか、「操作」を記録するか。履歴が大事なデータの設計の分かれ目",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-02",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（トレンド）／Hacobell Developers",
+   "note": "リプレイやアンドゥを作りたい人へ。「状態」より「操作」を持つ設計の利点と代償",
+   "reminded": []
   }
  ],
  "batches": [
@@ -6414,6 +6479,13 @@
    "slot": "special",
    "date": "2026-12-02",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261202-22-211500",
+   "slot": "22",
+   "date": "2026-12-02",
+   "count": 5,
    "status": "ok"
   }
  ],
@@ -7657,6 +7729,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "ラスタライザーステート（面の向きと深度の扱い）",
+   "date": "2026-12-02"
+  },
+  {
+   "term": "[unroll]（ループ展開）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "ループの制御",
+   "date": "2026-12-02"
+  },
+  {
+   "term": "[loop]（フロー制御で回す）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "ループの制御",
+   "date": "2026-12-02"
+  },
+  {
+   "term": "[allow_uav_condition]",
+   "level": "応用",
+   "area": "shader",
+   "theme": "ループの制御",
    "date": "2026-12-02"
   }
  ],
@@ -9965,7 +10058,7 @@
   "feeling": 105,
   "prompt": 105
  },
- "last_daily_mail": "2026-12-01",
+ "last_daily_mail": "2026-12-02",
  "specials": [
   {
    "date": "2026-11-16",
