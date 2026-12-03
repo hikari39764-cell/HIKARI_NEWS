@@ -6132,6 +6132,19 @@
    "source": "AUTOMATON（南洋理工大学の研究を報道）",
    "note": "学べること：ゲームAIの現在地と限界。失敗例まで公開されている点が、コミュニティでも注目",
    "reminded": []
+  },
+  {
+   "id": "0f8a692ac7a60e48",
+   "url": "https://unity.com/blog/greak-2-unity-solo-local-online-co-op",
+   "title": "『Greak 2』の協力プレイ設計：「プレイヤー2人」ではなく「キャラクター2人」で作り、ソロ・ローカル・オンラインを一本化する",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-04",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "企画に活かせる視点：協力プレイは「枠」でなく「キャラ」から考える",
+   "reminded": []
   }
  ],
  "batches": [
@@ -6847,6 +6860,13 @@
    "slot": "22",
    "date": "2026-12-03",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261204-learn-063629",
+   "slot": "learn",
+   "date": "2026-12-04",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -10473,6 +10493,90 @@
    "track": "planner",
    "level": "応用",
    "q": "慎重で心配性な主人公の性格を、説明の台詞に頼らず、プレイヤーに印象づけたい。物語づくりの手法「フォイル（foil）」を使うなら、最も適切なのは？"
+  },
+  {
+   "id": "ddd979df7705",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードをコンパイルしたとき、(1) と (2) の行についてどうなる？"
+  },
+  {
+   "id": "b34ab4f367a9",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "頂点バッファ用のバッファを D3D12_RESOURCE_STATE_COMMON の状態で作成した。1本のコマンドリストの中で、(1) CopyBufferRegion でこのバ"
+  },
+  {
+   "id": "cd0490ac9c70",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "D3D12_RESOURCE_FLAG_ALLOW_SIMULTANEOUS_ACCESS を付けずに作った 2D テクスチャが、D3D12_RESOURCE_STATE_COMM"
+  },
+  {
+   "id": "6e4221e707d7",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次の HLSL コードで、t の値は？"
+  },
+  {
+   "id": "1137417a5ddb",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "GGX（Trowbridge–Reitz）の法線分布関数 D を計算する次のコードで、アーティスト向けのラフネス 0.5 を2乗して α として渡している。ハーフベクトルが法線と一"
+  },
+  {
+   "id": "62fc922db07a",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "三人称視点のゲームで、カメラがプレイヤーを追従している。ゲームループの更新を「カメラの更新 → プレイヤーの移動」の順で処理していると、何が起こりやすい？"
+  },
+  {
+   "id": "8f7a90ec8750",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "ロールバック方式のネットコード（予測して先へ進み、あとで正しい入力が届いたら過去の tick へ戻って再計算する）で、攻撃判定を処理する tick の関数の中から、直接「爆発エフェ"
+  },
+  {
+   "id": "59f8cbd61d2a",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "行ベクトルの規約（v' = v × M）で、ワールド行列を W = S × R × T（拡大縮小 → 回転 → 平行移動の順に適用）と作った。ワールド座標の点をモデル空間へ戻す逆行"
+  },
+  {
+   "id": "08832bc653e7",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "多くのオブジェクトを描画するとき、描画リストを「同じマテリアル（シェーダーやテクスチャの組み合わせ）ごと」に並べ替えてから描くことがある。この並べ替えの主な狙いとして、最も適切なの"
+  },
+  {
+   "id": "a603a4f8f340",
+   "topic": "design",
+   "track": "planner",
+   "level": "応用",
+   "q": "RPG で、必要経験値を「Lv1→2 は 100、それ以降は前のレベルの 1.2 倍」という指数的な曲線にした。敵1体から得られる経験値が常に 50 だとすると、Lv10→11 に"
+  },
+  {
+   "id": "9efe6a7d4109",
+   "topic": "ux",
+   "track": "planner",
+   "level": "応用",
+   "q": "ボタンを押し続ける「ホールド」操作が多いアクションゲームで、手や指に負担を感じるプレイヤーの声が多く寄せられた。アクセシビリティの観点で、最も効果的な対応は？"
+  },
+  {
+   "id": "545e5e74b033",
+   "topic": "level",
+   "track": "planner",
+   "level": "応用",
+   "q": "探索型のダンジョンで、プレイヤーが一方通行の扉やはしごを通ると、ダンジョンの入口付近のセーブ地点に戻れる「ループバック（近道）」を、あえて奥のほうに置く。この設計の主な狙いとして最"
   }
  ],
  "themes": [
@@ -10559,16 +10663,20 @@
   {
    "date": "2026-12-03",
    "title": "ちいさな停電"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "つないだ手を離すまで"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 112,
-  "mechanic": 112,
-  "theme": 112,
-  "constraint": 112,
-  "feeling": 110,
-  "prompt": 110
+  "genre": 117,
+  "mechanic": 117,
+  "theme": 117,
+  "constraint": 117,
+  "feeling": 115,
+  "prompt": 115
  },
  "last_daily_mail": "2026-12-03",
  "specials": [
