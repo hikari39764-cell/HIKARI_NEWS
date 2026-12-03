@@ -5924,6 +5924,110 @@
    "source": "4Gamer.net",
    "note": "初めての公開先を「1か所に頼らない」理由が分かる",
    "reminded": []
+  },
+  {
+   "id": "e6fde327a6213ee7",
+   "url": "https://developers.cyberagent.co.jp/blog/archives/67318/",
+   "title": "CyberAgent製「Unityパフォーマンスチューニング ティップス 2026」が無料公開、症状から逆引きできる21章",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-03",
+   "slot": "17",
+   "deadline": null,
+   "source": "CyberAgent Developers Blog",
+   "note": "「ゲームが重い」を症状から切り分けて直す手順が学べる、無料の1冊",
+   "reminded": []
+  },
+  {
+   "id": "ad72485d7f1d313f",
+   "url": "https://zenn.dev/romgameclient/articles/93a823e34b5118",
+   "title": "キャラを粒に分解して別の場所で再集合させる。URPで作る「スクリーンスペース・ディゾルブ」の設計",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-03",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（サムザップ Advent Calendar 2026）",
+   "note": "粒子の数をCPUに戻さず描く、GPU完結の演出設計が学べる",
+   "reminded": []
+  },
+  {
+   "id": "17404337f5162714",
+   "url": "https://80.lv/articles/breakdown-stylized-high-speed-car-chase-with-yma-painterly-shaders/",
+   "title": "ペイント調の3Dカーチェイスの作り方。モーションブラーを「2系統」に分けると筆跡が残る",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-03",
+   "slot": "17",
+   "deadline": null,
+   "source": "80 Level",
+   "note": "「ブラーで絵が死ぬ」問題を、2系統に分けて解く発想が学べる",
+   "reminded": []
+  },
+  {
+   "id": "6ca9e24aa4fb1579",
+   "url": "https://qiita.com/Katsu30/items/0ce8587aa2702bc49747",
+   "title": "AIに丸ごと任せる「作戦書」方式。人が判断するのは承認の1回だけにした実装委任スキル",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-03",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "試すなら、まず「入力と期待値が書ける小さな関数」から再検証を回そう",
+   "reminded": []
+  },
+  {
+   "id": "5124a3a671b1ade4",
+   "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+   "title": "GameMakerがGodotのAI方針を採用。OSSに貢献するとき「AIで書いてよい範囲」はここまで",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-03",
+   "slot": "17",
+   "deadline": null,
+   "source": "GameMaker 公式ブログ",
+   "note": "OSSにPRを出す前に知りたい、「AIで書いてよい範囲」の公式な線引き",
+   "reminded": []
+  },
+  {
+   "id": "c60ae6a774fd13d1",
+   "url": "https://tech.smarthr.jp/entry/2026/12/02/170145",
+   "title": "AI駆動開発で1か月でベロシティ5倍。SmartHRのチームが「人の手渡し」を消していった順番",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-03",
+   "slot": "17",
+   "deadline": null,
+   "source": "SmartHR Tech Blog",
+   "note": "試すなら、AIに任せた後に「何で止まったか」を毎回メモすることから",
+   "reminded": []
+  },
+  {
+   "id": "3882126ae87ed991",
+   "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
+   "title": "LLMアプリの評価でやりがちな7つの失敗。「LLM-as-a-Judge」を人間の目で確かめる理由",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-03",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（AI Shift）",
+   "note": "試すなら、自分の目で20個読んでからAIに採点させ、ズレを見る",
+   "reminded": []
+  },
+  {
+   "id": "91a5bfeb1303c239",
+   "url": "https://www.gamedeveloper.com/design/the-chemistry-of-game-design",
+   "title": "ゲームデザインを「錬金術」から「化学」へ。Daniel Cookの『The Chemistry of Game Design』",
+   "category": "classic",
+   "importance": 3,
+   "date": "2026-12-03",
+   "slot": "17",
+   "deadline": null,
+   "source": "Game Developer（Gamasutra） / Lostgarden",
+   "note": "なぜ今でも価値があるか：プレイヤーが飽きる場所を、図で診断できる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -6618,6 +6722,13 @@
    "slot": "10",
    "date": "2026-12-03",
    "count": 7,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261203-17-161736",
+   "slot": "17",
+   "date": "2026-12-03",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -7903,6 +8014,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "型特性とコンパイル時検査",
+   "date": "2026-12-03"
+  },
+  {
+   "term": "マルチサンプルのレンダーターゲットとクオリティレベル",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "MSAA（マルチサンプルアンチエイリアシング）",
+   "date": "2026-12-03"
+  },
+  {
+   "term": "ResolveSubresource（MSAAのリゾルブ）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "MSAA（マルチサンプルアンチエイリアシング）",
+   "date": "2026-12-03"
+  },
+  {
+   "term": "プログラマブルなサンプル位置",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "MSAA（マルチサンプルアンチエイリアシング）",
    "date": "2026-12-03"
   }
  ],
