@@ -6028,6 +6028,110 @@
    "source": "Game Developer（Gamasutra） / Lostgarden",
    "note": "なぜ今でも価値があるか：プレイヤーが飽きる場所を、図で診断できる",
    "reminded": []
+  },
+  {
+   "id": "54213ccc640e0a91",
+   "url": "https://job.rikunabi.com/job_descriptions/caab1639378bd93d/",
+   "title": "ゲームプランナーの仕事がわかるオンライン講座。28卒向け、選考なしの先着で12/17締切",
+   "category": "chance",
+   "importance": 2,
+   "date": "2026-12-03",
+   "slot": "22",
+   "deadline": "2026-12-17",
+   "source": "リクナビ（株式会社サクセス）",
+   "note": "対象：28卒プランナー志望／条件：選考なし・先着／応募：リクナビから12/17まで",
+   "reminded": []
+  },
+  {
+   "id": "af16da05df6513e1",
+   "url": "https://job.rikunabi.com/job_descriptions/52c295d34708c7a9/",
+   "title": "ゲームプログラマーの「開発の裏側」を聞くオンライン講座。28卒向け、12/17締切",
+   "category": "chance",
+   "importance": 2,
+   "date": "2026-12-03",
+   "slot": "22",
+   "deadline": "2026-12-17",
+   "source": "リクナビ（株式会社サクセス）",
+   "note": "対象：28卒プログラマー志望（理系歓迎）／条件：選考なし・先着／応募：リクナビから12/17まで",
+   "reminded": []
+  },
+  {
+   "id": "e3c4b4dd171cec02",
+   "url": "https://creator.game.cyberagent.co.jp/archives/11957",
+   "title": "アークシステムワークスのトゥーンシェーダー担当が登壇。CyberAgentの3D勉強会が12/17に渋谷で",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-03",
+   "slot": "22",
+   "deadline": "2026-12-16",
+   "source": "CyberAgent ゲーム・エンタメ事業部 クリエイターサイト",
+   "note": "対象：クリエイター（学生可否は要確認）／条件：交流目的で参加／応募：フォームから12/16 18:00まで",
+   "reminded": []
+  },
+  {
+   "id": "bc75901504e64b43",
+   "url": "https://togetter.com/li/2778030",
+   "title": "「じゃんけんグリコ」はゲームバランスが悪い？ Xの議論に見る、歩数差が生む駆け引き",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-03",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "学べること：弱い選択肢に「役割」を与えるバランスの考え方。コミュニティでは擁護と批判が拮抗",
+   "reminded": []
+  },
+  {
+   "id": "e3caadd54a7bb63f",
+   "url": "https://zenn.dev/takashicompany/articles/kb-advent-calender-2026",
+   "title": "いいね2000件の「自作キーボードビルダー」開発秘話。リアルさより「テンポ」を選んだ設計",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-03",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn / takashicompany",
+   "note": "学べること：リアルさより「伝わる演出」と「テンポ」を選ぶ設計。AI出力を削って仕上げる工夫",
+   "reminded": []
+  },
+  {
+   "id": "c29a00aead8d757b",
+   "url": "https://automaton-media.com/articles/newsjp/20261203-482522/",
+   "title": "Steamの審査遅れで露出が激減、初動売上は想定の約3割。『Food Devils』開発者の公開書簡",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-03",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（X上の公開書簡を報道）",
+   "note": "学べること：公開日の決め方とSteam審査の注意点。コミュニティでは開発者側の主張として注目",
+   "reminded": []
+  },
+  {
+   "id": "1f0f3b64da379efc",
+   "url": "https://agilejourney.uzabase.com/entry/2026/12/03/103000",
+   "title": "JR東日本アプリが「全部盛り」をやめた理由。機能を削る判断と、内製チームの作り方",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-03",
+   "slot": "22",
+   "deadline": null,
+   "source": "Agile Journey（はてブ IT 人気）",
+   "note": "学べること：機能を「削る」判断の基準と、チームでの決め方。はてブでも関心を集めている",
+   "reminded": []
+  },
+  {
+   "id": "91821dd436fed1e0",
+   "url": "https://automaton-media.com/articles/newsjp/20261203-482459/",
+   "title": "『サイバーパンク2077』を約24時間でクリアする汎用ゲームAI「Lumine 2」。得意と失敗の両方が公開された",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-03",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（南洋理工大学の研究を報道）",
+   "note": "学べること：ゲームAIの現在地と限界。失敗例まで公開されている点が、コミュニティでも注目",
+   "reminded": []
   }
  ],
  "batches": [
@@ -6736,6 +6840,13 @@
    "slot": "special",
    "date": "2026-12-03",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261203-22-211836",
+   "slot": "22",
+   "date": "2026-12-03",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -8042,6 +8153,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "MSAA（マルチサンプルアンチエイリアシング）",
+   "date": "2026-12-03"
+  },
+  {
+   "term": "BLENDINDICES / BLENDWEIGHT セマンティクス",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "スキニング（頂点ブレンド）",
+   "date": "2026-12-03"
+  },
+  {
+   "term": "ボーン行列パレットによる頂点ブレンド",
+   "level": "発展",
+   "area": "shader",
+   "theme": "スキニング（頂点ブレンド）",
+   "date": "2026-12-03"
+  },
+  {
+   "term": "法線のスキニングと再正規化",
+   "level": "応用",
+   "area": "shader",
+   "theme": "スキニング（頂点ブレンド）",
    "date": "2026-12-03"
   }
  ],
@@ -10438,7 +10570,7 @@
   "feeling": 110,
   "prompt": 110
  },
- "last_daily_mail": "2026-12-02",
+ "last_daily_mail": "2026-12-03",
  "specials": [
   {
    "date": "2026-11-16",
