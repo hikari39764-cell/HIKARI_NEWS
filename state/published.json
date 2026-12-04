@@ -6354,6 +6354,71 @@
    "source": "Inigo Quilez（iquilezles.org）",
    "note": "今も使える理由：式と用途と対話グラフが1ページに揃っている",
    "reminded": []
+  },
+  {
+   "id": "39fc356a5d935f32",
+   "url": "https://qiita.com/a_solstice/items/f412795a9826a64bf671",
+   "title": "新人がAI無しで1か月。「動くコード」と「説明できるコード」は別物だった",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-04",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（人気記事）",
+   "note": "AIに頼る前に身につけたい「原因を切り分ける力」の鍛え方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "31294d3d1345b2a1",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "title": "AIで「分かった気」になる負債。専門知識が抜け落ちる仕組みと、返し方",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-04",
+   "slot": "22",
+   "deadline": null,
+   "source": "Noema Magazine（Hacker Newsで話題）",
+   "note": "AIを使うほど自分の理解が空洞になる？ 学生こそ読んでおきたい警告",
+   "reminded": []
+  },
+  {
+   "id": "053b457579c6707b",
+   "url": "https://qiita.com/mountainQ/items/2735412b6d45f6bee2c6",
+   "title": "運用10年目のゲームQA。AIには「ルール作り」だけをさせ、適用はツールに任せた",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-04",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（GREE Quality Control Advent Calendar）",
+   "note": "AIは「ルール作り」、実行は固定コード。ゲーム現場の分担の仕方が学べる",
+   "reminded": []
+  },
+  {
+   "id": "5875d06d73a42256",
+   "url": "https://automaton-media.com/articles/newsjp/20261204-482680/",
+   "title": "11月のSteam新作、約8割が同接10人未満。供給過多の数字と、そこから見える現実",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-04",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（Alinea Analytics調査／はてブ）",
+   "note": "作るだけでは届かない時代。公開前に考えておきたい「見つけてもらう」現実",
+   "reminded": []
+  },
+  {
+   "id": "6adc200fb4c45f2a",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "title": "AIで5か月作ってみた元Apple社員の記録。ハードな判断が残り、足場は不要になる",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-04",
+   "slot": "22",
+   "deadline": null,
+   "source": "DrawSolve ブログ（Hacker Newsで話題）",
+   "note": "「AIで作る」の現実。足場が不要になる速さと、残る難しい判断が分かる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -7095,6 +7160,13 @@
   {
    "branch": "claude/special-20261204-special-181535",
    "slot": "special",
+   "date": "2026-12-04",
+   "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261204-22-211544",
+   "slot": "22",
    "date": "2026-12-04",
    "count": 5,
    "status": "ok"
@@ -8466,6 +8538,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "可変レートシェーディング（VRS）",
+   "date": "2026-12-04"
+  },
+  {
+   "term": "sin で頂点を揺らす",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "頂点シェーダーでの頂点変形",
+   "date": "2026-12-04"
+  },
+  {
+   "term": "cross と normalize で作るビルボード",
+   "level": "発展",
+   "area": "shader",
+   "theme": "頂点シェーダーでの頂点変形",
+   "date": "2026-12-04"
+  },
+  {
+   "term": "変形後の法線の作り直し",
+   "level": "応用",
+   "area": "shader",
+   "theme": "頂点シェーダーでの頂点変形",
    "date": "2026-12-04"
   }
  ],
@@ -10950,7 +11043,7 @@
   "feeling": 115,
   "prompt": 115
  },
- "last_daily_mail": "2026-12-03",
+ "last_daily_mail": "2026-12-04",
  "specials": [
   {
    "date": "2026-11-16",
