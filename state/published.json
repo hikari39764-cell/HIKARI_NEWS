@@ -6263,6 +6263,97 @@
    "source": "4Gamer.net",
    "note": "学生作品を消さずに残す仕組み。卒業制作の「その後」を考えるヒント",
    "reminded": []
+  },
+  {
+   "id": "a72b161a3dbf17f0",
+   "url": "https://80.lv/articles/how-ubisoft-rebuilt-rayman-legends-in-3d-with-over-7-000-handcrafted-animations/",
+   "title": "『レイマン レジェンド』を3D化。奥行きを足しても「ジャンプが読める」ようにする工夫",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-04",
+   "slot": "17",
+   "deadline": null,
+   "source": "80 Level",
+   "note": "見た目を変えても「遊べる」を保つ、判断の順番が分かる",
+   "reminded": []
+  },
+  {
+   "id": "82f0082f14984882",
+   "url": "https://godotengine.org/article/godot-foundation-receives-donation-of-console-porting-technology-from-w4-games/",
+   "title": "Godotにコンソール移植技術が寄贈。2027年にPS5・Xbox向けの無料ツールへ",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-04",
+   "slot": "17",
+   "deadline": null,
+   "source": "Godot Engine 公式",
+   "note": "Godotで作ったゲームを家庭用機に出す道筋が、公式に見えてきた",
+   "reminded": []
+  },
+  {
+   "id": "d843a77b29050900",
+   "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
+   "title": "AIエージェントを並列に走らせる12時間実験。素の/swarmは65.8点、手順を足すと81.0点",
+   "category": "ai_howto",
+   "importance": 5,
+   "date": "2026-12-04",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（Google Cloud Japan 公式）",
+   "note": "試すならこうする：まず2体で「実装」と「レビュー専任」を分ける",
+   "reminded": []
+  },
+  {
+   "id": "31290f98c73471a4",
+   "url": "https://qiita.com/mitsuakiejima/items/33b482d0e3fad8fae759",
+   "title": "AIに任せた長い処理の「終わった」をどう知るか。完了マーカーと監視役の設計",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-04",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "試すならこうする：スクリプトの最後に完了ファイルを書く1行を足す",
+   "reminded": []
+  },
+  {
+   "id": "efb06ddacb072f78",
+   "url": "https://game.watch.impress.co.jp/docs/kikaku/2161881.html",
+   "title": "『VIVANT』の爆発・炎はAIで作った。「AIはガチャ」でも使いこなす、静止画→動画の2段階",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-04",
+   "slot": "17",
+   "deadline": null,
+   "source": "GAME Watch（Googleイベント取材）",
+   "note": "試すならこうする：静止画を作ってから動かす2段階で素材を作る",
+   "reminded": []
+  },
+  {
+   "id": "40fe8373dd1b8bb3",
+   "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261204",
+   "title": "AIに「作業の工場」を建てる。手戻りを記録して、ルールに変えていく開発の進め方",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-04",
+   "slot": "17",
+   "deadline": null,
+   "source": "Tabelog Tech Blog",
+   "note": "試すならこうする：不具合のたびに「次を防ぐ1行ルール」を残す",
+   "reminded": []
+  },
+  {
+   "id": "ea2e3d22bbe51b1f",
+   "url": "https://iquilezles.org/articles/functions/",
+   "title": "シェーダーの手触りを決める小道具集。Inigo Quilezの『Useful little functions』",
+   "category": "classic",
+   "importance": 5,
+   "date": "2026-12-04",
+   "slot": "17",
+   "deadline": null,
+   "source": "Inigo Quilez（iquilezles.org）",
+   "note": "今も使える理由：式と用途と対話グラフが1ページに揃っている",
+   "reminded": []
   }
  ],
  "batches": [
@@ -6992,6 +7083,13 @@
    "slot": "10",
    "date": "2026-12-04",
    "count": 9,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261204-17-161734",
+   "slot": "17",
+   "date": "2026-12-04",
+   "count": 7,
    "status": "ok"
   }
  ],
@@ -8340,6 +8438,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "名前から値を引く（連想コンテナ）",
+   "date": "2026-12-04"
+  },
+  {
+   "term": "可変レートシェーディング（描画単位ごとのシェーディング率）",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "可変レートシェーディング（VRS）",
+   "date": "2026-12-04"
+  },
+  {
+   "term": "スクリーンスペース画像（シェーディングレート画像）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "可変レートシェーディング（VRS）",
+   "date": "2026-12-04"
+  },
+  {
+   "term": "シェーディングレートのコンバイナ",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "可変レートシェーディング（VRS）",
    "date": "2026-12-04"
   }
  ],
