@@ -6419,6 +6419,19 @@
    "source": "DrawSolve ブログ（Hacker Newsで話題）",
    "note": "「AIで作る」の現実。足場が不要になる速さと、残る難しい判断が分かる",
    "reminded": []
+  },
+  {
+   "id": "a30010f2cf18236e",
+   "url": "https://unity.com/blog/eddie-and-i-unity-vr-storytelling",
+   "title": "VR「Eddie and I」に学ぶ、文字なしで教えるチュートリアルと段階的ヒント",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-05",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "文字なしで教える、見逃しても詰まらないヒント設計の実例",
+   "reminded": []
   }
  ],
  "batches": [
@@ -7169,6 +7182,13 @@
    "slot": "22",
    "date": "2026-12-04",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261205-learn-063615",
+   "slot": "learn",
+   "date": "2026-12-05",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -10942,6 +10962,90 @@
    "track": "planner",
    "level": "応用",
    "q": "探索型のダンジョンで、プレイヤーが一方通行の扉やはしごを通ると、ダンジョンの入口付近のセーブ地点に戻れる「ループバック（近道）」を、あえて奥のほうに置く。この設計の主な狙いとして最"
+  },
+  {
+   "id": "fd2cacd13847",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済みとする）"
+  },
+  {
+   "id": "112011df63d0",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "GPU のアップロードバッファへ memcpy でまとめて転送するつもりの構造体に、次の static_assert を付けた。コンパイルしたときの結果として正しいのは？（必要なヘ"
+  },
+  {
+   "id": "e0ff96f50782",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "シャドウアクネ対策で、ラスタライザーステートの DepthBias に同じ整数値を設定し、SlopeScaledDepthBias は 0 にする。深度バッファが UNORM 形式"
+  },
+  {
+   "id": "4cffb32b7d85",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "シャドウマップの描画で SlopeScaledDepthBias を大きくしてアクネを消したところ、光線とほぼ平行な極端に傾いた面で、影が本体から大きく浮いて見えるようになった。こ"
+  },
+  {
+   "id": "8070d5670c32",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "4 枚のスライスを持つ Texture2DArray を、次のピクセルシェーダーでサンプルした。配列インデックスとして使われる第 3 成分 1.6f について、実際に参照されるスラ"
+  },
+  {
+   "id": "67369eee21c8",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次の HLSL コードで、a と b の値の組み合わせとして正しいのは？（浮動小数点は IEEE 754 の 32 ビット表現とする）"
+  },
+  {
+   "id": "2df9dc6bd6df",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "3D 空間の三角形の頂点が A = (1, 0, 0)、B = (3, 0, 0)、C = (1, 2, 0) のとき、外積 (B − A) × (C − A) を計算して得られる"
+  },
+  {
+   "id": "8c20c70a0783",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "キー設定画面で、プレイヤーがボタンの割り当てを変えられるようにしたい。入力処理の中で jump() などを直接呼ぶ代わりに、「操作」をオブジェクト（コマンド）にして、ボタンとコマン"
+  },
+  {
+   "id": "584609a841f0",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "インデックス付きメッシュで、描画結果（見た目）は変えずに、インデックスバッファ内の三角形の並び順だけを、近い頂点を続けて使うように並べ替える（例：meshoptimizer の o"
+  },
+  {
+   "id": "f954c0483527",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "発展",
+   "q": "ヒーローズ・ジャーニー（クリストファー・ヴォグラーの 12 段階）で、「冒険への誘い」の直後に置かれ、主人公が不安や義務感から、最初は誘いを断ろうとする段階を何と呼ぶ？"
+  },
+  {
+   "id": "0773ef7699b8",
+   "topic": "biz",
+   "track": "planner",
+   "level": "発展",
+   "q": "ある運営型ゲームの ARPDAU（1 日あたりのアクティブユーザー 1 人あたりの売上）が 15 円、ユーザーの平均プレイ継続日数が 40 日である。LTV を「ARPDAU × "
+  },
+  {
+   "id": "9a4a6411e253",
+   "topic": "design",
+   "track": "planner",
+   "level": "応用",
+   "q": "攻撃スキルの調整案が 2 つある。通常ダメージを 1 とすると、案 A は「クリティカル率 25%・倍率 2.0 倍」、案 B は「クリティカル率 10%・倍率 3.5 倍」である"
   }
  ],
  "themes": [
@@ -11032,16 +11136,20 @@
   {
    "date": "2026-12-04",
    "title": "つないだ手を離すまで"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "ふたつ目の入口"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 117,
-  "mechanic": 117,
-  "theme": 117,
-  "constraint": 117,
-  "feeling": 115,
-  "prompt": 115
+  "genre": 122,
+  "mechanic": 122,
+  "theme": 122,
+  "constraint": 122,
+  "feeling": 120,
+  "prompt": 120
  },
  "last_daily_mail": "2026-12-04",
  "specials": [
