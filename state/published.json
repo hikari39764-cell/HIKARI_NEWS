@@ -6432,6 +6432,110 @@
    "source": "Unity Blog",
    "note": "文字なしで教える、見逃しても詰まらないヒント設計の実例",
    "reminded": []
+  },
+  {
+   "id": "d004d5b27e170bae",
+   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "title": "AIに「どこまで任せるか」を5段階で決める。Dmitry Frankの整理",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-05",
+   "slot": "10",
+   "deadline": null,
+   "source": "Dmitry Frank（個人ブログ）",
+   "note": "AIにどこまで任せるか、迷ったときの物差しになる",
+   "reminded": []
+  },
+  {
+   "id": "1a7d0172129d17eb",
+   "url": "https://github.com/needlestack/lest-c64",
+   "title": "Claude Codeで作った「C64の一人称3D」。常識外れの制約を工夫で越える",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-05",
+   "slot": "10",
+   "deadline": null,
+   "source": "GitHub（needlestack/lest-c64）",
+   "note": "AI×極限の制約。最適化の発想とチェックの作り方が読める",
+   "reminded": []
+  },
+  {
+   "id": "dbb2285f26a4166a",
+   "url": "https://huggingface.co/blog/qwen4",
+   "title": "Qwen4-35B-A3B公開。有効パラメータ約3.8BのMoEで、Apache 2.0・100万トークン",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-05",
+   "slot": "10",
+   "deadline": null,
+   "source": "Hugging Face Blog / ITmedia AI+（評価・価格）",
+   "note": "手元で動くオープンモデル。ゲーム内AIを試す候補に",
+   "reminded": []
+  },
+  {
+   "id": "ed911eca189b0955",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "title": "「モデルの強さ」は何で測るべきか。Anthropic共同創業者が語る、損失値の限界",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-05",
+   "slot": "10",
+   "deadline": null,
+   "source": "Anthropic Research（Jared Kaplan）",
+   "note": "指標を1つに頼らない。AIの評価の見方が身につく",
+   "reminded": []
+  },
+  {
+   "id": "972387ee25cbbe02",
+   "url": "https://rust.facepunch.com/news/skin-deep",
+   "title": "『Rust』が独自エンジンへ。Vulkan専用・GPU駆動・.NET 11、サーバーは桁違いに高速",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-05",
+   "slot": "10",
+   "deadline": null,
+   "source": "Facepunch Studios（Rust公式ニュース）",
+   "note": "大ヒット作が自作エンジンへ。割り切りの設計が学べる",
+   "reminded": []
+  },
+  {
+   "id": "955a78735b651381",
+   "url": "https://automaton-media.com/articles/newsjp/hunger-20261204-482786/",
+   "title": "『HUNGER』早期アクセスで同接1万5000人超。好発進の裏の「撤退の遅さ」と「キャンプ」問題",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-05",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "人気と評価のずれから、遊びの偏りを見抜く目を養う",
+   "reminded": []
+  },
+  {
+   "id": "b17111a526935f43",
+   "url": "https://automaton-media.com/articles/newsjp/20261204-482886/",
+   "title": "『Enter the Chronosphere』1月20日に正式リリースへ。「止まった時間で考える」弾幕シューターの設計",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-05",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "1つの規則で既存ジャンルを変える。企画の発想法の見本",
+   "reminded": []
+  },
+  {
+   "id": "8d9d2695e2a7f81d",
+   "url": "https://automaton-media.com/articles/newsjp/20261204-482899/",
+   "title": "『寿司を食べないと死ぬぜ！』第3作は発売延期。個人開発者が「もっと面白く」を選んだ理由",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-05",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "小さく出して育てる。個人開発の進め方と延期の判断",
+   "reminded": []
   }
  ],
  "batches": [
@@ -7189,6 +7293,13 @@
    "slot": "learn",
    "date": "2026-12-05",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261205-10-091555",
+   "slot": "10",
+   "date": "2026-12-05",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -8580,6 +8691,27 @@
    "area": "shader",
    "theme": "頂点シェーダーでの頂点変形",
    "date": "2026-12-04"
+  },
+  {
+   "term": "配置new（placement new）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "オブジェクトの生存期間と配置new",
+   "date": "2026-12-05"
+  },
+  {
+   "term": "std::construct_at と std::destroy_at",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "オブジェクトの生存期間と配置new",
+   "date": "2026-12-05"
+  },
+  {
+   "term": "std::launder",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "オブジェクトの生存期間と配置new",
+   "date": "2026-12-05"
   }
  ],
  "quiz": [
