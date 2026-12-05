@@ -6614,6 +6614,84 @@
    "source": "Game Developer（Jamey Pittman）",
    "note": "単純なルールで「個性ある敵」を作る方法が、1980年のゲームから学べる",
    "reminded": []
+  },
+  {
+   "id": "d13588b1b7aa6dc5",
+   "url": "https://zenn.dev/sasori_256/articles/20261128-media-prog-practice-reflection",
+   "title": "MVCで役割分担したら詰んだ。大学3年生のゲーム制作の振り返り",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-05",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（team411 Advent Calendar 2026）",
+   "note": "学生の制作で起きがちな「分業の失敗」と、機能単位に直した手順が分かる",
+   "reminded": []
+  },
+  {
+   "id": "44a8bcd594bda0f1",
+   "url": "https://zenn.dev/kiankinakomochi/articles/kunai-deterministic-particle-engine",
+   "title": "Unityのパーティクルを約1/8のCPU負荷に。「誕生時に運命を決める」粒子エンジン",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-05",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn",
+   "note": "「毎フレーム更新をやめる」発想と、実機の数字つきの最適化事例",
+   "reminded": []
+  },
+  {
+   "id": "3f813ef178357c11",
+   "url": "https://togetter.com/li/2778857",
+   "title": "Canonの写真コンテストが「AI生成では」と炎上気味に。制作の証拠をどう残すか",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-05",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "作品集や応募でAI利用を疑われたとき、何を残しておけばいいか考えるきっかけに",
+   "reminded": []
+  },
+  {
+   "id": "3b87dde72459fdcf",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "title": "Xで話題の新製品発表は「買われたバズ」？ ある筆者が書いた拡散の裏側（HN 134pt）",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-05",
+   "slot": "22",
+   "deadline": null,
+   "source": "tornikeo.com（Hacker News）",
+   "note": "「バズ」の仕組みを知ると、自作ゲームの宣伝計画の立て方も変わる",
+   "reminded": []
+  },
+  {
+   "id": "102c5ac9924d10f6",
+   "url": "https://tech.speee.jp/entry/collaborative-requirements-definition",
+   "title": "「要件を決めてほしい」と待たない。過去の実物から制約を見つける進め方",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-05",
+   "slot": "22",
+   "deadline": null,
+   "source": "Speee DEVELOPER BLOG（はてブ）",
+   "note": "企画職・プログラマー志望の人が、仕様の曖昧さをほどく手順として読める",
+   "reminded": []
+  },
+  {
+   "id": "888ea3e071c0ccf2",
+   "url": "https://automaton-media.com/articles/newsjp/20261205-482990/",
+   "title": "『Dirt Town』が同接1.2万人。「どこでも掘れる」土のシミュレーションが武器",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-05",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "1つの手触りを徹底して作り込むと、小規模でも話題になる好例",
+   "reminded": []
   }
  ],
  "batches": [
@@ -7392,6 +7470,13 @@
    "slot": "special",
    "date": "2026-12-05",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261205-22-211452",
+   "slot": "22",
+   "date": "2026-12-05",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -8824,6 +8909,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "拡張バリア（Enhanced Barriers）",
+   "date": "2026-12-05"
+  },
+  {
+   "term": "ジオメトリシェーダーと [maxvertexcount]",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "ジオメトリシェーダー",
+   "date": "2026-12-05"
+  },
+  {
+   "term": "TriangleStream の Append と RestartStrip",
+   "level": "発展",
+   "area": "shader",
+   "theme": "ジオメトリシェーダー",
+   "date": "2026-12-05"
+  },
+  {
+   "term": "SV_RenderTargetArrayIndex（1パスのキューブマップ描画）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "ジオメトリシェーダー",
    "date": "2026-12-05"
   }
  ],
@@ -11396,7 +11502,7 @@
   "feeling": 120,
   "prompt": 120
  },
- "last_daily_mail": "2026-12-04",
+ "last_daily_mail": "2026-12-05",
  "specials": [
   {
    "date": "2026-11-16",
