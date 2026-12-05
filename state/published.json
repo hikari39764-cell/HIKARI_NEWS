@@ -6692,6 +6692,32 @@
    "source": "AUTOMATON",
    "note": "1つの手触りを徹底して作り込むと、小規模でも話題になる好例",
    "reminded": []
+  },
+  {
+   "id": "977ae45237e889a4",
+   "url": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
+   "title": "Godot の「コンソール移植」が無料に：W4 Games が移植技術を Godot Foundation へ寄贈",
+   "category": "programmer",
+   "importance": 4,
+   "date": "2026-12-06",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Game Developer",
+   "note": "プログラマーとして押さえておきたい点：エンジン選びは「どこへ出せるか」まで含めて考える。コンソールの移植には機種ごとの契約と審査が付いてくる。",
+   "reminded": []
+  },
+  {
+   "id": "a1c79aeb2c0acf97",
+   "url": "https://www.4gamer.net/games/013/G101310/20261205019/",
+   "title": "『呪域深行』に学ぶ「欲しいけど持ちたくない」設計：高く売れる呪いの品が、協力プレイの会話を生む",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-06",
+   "slot": "learn",
+   "deadline": null,
+   "source": "4Gamer",
+   "note": "企画に活かせる視点：1つのアイテムに「得」と「負担」を重ねると、少ないルールで判断の場面を増やせる。",
+   "reminded": []
   }
  ],
  "batches": [
@@ -7477,6 +7503,13 @@
    "slot": "22",
    "date": "2026-12-05",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261206-learn-063445",
+   "slot": "learn",
+   "date": "2026-12-06",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -11397,6 +11430,90 @@
    "track": "planner",
    "level": "応用",
    "q": "攻撃スキルの調整案が 2 つある。通常ダメージを 1 とすると、案 A は「クリティカル率 25%・倍率 2.0 倍」、案 B は「クリティカル率 10%・倍率 3.5 倍」である"
+  },
+  {
+   "id": "9fe77b8ce72d",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードを C++17 以降でコンパイルして実行したとき、出力として正しいのは？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "9016cc3089a2",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "幅 256 × 高さ 256 ピクセルのテクスチャ（ミップマップなし）を DXGI_FORMAT_BC1_UNORM で圧縮したときのデータサイズは？（BC1 は 4×4 ピクセル"
+  },
+  {
+   "id": "f14ad305b7d5",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "DX12 のルートシグネチャのサイズ上限は 64 DWORD で、パラメーターごとにコストがかかる。次の構成（静的サンプラーは除く）は合計で何 DWORD を消費する？\n・ディスク"
+  },
+  {
+   "id": "8f80370b8e95",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の HLSL コードで、a と b の値の組み合わせとして正しいのは？"
+  },
+  {
+   "id": "f1b97e307960",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "std::vector<int> に、最終的に 100 万個の要素を push_back で追加することが分かっている。追加を始める前に呼ぶ処理として、再確保（メモリの取り直しと要"
+  },
+  {
+   "id": "49c68f4144f3",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "2つのスレッドが、それぞれ別の int カウンター（c1 と c2）を、ひたすら加算し続けている。2つの変数に共有はなく、ロックも不要なはずなのに、スレッドを1本にしたときよりずっ"
+  },
+  {
+   "id": "22c1696e9fa3",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "ゲームエンジンの入力処理に「コマンドパターン」（操作を1つのオブジェクトとして表現する設計）を使う主な利点として、最も適切なのは？"
+  },
+  {
+   "id": "dfc8a5d56c10",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "プールの配列に敵オブジェクトを入れ、倒された敵のスロットを別の敵が再利用する設計にしている。ある UI が「ターゲット中の敵」を生ポインタで保持していたところ、その敵が倒れて同じス"
+  },
+  {
+   "id": "1fe034fa105b",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "Direct3D の標準的なビューポート変換（TopLeftX = TopLeftY = 0）で、解像度 1920×1080 のレンダーターゲットに描くとき、NDC 座標 (x, "
+  },
+  {
+   "id": "b2a0af190f36",
+   "topic": "level",
+   "track": "planner",
+   "level": "基礎",
+   "q": "レベルデザインのプレイテストで、ステージの地図に「プレイヤーが死んだ位置」を点で重ねて表示した（デス・ヒートマップ）。この分析から最も直接的に分かることは？"
+  },
+  {
+   "id": "3994ac5064cf",
+   "topic": "ux",
+   "track": "planner",
+   "level": "発展",
+   "q": "UI 設計でよく使われる「フィッツの法則（Fitts's law）」の説明として、正しいのは？"
+  },
+  {
+   "id": "df0ebdd05f1c",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "応用",
+   "q": "ファンタジー RPG のボス戦。ゲームとして戦闘は面白いのに、テストプレイヤーが「このボスに負けても何も困らない気がして、緊張しない」と言った。物語の面から改善する方法として、最も"
   }
  ],
  "themes": [
@@ -11491,16 +11608,20 @@
   {
    "date": "2026-12-05",
    "title": "ふたつ目の入口"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "だんだん透明になる"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 122,
-  "mechanic": 122,
-  "theme": 122,
-  "constraint": 122,
-  "feeling": 120,
-  "prompt": 120
+  "genre": 127,
+  "mechanic": 127,
+  "theme": 127,
+  "constraint": 127,
+  "feeling": 125,
+  "prompt": 125
  },
  "last_daily_mail": "2026-12-05",
  "specials": [
