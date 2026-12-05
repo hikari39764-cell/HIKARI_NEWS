@@ -6536,6 +6536,84 @@
    "source": "AUTOMATON",
    "note": "小さく出して育てる。個人開発の進め方と延期の判断",
    "reminded": []
+  },
+  {
+   "id": "5db8378a081f3c0b",
+   "url": "https://www.4gamer.net/games/210/G021014/20261127046/",
+   "title": "Unity 7の全体像。全オブジェクトのECS化と、ベイク不要のSurface Cache GI",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-05",
+   "slot": "17",
+   "deadline": null,
+   "source": "4Gamer.net（Unite Tokyo 2026取材）",
+   "note": "次のUnityで何が変わるか。今から練習しておくべき技術が見える",
+   "reminded": []
+  },
+  {
+   "id": "00cb0e2dfa20db9b",
+   "url": "https://qiita.com/suwa_nobu/items/3f3b9ca6bd82b56e3bb4",
+   "title": "AIレビューに「確認済み」と伝えると、見落としは増えるか。3つのツールで試した結果",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-05",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "AIのレビューを試すとき、前置きは要らない。その根拠が数字で見える",
+   "reminded": []
+  },
+  {
+   "id": "59de0efd6fefd38b",
+   "url": "https://qiita.com/dev-udagawa/items/36c8adf46ae5b03c4ae3",
+   "title": "使った分だけ課金される時代の防衛術。既定モデルの切り替えと、ステータスラインへの料金表示",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-05",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "AIを毎日使うほど効いてくる、お金と文脈の管理術",
+   "reminded": []
+  },
+  {
+   "id": "2ef2e1e7ed37e139",
+   "url": "https://www.keydrop.net/posts/claude-skills-gamedev/",
+   "title": "ゲーム開発向けのClaude Skillsを3つ紹介。企画書→ブラウザ試作→エンジン別ルールまで",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-05",
+   "slot": "17",
+   "deadline": null,
+   "source": "戯言と技術（keydrop.net）",
+   "note": "AIで作る「次の1歩」。企画書つきの試作の流れがそのまま真似できる",
+   "reminded": []
+  },
+  {
+   "id": "6abab5be608df47d",
+   "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+   "title": "コーディングエージェントの「ハーネス」は自作せよ。小さく作り、定期的に削る",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-05",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（Finatext Tech Blog）",
+   "note": "AIの指示ファイルを育てるときの「足すより削る」という考え方",
+   "reminded": []
+  },
+  {
+   "id": "d190d2afb6506cfd",
+   "url": "https://www.gamedeveloper.com/design/the-pac-man-dossier",
+   "title": "パックマンのゴーストAIを完全解剖。『The Pac-Man Dossier』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-05",
+   "slot": "17",
+   "deadline": null,
+   "source": "Game Developer（Jamey Pittman）",
+   "note": "単純なルールで「個性ある敵」を作る方法が、1980年のゲームから学べる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -7300,6 +7378,13 @@
    "slot": "10",
    "date": "2026-12-05",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261205-17-161541",
+   "slot": "17",
+   "date": "2026-12-05",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -8711,6 +8796,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "オブジェクトの生存期間と配置new",
+   "date": "2026-12-05"
+  },
+  {
+   "term": "バリアレイアウト",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "拡張バリア（Enhanced Barriers）",
+   "date": "2026-12-05"
+  },
+  {
+   "term": "同期スコープとアクセス（BarrierSync / BarrierAccess）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "拡張バリア（Enhanced Barriers）",
+   "date": "2026-12-05"
+  },
+  {
+   "term": "スプリットバリア（分割バリア）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "拡張バリア（Enhanced Barriers）",
    "date": "2026-12-05"
   }
  ],
