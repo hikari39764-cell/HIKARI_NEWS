@@ -6916,6 +6916,71 @@
    "source": "Game Programming Patterns（Robert Nystrom）",
    "note": "キー設定・リプレイ・アンドゥが同じ形で解ける。今も通用する設計の型",
    "reminded": []
+  },
+  {
+   "id": "4067f4c7924d40bf",
+   "url": "https://oleksgorpynich.com/blog/claude-drone",
+   "title": "Claudeに100ドルのドローンを操縦させた記録。安全はAIではなく「ツール側」で守る",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-06",
+   "slot": "22",
+   "deadline": null,
+   "source": "個人ブログ（Hacker Newsで話題）",
+   "note": "AIに任せつつ安全を守る「枠」の作り方が、NPC設計にそのまま使える",
+   "reminded": []
+  },
+  {
+   "id": "0ccdb3092cfbbd78",
+   "url": "https://automaton-media.com/articles/newsjp/20261206-483095/",
+   "title": "『シャドバWB』でAI使用者がレート1位を連発。公平性とAI利用ルールが論点に",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-06",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（Xでの話題を報道）",
+   "note": "対戦ゲームを作るなら避けて通れない「AIと公平性」の実例",
+   "reminded": []
+  },
+  {
+   "id": "7e8218bd7b7247b1",
+   "url": "https://automaton-media.com/articles/newsjp/20261206-483056/",
+   "title": "『RimWorld』に「再アップロード」を装うマルウェア入りMod。見分けるヒントと対策",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-06",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "Modを入れる側にも作らせる側にも効く、サプライチェーンの身近な実例",
+   "reminded": []
+  },
+  {
+   "id": "25ccf90f4c6eb2a6",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "title": "エージェントの記憶は「要約して残す」より「生ログを検索させる」が強い、という主張",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-06",
+   "slot": "22",
+   "deadline": null,
+   "source": "hatchery.build（Hacker Newsで376pt）",
+   "note": "NPCに記憶を持たせたいときの「保存の仕方」の考え方が変わる",
+   "reminded": []
+  },
+  {
+   "id": "2e32b3e2150a4ce3",
+   "url": "https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in",
+   "title": "「コードを書く人」から「成果に責任を持つ人」へ。新卒1年4か月のMLエンジニアの気づき",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-06",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（DMMデータ）",
+   "note": "作品集で「何を使ったか」より「何を良くしたか」を語るヒントになる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -7727,6 +7792,13 @@
   {
    "branch": "claude/special-20261206-special-181725",
    "slot": "special",
+   "date": "2026-12-06",
+   "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261206-22-211518",
+   "slot": "22",
    "date": "2026-12-06",
    "count": 5,
    "status": "ok"
@@ -9224,6 +9296,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "GPUからCPUへの読み戻し（リードバック）",
+   "date": "2026-12-06"
+  },
+  {
+   "term": "ハルシェーダーとパッチ",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "テッセレーション",
+   "date": "2026-12-06"
+  },
+  {
+   "term": "パッチ定数関数とテッセレーション係数",
+   "level": "発展",
+   "area": "shader",
+   "theme": "テッセレーション",
+   "date": "2026-12-06"
+  },
+  {
+   "term": "ドメインシェーダーとSV_DomainLocation",
+   "level": "応用",
+   "area": "shader",
+   "theme": "テッセレーション",
    "date": "2026-12-06"
   }
  ],
@@ -11884,7 +11977,7 @@
   "feeling": 125,
   "prompt": 125
  },
- "last_daily_mail": "2026-12-05",
+ "last_daily_mail": "2026-12-06",
  "specials": [
   {
    "date": "2026-11-16",
