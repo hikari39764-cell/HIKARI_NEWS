@@ -6981,6 +6981,19 @@
    "source": "Zenn（DMMデータ）",
    "note": "作品集で「何を使ったか」より「何を良くしたか」を語るヒントになる",
    "reminded": []
+  },
+  {
+   "id": "15006e80625ea473",
+   "url": "https://www.4gamer.net/games/064/G106429/20261206006/",
+   "title": "「Shadowstone」の設計：ボスだけ「ヒーローが1人動くたび」に動く。立ち位置で勝負するタクティカルローグライト",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-07",
+   "slot": "learn",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "企画に活かせる視点：ルールを1か所だけ変えると、ボス戦の緊張感が生まれる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -7801,6 +7814,13 @@
    "slot": "22",
    "date": "2026-12-06",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261207-learn-063517",
+   "slot": "learn",
+   "date": "2026-12-07",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -11868,6 +11888,90 @@
    "track": "planner",
    "level": "応用",
    "q": "ファンタジー RPG のボス戦。ゲームとして戦闘は面白いのに、テストプレイヤーが「このボスに負けても何も困らない気がして、緊張しない」と言った。物語の面から改善する方法として、最も"
+  },
+  {
+   "id": "bbb83846dc5d",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "y 軸が上向きの 3D 空間で、半径 1 の球の中心が (0, 5, 0) にあり、速度 (0, −2, 0)（単位/秒）で等速に落下している。床は平面 y = 0（法線 (0, "
+  },
+  {
+   "id": "6fa706da29a9",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "2 つのベクトル a = (1, 2, 2) と b = (2, 1, −2) の内積を計算した。a と b の関係として正しいのは？"
+  },
+  {
+   "id": "cacc80a8f392",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "ピクセルシェーダーが使うレジスタ（VGPR）の数が増えると、GPU が 1 つの演算ユニットに同時に常駐させられるウェーブ数が減る（オキュパンシーが下がる）。これが性能に影響する主"
+  },
+  {
+   "id": "01bde7618995",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "1920×1080 の RGBA8（1 ピクセル 4 バイト）のレンダーターゲットに、画面全体を覆う半透明のパーティクルを 10 枚重ねて描く。通常のアルファブレンドでは 1 ピク"
+  },
+  {
+   "id": "03fb534bff99",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "2 つの half 精度の値を 1 つの uint に詰めて保存したい。次の Pack でパックしたデータから、b を取り出す式として正しいのは？（Shader Model 5.0"
+  },
+  {
+   "id": "e5ce3f093a4d",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "敵の体力や移動速度などの調整用の値を、C++ のコードに直接書かず、JSON などの外部データファイルに置いて起動時に読み込む設計にする主な利点は？"
+  },
+  {
+   "id": "22bbc90a20dc",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "ゲーム中に別スレッドでアセットを非同期ロードし、ロード中にゲームを止めずに、完成したものをシーンへ追加したい。メインスレッドは毎フレーム、シーンのオブジェクト配列を走査して更新して"
+  },
+  {
+   "id": "e43cfddecb0f",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "std::vector<int> v で size() == capacity() の状態のとき、先頭要素への参照 int& r = v[0]; を取り、そのあと v.push_b"
+  },
+  {
+   "id": "ec2df43dbf77",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "DX12 でフレームごとにコマンドアロケータを 1 つずつ（2 フレーム分）用意して使い回している。フレームの最後に Signal でフェンス値を記録してある。あるアロケータを次の"
+  },
+  {
+   "id": "85a80a957519",
+   "topic": "biz",
+   "track": "planner",
+   "level": "基礎",
+   "q": "運営型ゲームの用語「オーガニック流入（オーガニックインストール）」の説明として正しいのは？"
+  },
+  {
+   "id": "ca6a62dc5cdc",
+   "topic": "ux",
+   "track": "planner",
+   "level": "発展",
+   "q": "通信に失敗したときのエラーメッセージを設計する。プレイヤーにとって最も親切な書き方は？"
+  },
+  {
+   "id": "61746adb8756",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "基礎",
+   "q": "ゲームでよくある「ほとんどしゃべらない主人公（サイレント・プロタゴニスト）」の、物語づくりでの主な狙いとして最も適切なのは？"
   }
  ],
  "themes": [
@@ -11966,16 +12070,20 @@
   {
    "date": "2026-12-06",
    "title": "だんだん透明になる"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "遠回りが近道"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 127,
-  "mechanic": 127,
-  "theme": 127,
-  "constraint": 127,
-  "feeling": 125,
-  "prompt": 125
+  "genre": 132,
+  "mechanic": 132,
+  "theme": 132,
+  "constraint": 132,
+  "feeling": 130,
+  "prompt": 130
  },
  "last_daily_mail": "2026-12-06",
  "specials": [
