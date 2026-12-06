@@ -2033,7 +2033,9 @@
    "deadline": "2026-12-13",
    "source": "itch.io（discolexia）",
    "note": "参加条件：ソロ〜8人、初心者歓迎。生成AIは全面禁止",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "bf46b54cdf4f95f4",
@@ -3205,7 +3207,8 @@
    "note": "参加条件：2028年入社可・ゲーム開発経験あり。受講無料で交通費支給",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -6718,6 +6721,123 @@
    "source": "4Gamer",
    "note": "企画に活かせる視点：1つのアイテムに「得」と「負担」を重ねると、少ないルールで判断の場面を増やせる。",
    "reminded": []
+  },
+  {
+   "id": "5661de317a03586b",
+   "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
+   "title": "Claude Codeを「ゲーム制作スタジオ」にするテンプレート。入れる前に知りたい中身とコスト",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-06",
+   "slot": "10",
+   "deadline": null,
+   "source": "GitHub（Donchitos）／検証記事：AgentsRoom",
+   "note": "入れる前に、導入コストと「向いている使い方」が分かる",
+   "reminded": []
+  },
+  {
+   "id": "faf6bff7f611f832",
+   "url": "https://speakerdeck.com/clockmaker/261205-ai-slop",
+   "title": "AIが書いたWebコードの「古い癖」。ダイアログやスクロール連動はもう素のHTML/CSSでいい",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-06",
+   "slot": "10",
+   "deadline": null,
+   "source": "SpeakerDeck（@clockmaker）／はてブIT人気",
+   "note": "AIの出力を「標準機能に直す」視点が、サイト制作で今日から使える",
+   "reminded": []
+  },
+  {
+   "id": "5dab31f60bab9220",
+   "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+   "title": "AIに「同じ指摘を2回させない」仕組み。Orca Botsの記憶・ルール・フックの育て方",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-06",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn（contrea）",
+   "note": "「2回言ったらルールに、3回目はフックに」の段階づけが真似しやすい",
+   "reminded": []
+  },
+  {
+   "id": "c794660dc50f3523",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "title": "Ai2のオープンモデル「Molmo 3」。画像から距離・面の向き・3D位置まで答える",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-06",
+   "slot": "10",
+   "deadline": null,
+   "source": "Hugging Face Blog（Ai2）",
+   "note": "画面を「見て」距離や位置を答えるAIが、無料の重みで手に入る",
+   "reminded": []
+  },
+  {
+   "id": "2484c8011a990813",
+   "url": "https://togetter.com/li/2778832",
+   "title": "「絵が描けない人がAIで面白いゲームを」は起きたか。Xの議論に見る、買い手の目線",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-06",
+   "slot": "10",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "AI素材を使う前に、買い手がどう受け取るかを知っておける",
+   "reminded": []
+  },
+  {
+   "id": "9fadd59f76f15cd1",
+   "url": "https://www.4gamer.net/games/844/G084454/20261205016/",
+   "title": "戦闘をなくして生まれたロープ移動の探索ゲーム『アレタ』。開発者が語る「迷わせない」設計",
+   "category": "industry",
+   "importance": 5,
+   "date": "2026-12-06",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（G-EIGHT 2026 試遊レポート）",
+   "note": "「戦闘を作らない」判断の理由と、迷わせない謎の作り方が学べる",
+   "reminded": []
+  },
+  {
+   "id": "860e06b7ba42f44c",
+   "url": "https://www.4gamer.net/games/966/G096636/20261205015/",
+   "title": "体力が「鍵」になり、猫がネズミに変わる。3人で作る『ボルトと浮遊城』のルール書き換えパズル",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-06",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（G-EIGHT 2026 紹介記事）",
+   "note": "ルール1つの変更を波及させる設計と、少人数チームの作り方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "2ac5ab2736b5fa44",
+   "url": "https://game.watch.impress.co.jp/docs/interview/2162267.html",
+   "title": "「将来二度と作り直さない」ためのカーモデル。『GT7』山内氏が語る資産づくりとコミュニティ対応",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-06",
+   "slot": "10",
+   "deadline": null,
+   "source": "GAME Watch（インタビュー）",
+   "note": "素材を作り直さない考え方と、要望から機能を生む流れが学べる",
+   "reminded": []
+  },
+  {
+   "id": "65f71a3082e10191",
+   "url": "https://automaton-media.com/articles/newsjp/thief-reign-of-ash-20261205-482995/",
+   "title": "『Thief』の生みの親が、デッキ構築×ステルスで新作。シリーズを別ジャンルに作り替える発想",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-06",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "人気シリーズを別ジャンルに組み替える、企画の発想法のヒント",
+   "reminded": []
   }
  ],
  "batches": [
@@ -7510,6 +7630,13 @@
    "slot": "learn",
    "date": "2026-12-06",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261206-10-091552",
+   "slot": "10",
+   "date": "2026-12-06",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -8964,6 +9091,27 @@
    "area": "shader",
    "theme": "ジオメトリシェーダー",
    "date": "2026-12-05"
+  },
+  {
+   "term": "ranges::sort と射影（projection）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "Ranges（範囲ライブラリ）",
+   "date": "2026-12-06"
+  },
+  {
+   "term": "views::filter と views::transform",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "Ranges（範囲ライブラリ）",
+   "date": "2026-12-06"
+  },
+  {
+   "term": "ranges::to（C++23）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "Ranges（範囲ライブラリ）",
+   "date": "2026-12-06"
   }
  ],
  "quiz": [
