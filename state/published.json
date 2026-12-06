@@ -6838,6 +6838,84 @@
    "source": "AUTOMATON",
    "note": "人気シリーズを別ジャンルに組み替える、企画の発想法のヒント",
    "reminded": []
+  },
+  {
+   "id": "90082c41a76e9b3a",
+   "url": "https://cgworld.jp/flashnews/01-202612-Aqueduct.html",
+   "title": "ブラウザで動く無料のマテリアル作成ツール「Aqueduct」。ノード自作・UE連携・MCPに対応",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-06",
+   "slot": "17",
+   "deadline": null,
+   "source": "CGWORLD",
+   "note": "インストール不要・無料で試せる、ノード式マテリアル作成の入り口",
+   "reminded": []
+  },
+  {
+   "id": "192abde9d25ab57c",
+   "url": "https://qiita.com/tomoki-miso/items/e20d6992ca6c783a6019",
+   "title": "Claude CodeにBlenderを任せて3Dアニメ。「コンテ→グレー→代表フレーム→本番」で手戻りを減らす",
+   "category": "ai_howto",
+   "importance": 5,
+   "date": "2026-12-06",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（Dotlog Advent Calendar 2026）",
+   "note": "試すなら、AIに作らせる前に「各段階で見る項目」を1つに絞って伝えてみる",
+   "reminded": []
+  },
+  {
+   "id": "8cb6b209eaab989b",
+   "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+   "title": "Skillは「入れれば賢くなる」とは限らない。有無の比較・発火精度・トークンで測った実験",
+   "category": "ai_howto",
+   "importance": 5,
+   "date": "2026-12-06",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（Google Cloud Japan）",
+   "note": "試すなら、Skillを1つ外して結果を比べ、差がなければ削るところから",
+   "reminded": []
+  },
+  {
+   "id": "f1b7913893400d44",
+   "url": "https://tech.speee.jp/entry/solve-once-never-again",
+   "title": "「二度と考えない」をSkillにする。依頼の半分を既存Skillで片づけた、Speeeの基盤チーム",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-06",
+   "slot": "17",
+   "deadline": null,
+   "source": "Speee DEVELOPER BLOG",
+   "note": "試すなら、2回以上やった作業を1つ選び、手順をSkillに書き出す",
+   "reminded": []
+  },
+  {
+   "id": "41cf011c03deaf63",
+   "url": "https://unity.com/blog/how-to-use-unity-spark",
+   "title": "Unity Sparkの入門ガイド。空のシーンから「遊べる最初の1本」までの7ステップ",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-06",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "試すなら、ゲームを「誰が・どこで・目的・勝敗」の4点で書いてみる",
+   "reminded": []
+  },
+  {
+   "id": "3dbd7c0e7fa970ae",
+   "url": "https://gameprogrammingpatterns.com/command.html",
+   "title": "「呼び出し」をオブジェクトにする。『Game Programming Patterns』のCommandの章",
+   "category": "classic",
+   "importance": 5,
+   "date": "2026-12-06",
+   "slot": "17",
+   "deadline": null,
+   "source": "Game Programming Patterns（Robert Nystrom）",
+   "note": "キー設定・リプレイ・アンドゥが同じ形で解ける。今も通用する設計の型",
+   "reminded": []
   }
  ],
  "batches": [
@@ -7637,6 +7715,13 @@
    "slot": "10",
    "date": "2026-12-06",
    "count": 9,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261206-17-161621",
+   "slot": "17",
+   "date": "2026-12-06",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -9111,6 +9196,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "Ranges（範囲ライブラリ）",
+   "date": "2026-12-06"
+  },
+  {
+   "term": "リードバックヒープ",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "GPUからCPUへの読み戻し（リードバック）",
+   "date": "2026-12-06"
+  },
+  {
+   "term": "Mapの読み取り範囲",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "GPUからCPUへの読み戻し（リードバック）",
+   "date": "2026-12-06"
+  },
+  {
+   "term": "フェンスを使った遅延リードバック",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "GPUからCPUへの読み戻し（リードバック）",
    "date": "2026-12-06"
   }
  ],
