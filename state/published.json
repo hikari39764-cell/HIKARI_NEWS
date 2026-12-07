@@ -7258,6 +7258,32 @@
    "source": "@IT（Hiraku agent調査）",
    "note": "対象：ゲーム業界志望者／AI活用の実績をポートフォリオにどう入れるかがわかる",
    "reminded": []
+  },
+  {
+   "id": "bd1d4018fcd3ec5a",
+   "url": "https://devblogs.microsoft.com/directx/agility-sdk-1-621-retail-and-shader-model-6-10/",
+   "title": "Agility SDK 1.621 で Shader Model 6.10 が正式版に：行列演算API「LinAlg Matrix」と深度バッファのUAV",
+   "category": "programmer",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "learn",
+   "deadline": null,
+   "source": "DirectX Developer Blog（Microsoft）",
+   "note": "SM 6.10 が正式版に。行列演算のハード加速を共通APIで使える",
+   "reminded": []
+  },
+  {
+   "id": "d77c2a3a44a2b861",
+   "url": "https://www.4gamer.net/games/064/G106466/20261207033/",
+   "title": "探偵経営ゲーム「Tells」体験版：全員が同じセリフで話す尋問と、「しぐさ」だけを手がかりにする推理の設計",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-08",
+   "slot": "learn",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "企画に活かせる視点：手がかりを絞ると、観察そのものが遊びになる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -8113,6 +8139,13 @@
    "slot": "22",
    "date": "2026-12-07",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261208-learn-063611",
+   "slot": "learn",
+   "date": "2026-12-08",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -12327,6 +12360,83 @@
    "track": "planner",
    "level": "基礎",
    "q": "ゲームでよくある「ほとんどしゃべらない主人公（サイレント・プロタゴニスト）」の、物語づくりでの主な狙いとして最も適切なのは？"
+  },
+  {
+   "id": "28d27786ab22",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済みとする）"
+  },
+  {
+   "id": "0010d874a6f7",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "IDXGISwapChain::Present(1, 0) のように、第 1 引数 SyncInterval に 1 を指定したときの意味として、ドキュメントに沿ったものは？"
+  },
+  {
+   "id": "ab91a3aef992",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "同じメッシュ・同じマテリアルの木を 1,000 本描く。DrawIndexedInstanced を InstanceCount = 1 のまま 1,000 回呼ぶ代わりに、Ins"
+  },
+  {
+   "id": "778fbb104ffa",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "要素の順序が重要でない std::vector から、i 番目の要素を取り除きたい。v.erase(v.begin() + i) の代わりに、次のように書く利点と注意点として正しい"
+  },
+  {
+   "id": "1222b9be6030",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "ある値 x が範囲 [a, b] の中のどこにあるかを 0〜1 の t で表したい（lerp の逆の計算）。a = 20、b = 60、x = 30 のとき、t は？"
+  },
+  {
+   "id": "88c0dce09d87",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "右手座標系で、正の回転は軸の正の向きから見て反時計回り（右ねじの向き）とする。点 (0, 0, 1) に、(1) X 軸まわり +90° → (2) Y 軸まわり +90° の順で"
+  },
+  {
+   "id": "08fcb1015e9d",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の 2 つの .cpp ファイルがある。リンクしたプログラムの g_len について、正しい説明は？"
+  },
+  {
+   "id": "c4780d75dadb",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "ロックステップ方式の対戦ゲームで、全員が同じ入力から同じ計算をしているのに、ビルドや環境が違うとプレイヤー間で結果がずれる（デシンク）。更新処理で std::unordered_m"
+  },
+  {
+   "id": "2deaed785d91",
+   "topic": "design",
+   "track": "planner",
+   "level": "発展",
+   "q": "カードバトルで、敵の「次の行動」を先に表示しておき（例：次のターンは攻撃 12）、プレイヤーはそれを見てから手札を使う設計にした。ランダム性を「結果が出てから対応させる」のではなく"
+  },
+  {
+   "id": "18826ea70451",
+   "topic": "level",
+   "track": "planner",
+   "level": "基礎",
+   "q": "レベルデザインで「クリティカルパス」と呼ぶものとして、最も適切なのは？"
+  },
+  {
+   "id": "3f02d6319885",
+   "topic": "biz",
+   "track": "planner",
+   "level": "応用",
+   "q": "運営型ゲームの友達招待で、1 人のユーザーが平均 4 人に招待を送り、そのうち 25% がインストールして遊び始める。バイラル係数（K 係数 = 1 人あたりの招待数 × 招待から"
   }
  ],
  "themes": [
@@ -12429,16 +12539,20 @@
   {
    "date": "2026-12-07",
    "title": "遠回りが近道"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "ちいさな嘘"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 132,
-  "mechanic": 132,
-  "theme": 132,
-  "constraint": 132,
-  "feeling": 130,
-  "prompt": 130
+  "genre": 137,
+  "mechanic": 137,
+  "theme": 137,
+  "constraint": 137,
+  "feeling": 135,
+  "prompt": 135
  },
  "last_daily_mail": "2026-12-07",
  "specials": [
