@@ -7154,6 +7154,110 @@
    "source": "Richard Bartle 本人のサイト（mud.co.uk）",
    "note": "自分のゲームが誰に報いているのかを考える、設計の最初の物差し",
    "reminded": []
+  },
+  {
+   "id": "1ada1fa7ad5fc4d6",
+   "url": "https://automaton-media.com/articles/newsjp/20261207-483242/",
+   "title": "「なかなか止まれない」を直す。『崩落の国』が制動と投擲姿勢を調整した理由",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-07",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "重さを残したまま理不尽さだけ削る、操作感調整の実例が読める",
+   "reminded": []
+  },
+  {
+   "id": "29627e30547986be",
+   "url": "https://automaton-media.com/articles/newsjp/20261207-483198/",
+   "title": "Steamの審査で「最低システム要件」が必須に。個人開発者が悩む決め方の定石",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-07",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "発売前に必ず迷う「最低スペック」の決め方と、現場のやり方がわかる",
+   "reminded": []
+  },
+  {
+   "id": "acfaf7a8c8b53794",
+   "url": "https://automaton-media.com/articles/newsjp/20261207-483141/",
+   "title": "フレンドスロップ系は「ファンが同じ」。Newzooの24作品分析にみる売れ方と寿命",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-07",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（Newzoo分析）",
+   "note": "ジャンルのファンの重なりと、売上が3か月に集中する現実を数字で学べる",
+   "reminded": []
+  },
+  {
+   "id": "bcf8a336d5c910f5",
+   "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+   "title": "AIで3.8％→9.2％時間が浮いても、成果は増えていない。韓国1.6万人調査",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-07",
+   "slot": "22",
+   "deadline": null,
+   "source": "ITmedia NEWS（Innovative Tech）",
+   "note": "AIで浮いた時間をどう使うか、数字つきで考えるきっかけになる",
+   "reminded": []
+  },
+  {
+   "id": "6cb7b948e4cb8801",
+   "url": "https://qiita.com/taka_xin/items/4150bee6adb63f4564c8",
+   "title": "未経験からエンジニア3年。1年目・2年目・3年目で変えた学び方の記録",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-07",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "新人の1〜3年目で何を意識すると伸びるか、体験ベースで読める",
+   "reminded": []
+  },
+  {
+   "id": "78ebd2d340ae6bb5",
+   "url": "https://hrmos.co/pages/colorfulpalette/jobs/AD-02-2027",
+   "title": "『プロジェクトセカイ』のゲームプランナー体験。Colorful Paletteのカスタムインターン",
+   "category": "chance",
+   "importance": 4,
+   "date": "2026-12-07",
+   "slot": "22",
+   "deadline": "2026-12-25",
+   "source": "株式会社Colorful Palette（採用ページ）",
+   "note": "対象：卒年不問のプランナー志望／書類→面接→課題選考／オンライン不可",
+   "reminded": []
+  },
+  {
+   "id": "b2fb33b9b7ba4668",
+   "url": "https://www.nintendo.co.jp/jobs/recruit/event/hardware_online_system.html",
+   "title": "任天堂の理工系オンラインセミナー（合同講義）。12/18回の申込は12/16正午まで",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-07",
+   "slot": "22",
+   "deadline": "2026-12-16",
+   "source": "任天堂 採用情報",
+   "note": "対象：28卒の理工系／ものづくり経験が条件／選考には影響なし／12/16正午まで",
+   "reminded": []
+  },
+  {
+   "id": "2171b105223855a9",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2610/19/news028.html",
+   "title": "ゲーム業界が求める人材の調査。「AIの活用実績」を示せるかが問われている",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-07",
+   "slot": "22",
+   "deadline": null,
+   "source": "@IT（Hiraku agent調査）",
+   "note": "対象：ゲーム業界志望者／AI活用の実績をポートフォリオにどう入れるかがわかる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -8002,6 +8106,13 @@
    "slot": "special",
    "date": "2026-12-07",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261207-22-211737",
+   "slot": "22",
+   "date": "2026-12-07",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -9560,6 +9671,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "HDR出力とスワップチェーンの色空間",
+   "date": "2026-12-07"
+  },
+  {
+   "term": "frac（小数部の取り出し）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "タイリングとパターン生成",
+   "date": "2026-12-07"
+  },
+  {
+   "term": "step（しきい値で0/1に分ける）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "タイリングとパターン生成",
+   "date": "2026-12-07"
+  },
+  {
+   "term": "floor と frac でマスを区別する",
+   "level": "応用",
+   "area": "shader",
+   "theme": "タイリングとパターン生成",
    "date": "2026-12-07"
   }
  ],
@@ -12308,7 +12440,7 @@
   "feeling": 130,
   "prompt": 130
  },
- "last_daily_mail": "2026-12-06",
+ "last_daily_mail": "2026-12-07",
  "specials": [
   {
    "date": "2026-11-16",
