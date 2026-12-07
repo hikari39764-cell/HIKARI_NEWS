@@ -3222,7 +3222,9 @@
    "deadline": "2026-12-14",
    "source": "リクナビ（クリーチャーズ）",
    "note": "参加条件：28卒、OOPの経験。作品は任意だが出すと強い",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "7256c78b6d9831a3",
@@ -3265,7 +3267,9 @@
    "deadline": "2026-12-14",
    "source": "itch.io（UDC Jam #40）",
    "note": "参加条件：Unity使用、個人・チーム可。WebGLでの公開が推奨",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "774867361b62715f",
@@ -6994,6 +6998,97 @@
    "source": "4Gamer.net",
    "note": "企画に活かせる視点：ルールを1か所だけ変えると、ボス戦の緊張感が生まれる",
    "reminded": []
+  },
+  {
+   "id": "8f39ee7ec5e7b994",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
+   "title": "Claude Codeの「今後確認しない」が秘密を残す。設定ファイルから認証情報が漏れた件",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-07",
+   "slot": "10",
+   "deadline": null,
+   "source": "@IT（Deep Insider）",
+   "note": "AIに任せる前に、自分の設定ファイルを今すぐ確認したくなる話",
+   "reminded": []
+  },
+  {
+   "id": "ee15c5b8f713bdb5",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "title": "AIが作ったUIは「それっぽい」でバレる。LLM特有の8つの癖と直し方",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-07",
+   "slot": "10",
+   "deadline": null,
+   "source": "GitHub Gist（birep）／Hacker News",
+   "note": "自分のUIが「AIっぽい」かを8項目で点検できる",
+   "reminded": []
+  },
+  {
+   "id": "e7fbe59ab5a69679",
+   "url": "https://luka0x12.github.io/Lyra/",
+   "title": "14歳が3060Tiだけで言語モデルを自作。326Mを178時間で学習した設計と失敗の記録",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-07",
+   "slot": "10",
+   "deadline": null,
+   "source": "Lyra-326M 技術文書（Luka氏）／GIGAZINE",
+   "note": "ゲーミングPC級のGPU1枚でLLMを作る道のりが、数字で追える",
+   "reminded": []
+  },
+  {
+   "id": "566a41d663e86997",
+   "url": "https://nyosegawa.com/posts/recent-writing-and-development/",
+   "title": "エージェントを巻きすぎない。逆瀬川氏がたどり着いた、コーディングエージェントとの付き合い方",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-07",
+   "slot": "10",
+   "deadline": null,
+   "source": "逆瀬川ちゃん（@gyakuse）のブログ／はてブ",
+   "note": "足し算で膨らむ設定を見直す、実体験ベースのヒント",
+   "reminded": []
+  },
+  {
+   "id": "b80fe27342d851dc",
+   "url": "https://cactuscompute.com/blog/mirage",
+   "title": "22MBで画面を読む視覚モデル「Mirage」。物体検出も文字読み取りも1回で出す",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-07",
+   "slot": "10",
+   "deadline": null,
+   "source": "Cactus Compute ブログ",
+   "note": "サーバーなしでカメラ画像を理解させたい作品の下調べになる",
+   "reminded": []
+  },
+  {
+   "id": "1626b5b17b29bccb",
+   "url": "https://www.4gamer.net/games/991/G999104/20261202036/",
+   "title": "インディーは中国でどう売る？ COREBLAZERが語った価格帯・規制・SNSの使い分け",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-07",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（Indie Developers Conference 2026）",
+   "note": "海外展開の最初の一歩が、数字と手順で分かる",
+   "reminded": []
+  },
+  {
+   "id": "11c20ef1d3844e6d",
+   "url": "https://www.gamebusiness.jp/article/2026/12/05/29016.html",
+   "title": "謎解きは序盤だけ配信OK。『レイトン教授と蒸気の新世界』の投稿ガイドラインと賛否",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-07",
+   "slot": "10",
+   "deadline": null,
+   "source": "GameBusiness.jp",
+   "note": "配信と作品の核の守り方、プロの判断と賛否が分かる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -7821,6 +7916,13 @@
    "slot": "learn",
    "date": "2026-12-07",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261207-10-091656",
+   "slot": "10",
+   "date": "2026-12-07",
+   "count": 7,
    "status": "ok"
   }
  ],
@@ -9338,6 +9440,27 @@
    "area": "shader",
    "theme": "テッセレーション",
    "date": "2026-12-06"
+  },
+  {
+   "term": "std::format（型安全な書式化）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "文字列の整形（std::format）",
+   "date": "2026-12-07"
+  },
+  {
+   "term": "std::formatter の特殊化（自作型を書式化）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "文字列の整形（std::format）",
+   "date": "2026-12-07"
+  },
+  {
+   "term": "std::format_to_n（固定バッファへの整形）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "文字列の整形（std::format）",
+   "date": "2026-12-07"
   }
  ],
  "quiz": [
