@@ -7089,6 +7089,71 @@
    "source": "GameBusiness.jp",
    "note": "配信と作品の核の守り方、プロの判断と賛否が分かる",
    "reminded": []
+  },
+  {
+   "id": "e6b0a4bc10bb9865",
+   "url": "https://zenn.dev/ruccho/articles/unity-coreclr-features",
+   "title": "UnityがCoreCLRへ。C# 14／.NET 10で使えるようになる機能と落とし穴",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-07",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（ruccho／Unity Advent Calendar 2026）",
+   "note": "Unity 7に備えて、今のうちに知っておきたいC#の新機能と罠",
+   "reminded": []
+  },
+  {
+   "id": "0bc16ee39eba6508",
+   "url": "https://www.docswell.com/s/UnityJapan/Z1QGE8-2026-11-17-184813",
+   "title": "草・雲・24時間ライティングをモバイルで。『hololive Dreams』の背景技術",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-07",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unite Tokyo 2026 講演スライド（QualiArts 中野悠氏／Unity Japan）",
+   "note": "草のカリングと時刻補間の設計から、背景づくりの発想を学べる",
+   "reminded": []
+  },
+  {
+   "id": "273ee515689f8c9f",
+   "url": "https://tech.findy.co.jp/entry/2026/12/07/070000",
+   "title": "Claude Codeのトークン節約を480回測ったら、効いたツールはゼロだった",
+   "category": "ai_howto",
+   "importance": 5,
+   "date": "2026-12-07",
+   "slot": "17",
+   "deadline": null,
+   "source": "Findy Tech Blog",
+   "note": "「入れれば節約になる」を実測で疑う。自分のログを集計する第一歩に",
+   "reminded": []
+  },
+  {
+   "id": "2d3471f0edba5135",
+   "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261207",
+   "title": "AIの「問題なし」をどこまで信じるか。食べログのE2E検証で見つかった落とし穴",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-07",
+   "slot": "17",
+   "deadline": null,
+   "source": "Tabelog Tech Blog（食べログ Advent Calendar 2026）",
+   "note": "「通過しました」を鵜呑みにしない。AIの検証を検証する具体的な手順",
+   "reminded": []
+  },
+  {
+   "id": "9dfdee8a5b49a888",
+   "url": "https://mud.co.uk/richard/hcds.htm",
+   "title": "プレイヤーを4タイプで考える定番論文『Hearts, Clubs, Diamonds, Spades』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-07",
+   "slot": "17",
+   "deadline": null,
+   "source": "Richard Bartle 本人のサイト（mud.co.uk）",
+   "note": "自分のゲームが誰に報いているのかを考える、設計の最初の物差し",
+   "reminded": []
   }
  ],
  "batches": [
@@ -7923,6 +7988,13 @@
    "slot": "10",
    "date": "2026-12-07",
    "count": 7,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261207-17-161628",
+   "slot": "17",
+   "date": "2026-12-07",
+   "count": 5,
    "status": "ok"
   }
  ],
@@ -9460,6 +9532,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "文字列の整形（std::format）",
+   "date": "2026-12-07"
+  },
+  {
+   "term": "FP16スワップチェーンとscRGB",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "HDR出力とスワップチェーンの色空間",
+   "date": "2026-12-07"
+  },
+  {
+   "term": "HDR10出力（SetColorSpace1）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "HDR出力とスワップチェーンの色空間",
+   "date": "2026-12-07"
+  },
+  {
+   "term": "SDR基準白レベルの合わせ込み",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "HDR出力とスワップチェーンの色空間",
    "date": "2026-12-07"
   }
  ],
