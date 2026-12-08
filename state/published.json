@@ -7587,6 +7587,19 @@
    "source": "Hacker News（Ask HN）388pt・353コメント",
    "note": "AIの腕前と専門知識のどちらが効くか、両論と具体的な助言が読める",
    "reminded": []
+  },
+  {
+   "id": "a35c83a323da1c2e",
+   "url": "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece",
+   "title": "ナラティブデザイナーがUnrealで5分の試作を作り、ポートフォリオにした方法",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-09",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Game Developer",
+   "note": "書き手が遊べる試作を作って、ポートフォリオにするまでの実例",
+   "reminded": []
   }
  ],
  "batches": [
@@ -8477,6 +8490,13 @@
    "slot": "22",
    "date": "2026-12-08",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261209-learn-064641",
+   "slot": "learn",
+   "date": "2026-12-09",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -12831,6 +12851,90 @@
    "track": "planner",
    "level": "応用",
    "q": "運営型ゲームの友達招待で、1 人のユーザーが平均 4 人に招待を送り、そのうち 25% がインストールして遊び始める。バイラル係数（K 係数 = 1 人あたりの招待数 × 招待から"
+  },
+  {
+   "id": "765e0a01801a",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードを実行したときの出力は？（C++20 以降、必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "3d5fde6e8065",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "89e601958887",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "描画中に、ラスタライザーのカリングモードを「背面カリング」から「両面描画」に切り替えたい。Direct3D 12 での標準的な方法として正しいのは？（ビューポートなど、コマンドリス"
+  },
+  {
+   "id": "35aed391b468",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "DX12 のゲームで、Present から DXGI_ERROR_DEVICE_REMOVED が返ってきた。デバイスが取り除かれた原因（ドライバーのハングやリセットなど）を調べる"
+  },
+  {
+   "id": "455b81042424",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "HLSL で asuint(1.0f) が返す値は？（float は IEEE 754 の 32 ビット表現とする）"
+  },
+  {
+   "id": "ad70073b5a31",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "Shader Model 6.10 の環境で、コンピュートシェーダーが従来の上限 32KB を超える groupshared メモリを使いたい。シェーダー側で、そのシェーダーが使う"
+  },
+  {
+   "id": "637a3e807339",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "同じメッシュとテクスチャを使う木を 1 万本置くゲームで、木 1 本ごとの構造体にメッシュやテクスチャのデータを丸ごと持たせるのはメモリの無駄が大きい。「フライウェイトパターン」の"
+  },
+  {
+   "id": "a20da329bbe9",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "ピクセルシェーダーが UAV（RWTexture2D）へ書き込む描画パスで、深度テストを有効にしている。前面の不透明な物体に隠れて深度テストに落ちるピクセルでは、ピクセルシェーダー"
+  },
+  {
+   "id": "11ae370b6180",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "HLSL の reflect(i, n) は、i − 2·n·dot(i, n) を返す（n は正規化済みとする）。入射ベクトル i = (1, −1, 0) が、法線 n = ("
+  },
+  {
+   "id": "22442a3a6c22",
+   "topic": "biz",
+   "track": "planner",
+   "level": "発展",
+   "q": "広告費 200 万円をかけて新規ユーザーを獲得したところ、そのユーザーたちの「インストール後 7 日間の課金合計」が 150 万円だった。D7 時点の ROAS（広告費用対効果＝売"
+  },
+  {
+   "id": "f7e142ae83f9",
+   "topic": "ux",
+   "track": "planner",
+   "level": "基礎",
+   "q": "ドナルド・ノーマンは、2013 年の改訂版で「アフォーダンス」とは別に、操作できる場所や方法を見た目で伝える手がかり（例：ボタンの影やへこみ、ドアの取っ手の形）に名前を付けた。この"
+  },
+  {
+   "id": "5d21a220a229",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "発展",
+   "q": "ゲームの主人公のモノローグが、実際の出来事と食い違っていたことに、終盤でプレイヤーが気づく。語り手の話をそのまま信用できなくなる、この語りの手法を何と呼ぶ？"
   }
  ],
  "themes": [
@@ -12937,16 +13041,20 @@
   {
    "date": "2026-12-08",
    "title": "ちいさな嘘"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "期限つきの宝物"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 137,
-  "mechanic": 137,
-  "theme": 137,
-  "constraint": 137,
-  "feeling": 135,
-  "prompt": 135
+  "genre": 142,
+  "mechanic": 142,
+  "theme": 142,
+  "constraint": 142,
+  "feeling": 140,
+  "prompt": 140
  },
  "last_daily_mail": "2026-12-08",
  "specials": [
