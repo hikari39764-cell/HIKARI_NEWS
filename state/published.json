@@ -2020,7 +2020,9 @@
    "deadline": "2026-12-15",
    "source": "itch.io（INTJT2）",
    "note": "参加条件：誰でも・エンジン自由。HTML5版の提出が必須、AI使用は歓迎",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "0abeaa08541b4644",
@@ -5515,7 +5517,9 @@
    "deadline": "2026-12-15",
    "source": "AUTOMATON",
    "note": "無料で触れる国産C++エンジンの条件と公開日が分かる。エンジン比較の題材にも",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "17b8966b4e2bd4f4",
@@ -7284,6 +7288,110 @@
    "source": "4Gamer.net",
    "note": "企画に活かせる視点：手がかりを絞ると、観察そのものが遊びになる",
    "reminded": []
+  },
+  {
+   "id": "a309e17eedca08fc",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "title": "Cohere「Transcribe 2」公開。Apache 2.0で日本語も使える音声認識モデル",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "10",
+   "deadline": null,
+   "source": "Cohere Blog",
+   "note": "日本語も使える無料の音声認識。字幕や音声操作の試作に",
+   "reminded": []
+  },
+  {
+   "id": "aecdbff9b2e95236",
+   "url": "https://zenn.dev/nexta_/articles/81ee5a9d102667",
+   "title": "Claude Codeで実装日数は3割減。でも「楽になったか」は日数に出なかった",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn",
+   "note": "AI導入の効果を「日数」だけで測らない。計測の考え方が学べる",
+   "reminded": []
+  },
+  {
+   "id": "40bcf391c440e771",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "title": "モデルを「道具の使い方」に慣れさせる軽量LoRA。Hugging Faceの「ハーネスアダプタ」",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-08",
+   "slot": "10",
+   "deadline": null,
+   "source": "Hugging Face Blog",
+   "note": "AIエージェントの「道具の使い方」を学習で鍛える。仕組みと約10ドルの試し方",
+   "reminded": []
+  },
+  {
+   "id": "0ef0ae43bddf396d",
+   "url": "https://gigazine.net/news/20261207-browseros-neo/",
+   "title": "AIエージェントにブラウザを任せる無料OSS「BrowserOS neo」。録画で失敗の場所も追える",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-08",
+   "slot": "10",
+   "deadline": null,
+   "source": "GIGAZINE",
+   "note": "エージェントにブラウザ作業を任せる入口。試す前の注意点も",
+   "reminded": []
+  },
+  {
+   "id": "5dac6f6675118c17",
+   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+   "title": "サンゴ礁の現場で起きていた「バイブコーディング」。エンジニアが学ぶ4つの視点",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-08",
+   "slot": "10",
+   "deadline": null,
+   "source": "fig.blue（個人ブログ）",
+   "note": "非エンジニアがAIで作る時代、作る側は何を意識するか",
+   "reminded": []
+  },
+  {
+   "id": "337f6fbf58c390ed",
+   "url": "https://automaton-media.com/articles/newsjp/20261207-483236/",
+   "title": "2026年のコンソール市場、買い切りは＋24％、ゲーム内課金は−15.4％。Newzooの見立て",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON（Newzooレポートの紹介）",
+   "note": "買い切りと課金、どちらが伸びているか。企画の前に知りたい数字",
+   "reminded": []
+  },
+  {
+   "id": "2ce2b75cf0766ac7",
+   "url": "https://www.4gamer.net/games/064/G106425/20261207034/",
+   "title": "詐欺グループの面接官になる『Now Hiring』。会話ログと数値で選択を物語に変える",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer",
+   "note": "システムそのものを物語にする設計。2人開発の作り直しも参考に",
+   "reminded": []
+  },
+  {
+   "id": "36de737bc1261d02",
+   "url": "https://www.4gamer.net/games/055/G105577/20261207046/",
+   "title": "手札の虫が勝手に隣を食べて育つ。ほぼ1人開発のデッキ構築『バード・アリーナ』の設計",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer",
+   "note": "「手札が勝手に動く」不自由が面白さになる。小さな試作で真似しやすい",
+   "reminded": []
   }
  ],
  "batches": [
@@ -8146,6 +8254,13 @@
    "slot": "learn",
    "date": "2026-12-08",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261208-10-091626",
+   "slot": "10",
+   "date": "2026-12-08",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -9726,6 +9841,27 @@
    "area": "shader",
    "theme": "タイリングとパターン生成",
    "date": "2026-12-07"
+  },
+  {
+   "term": "mt19937 と uniform_int_distribution",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "乱数と再現性",
+   "date": "2026-12-08"
+  },
+  {
+   "term": "seed_seq（シードの初期化）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "乱数と再現性",
+   "date": "2026-12-08"
+  },
+  {
+   "term": "分布クラスに頼らない再現性",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "乱数と再現性",
+   "date": "2026-12-08"
   }
  ],
  "quiz": [
