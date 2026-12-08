@@ -7392,6 +7392,123 @@
    "source": "4Gamer",
    "note": "「手札が勝手に動く」不自由が面白さになる。小さな試作で真似しやすい",
    "reminded": []
+  },
+  {
+   "id": "a677af55c524c3aa",
+   "url": "https://www.docswell.com/s/CAPCOM_RandD/59NP2W-RE2026-WEST-2",
+   "title": "RE ENGINEはなぜ「C++とC#」の二刀流か。カプコンが語る高速開発と高性能の両立",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "17",
+   "deadline": null,
+   "source": "CAPCOM R&D（RE:2026・Docswell）",
+   "note": "巨大タイトルがC++とC#をどう使い分け、何秒で回しているか数字で学べる",
+   "reminded": []
+  },
+  {
+   "id": "004bb8105e189eb8",
+   "url": "https://www.docswell.com/s/UnityJapan/53JWYM-2026-11-16-235027",
+   "title": "URPが「焼かないGI」を持つ。Unity 7世代のSurface Cache GIと、画面効果の調整の勘所",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Japan（Unite Tokyo 2026・Docswell）",
+   "note": "焼かないGIと画面効果を「どの順で軽くするか」まで教えてくれる実戦資料",
+   "reminded": []
+  },
+  {
+   "id": "67ef4690b6174901",
+   "url": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162658.html",
+   "title": "Windowsのコピー「残り時間」が当たらない理由。元開発者がXで語った推定の仕組み",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-08",
+   "slot": "17",
+   "deadline": null,
+   "source": "窓の杜（X @davepl1968 の投稿を紹介）",
+   "note": "ロード画面の「残り○秒」を断言しない理由が、元開発者の実体験で分かる",
+   "reminded": []
+  },
+  {
+   "id": "862a26377ecb2c8e",
+   "url": "https://cgworld.jp/flashnews/01-202612-Houdini-T-REX.html",
+   "title": "モデリングしたT-Rexを「ガウシアンスプラット」にして動かす。SideFXのHoudini 22ハイブリッド手法",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-08",
+   "slot": "17",
+   "deadline": null,
+   "source": "CGWORLD（SideFXのチュートリアルを紹介）",
+   "note": "新技術を「既存の制作工程に差し込む」発想が、具体的な工程順で見える",
+   "reminded": []
+  },
+  {
+   "id": "24e6ff41bb7855ac",
+   "url": "https://www.docswell.com/s/CAPCOM_RandD/ZPR1YG-RE2026-WEST-3",
+   "title": "AIに「ゲームを遊んで確かめさせる」。カプコンの自律プレイAIは画面と音で判断する",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "17",
+   "deadline": null,
+   "source": "CAPCOM R&D（RE:2026・Docswell）",
+   "note": "試すなら、シード固定のボットで「同じ条件で何度も遊ぶ」テストから始めよう",
+   "reminded": []
+  },
+  {
+   "id": "7124f2490a92c601",
+   "url": "https://engineering.nature.global/entry/claude-code-mac-translator",
+   "title": "Claude Codeを「翻訳エンジン」として自作アプリに組み込む。⌘C二回で起動するMac翻訳アプリの作り方",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "17",
+   "deadline": null,
+   "source": "Nature Engineering Blog",
+   "note": "試すなら、AIを呼ぶ前に「不要な入力を削る」と「待機で隠す」の二つを真似しよう",
+   "reminded": []
+  },
+  {
+   "id": "46a0763f3ab7aef8",
+   "url": "https://unity.com/blog/2d-vs-3d-games",
+   "title": "初めてのAI製ゲーム、2Dと3Dどちらで始める？ Unityが整理した「確認する量」の違い",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-08",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "試すなら、AIに頼む前に「視点・操作・カメラ」を一行で決めておこう",
+   "reminded": []
+  },
+  {
+   "id": "bf4a7255f05cb6f4",
+   "url": "https://tech-blog.monotaro.com/entry/2026/12/08/090000",
+   "title": "「AIの成果物に責任を持つ」を分解する。確認・運用・説明の6項目チェック",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "17",
+   "deadline": null,
+   "source": "MonotaRO Tech Blog",
+   "note": "試すなら、AI製の機能を「通しで遊ぶ」確認と、採用理由のメモをセットにしよう",
+   "reminded": []
+  },
+  {
+   "id": "3f9dbf7e4bfae57d",
+   "url": "https://gameprogrammingpatterns.com/observer.html",
+   "title": "イベントの「通知」を切り離す。『Game Programming Patterns』のObserverの章",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "17",
+   "deadline": null,
+   "source": "Game Programming Patterns（Robert Nystrom）",
+   "note": "UnityEventやGodotのシグナルが「なぜこの形か」を、罠とセットで説明してくれる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -8261,6 +8378,13 @@
    "slot": "10",
    "date": "2026-12-08",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261208-17-161759",
+   "slot": "17",
+   "date": "2026-12-08",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -9861,6 +9985,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "乱数と再現性",
+   "date": "2026-12-08"
+  },
+  {
+   "term": "アダプターの選択（EnumAdapterByGpuPreference）",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "デバイス作成と機能チェック",
+   "date": "2026-12-08"
+  },
+  {
+   "term": "シェーダーモデルの問い合わせ（D3D12_FEATURE_DATA_SHADER_MODEL）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "デバイス作成と機能チェック",
+   "date": "2026-12-08"
+  },
+  {
+   "term": "CD3DX12FeatureSupport（機能チェックのヘルパー）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "デバイス作成と機能チェック",
    "date": "2026-12-08"
   }
  ],
