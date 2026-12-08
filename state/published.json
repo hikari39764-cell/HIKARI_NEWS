@@ -7509,6 +7509,84 @@
    "source": "Game Programming Patterns（Robert Nystrom）",
    "note": "UnityEventやGodotのシグナルが「なぜこの形か」を、罠とセットで説明してくれる",
    "reminded": []
+  },
+  {
+   "id": "c0d283a7e7900dfe",
+   "url": "https://bsky.app/profile/bottosson.bsky.social/post/3n43pazlpek2z",
+   "title": "地形テクスチャの繰り返しを消す。16枚の「角タイル」と最小カットの継ぎ目づくり",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-08",
+   "slot": "22",
+   "deadline": null,
+   "source": "Bluesky @bottosson.bsky.social（#gamedev スレッド）",
+   "note": "同じ模様が並んで見える問題を、16枚のタイルで消すやり方が見られる",
+   "reminded": []
+  },
+  {
+   "id": "b5a19df4ec820eb8",
+   "url": "https://note.com/planetary_gear/n/n68d88508a574",
+   "title": "「ルールをどう守らせるか」もゲームデザイン。非公開情報と信義則を分解した長文",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "22",
+   "deadline": null,
+   "source": "note 遊星歯車機関（文・xcloche）／はてブゲーム人気",
+   "note": "「ルールを守らせる仕組み」自体がデザインだと分かる、事例の多い一本",
+   "reminded": []
+  },
+  {
+   "id": "36b582f52c6c2bd3",
+   "url": "https://zhoujingyu.com/nedo/",
+   "title": "布シミュレーションをニューラルで反復する。約11万パラメータで多層衣装が高速、貫通ゼロ",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-08",
+   "slot": "22",
+   "deadline": null,
+   "source": "Neural Deformable Optimizer（作者ページ）／Hacker News 132pt",
+   "note": "布の物理の「速さと安定性」の綱引きを、失敗例つきで見られる",
+   "reminded": []
+  },
+  {
+   "id": "9700d2dbc1e9ca0e",
+   "url": "https://bsky.app/profile/totter87.bsky.social/post/3n44hub7fac2u",
+   "title": "レベルデザイン入門書の第3版が登場。チュートリアルと「遊び心」の章を追加",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-08",
+   "slot": "22",
+   "deadline": null,
+   "source": "Bluesky @totter87.bsky.social（著者本人の投稿）",
+   "note": "レベルデザインを学ぶ人が次に読む1冊の候補。新章の中身も著者が説明している",
+   "reminded": []
+  },
+  {
+   "id": "600dfbeb1e6f308f",
+   "url": "https://gigazine.net/news/20261208-claude-code-bug-report/",
+   "title": "Claude Codeが頼んでいないフィードバック下書きでトークンを使う、との指摘。切る手順は1つ",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-08",
+   "slot": "22",
+   "deadline": null,
+   "source": "GIGAZINE（Xの指摘を紹介）／はてブIT人気",
+   "note": "AIツールの既定設定を見直すきっかけに。切り方は/configの1か所",
+   "reminded": []
+  },
+  {
+   "id": "d4327896f5ce6dfe",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "title": "「AIを使う腕前は関係ない？」HNで350件超の議論。決め手は専門知識と、小さく分ける力",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-08",
+   "slot": "22",
+   "deadline": null,
+   "source": "Hacker News（Ask HN）388pt・353コメント",
+   "note": "AIの腕前と専門知識のどちらが効くか、両論と具体的な助言が読める",
+   "reminded": []
   }
  ],
  "batches": [
@@ -8390,6 +8468,13 @@
   {
    "branch": "claude/special-20261208-special-181538",
    "slot": "special",
+   "date": "2026-12-08",
+   "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261208-22-211524",
+   "slot": "22",
    "date": "2026-12-08",
    "count": 6,
    "status": "ok"
@@ -10013,6 +10098,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "デバイス作成と機能チェック",
+   "date": "2026-12-08"
+  },
+  {
+   "term": "Texture2DMS と Load（サンプル指定の読み出し）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "MSAA（マルチサンプル）とピクセルシェーダー",
+   "date": "2026-12-08"
+  },
+  {
+   "term": "SV_SampleIndex（サンプル番号の入力）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "MSAA（マルチサンプル）とピクセルシェーダー",
+   "date": "2026-12-08"
+  },
+  {
+   "term": "SV_Coverage（カバレッジマスクの入出力）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "MSAA（マルチサンプル）とピクセルシェーダー",
    "date": "2026-12-08"
   }
  ],
@@ -12842,7 +12948,7 @@
   "feeling": 135,
   "prompt": 135
  },
- "last_daily_mail": "2026-12-07",
+ "last_daily_mail": "2026-12-08",
  "specials": [
   {
    "date": "2026-11-16",
