@@ -5179,7 +5179,9 @@
    "deadline": "2026-12-16",
    "source": "任天堂 新卒採用サイト",
    "note": "対象は在学生（1・2年生もOK）／参加は選考に影響せず／マイページから予約",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "de85e4d2625fe887",
@@ -6078,7 +6080,9 @@
    "deadline": "2026-12-16",
    "source": "CyberAgent ゲーム・エンタメ事業部 クリエイターサイト",
    "note": "対象：クリエイター（学生可否は要確認）／条件：交流目的で参加／応募：フォームから12/16 18:00まで",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "bc75901504e64b43",
@@ -7248,7 +7252,9 @@
    "deadline": "2026-12-16",
    "source": "任天堂 採用情報",
    "note": "対象：28卒の理工系／ものづくり経験が条件／選考には影響なし／12/16正午まで",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "2171b105223855a9",
@@ -7599,6 +7605,123 @@
    "deadline": null,
    "source": "Game Developer",
    "note": "書き手が遊べる試作を作って、ポートフォリオにするまでの実例",
+   "reminded": []
+  },
+  {
+   "id": "fae2b7666b01142d",
+   "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+   "title": "AIエージェントへの「念のための指示」は逆効果になりうる。Claude公式ブログの検証",
+   "category": "ai",
+   "importance": 5,
+   "date": "2026-12-09",
+   "slot": "10",
+   "deadline": null,
+   "source": "claude.dev Blog（Lance Martin）",
+   "note": "「念のため」の指示が、精度を上げずコストだけ増やす。削る前の点検に",
+   "reminded": []
+  },
+  {
+   "id": "babec62046a1ec5f",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "title": "画像生成AI「Nano Banana 3」登場。レイヤー分割と透過背景で、素材の一部だけ直せる",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-09",
+   "slot": "10",
+   "deadline": null,
+   "source": "Google（公式ブログ）",
+   "note": "素材の一部だけ直せるAI。まず透過アイコンを作って、ゲームに置けるか試す",
+   "reminded": []
+  },
+  {
+   "id": "bb3d53942d34235a",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "title": "AI利用の1年間を数字で見る。OpenRouter「State of AI 2026」で分かったこと",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "10",
+   "deadline": null,
+   "source": "OpenRouter",
+   "note": "高いモデルだけが使われているわけではない。モデルの使い分けを考えるデータ",
+   "reminded": []
+  },
+  {
+   "id": "1df66038322e2d1f",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "title": "ローカルのAIは仕事で使えるか。Qwen4を実務タスクでクラウドモデルと比べた記録",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "10",
+   "deadline": null,
+   "source": "klabbet（個人ブログ）",
+   "note": "無料のローカルAIで実務はどこまで？ 負けた原因が「推測力」という点が参考に",
+   "reminded": []
+  },
+  {
+   "id": "2f9ccdae5d651ab7",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "title": "GitHub Copilotが「モデルの自動選択」を正式提供。下書きと採点を分ける仕組み",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "10",
+   "deadline": null,
+   "source": "GitHub Blog",
+   "note": "下書き→採点→不合格だけ強いモデルで直す。手動でもまねできる使い分け",
+   "reminded": []
+  },
+  {
+   "id": "aa414aac9a3ce8f1",
+   "url": "https://automaton-media.com/articles/interviewsjp/warframe-tau-20261209-483508/",
+   "title": "14年続く『Warframe』が毎回ジャンルを変える理由。大型更新「Tau」開発者の設計判断",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON（Digital Extremes インタビュー）",
+   "note": "14年続くゲームの更新設計。「新しさ」と「らしさ」のバランスの取り方に学べる",
+   "reminded": []
+  },
+  {
+   "id": "433738c86f4449e3",
+   "url": "https://gamesbeat.com/2200-years-of-studio-history-have-been-lost-in-203-closures-since-2022-amir-satvat/",
+   "title": "2022年以降、203のスタジオが閉鎖。平均58人・寿命11年、3分の1強は買収後だった",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "10",
+   "deadline": null,
+   "source": "GamesBeat（Amir Satvat氏の集計）",
+   "note": "閉じたのは「若い会社」より中堅が多い。進路を見る目を養う数字",
+   "reminded": []
+  },
+  {
+   "id": "79e5c5510158a594",
+   "url": "https://automaton-media.com/articles/newsjp/20261208-483441/",
+   "title": "逆農業ゲーム『Unharvest』が同接5000人。体験版は大好評、製品版は74%にとどまった理由",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "体験版が大好評でも、製品版では評価が割れた。「増える量」の設計を考える材料",
+   "reminded": []
+  },
+  {
+   "id": "e0c48180ca6f9695",
+   "url": "https://game.watch.impress.co.jp/docs/news/2162861.html",
+   "title": "元Blizzard幹部のスタジオが閉鎖。アーリーアクセス開始からわずか約10日で資金が尽きた",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-09",
+   "slot": "10",
+   "deadline": null,
+   "source": "GAME Watch",
+   "note": "出す時期を資金で決めたとき、何が起きるか。公開の基準を数字で決める練習に",
    "reminded": []
   }
  ],
@@ -8497,6 +8620,13 @@
    "slot": "learn",
    "date": "2026-12-09",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261209-10-091550",
+   "slot": "10",
+   "date": "2026-12-09",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -10140,6 +10270,27 @@
    "area": "shader",
    "theme": "MSAA（マルチサンプル）とピクセルシェーダー",
    "date": "2026-12-08"
+  },
+  {
+   "term": "std::array（固定長配列）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "固定長の配列と多次元ビュー",
+   "date": "2026-12-09"
+  },
+  {
+   "term": "std::to_array（C++20）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "固定長の配列と多次元ビュー",
+   "date": "2026-12-09"
+  },
+  {
+   "term": "std::mdspan（C++23）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "固定長の配列と多次元ビュー",
+   "date": "2026-12-09"
   }
  ],
  "quiz": [
