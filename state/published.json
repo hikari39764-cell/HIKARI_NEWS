@@ -7723,6 +7723,110 @@
    "source": "GAME Watch",
    "note": "出す時期を資金で決めたとき、何が起きるか。公開の基準を数字で決める練習に",
    "reminded": []
+  },
+  {
+   "id": "55faa1fbc1f35fe4",
+   "url": "http://docswell.com/s/CAPCOM_RandD/KPRPE4-RE2026-EAST-7",
+   "title": "草の火事も風も地形に反応する。カプコンのGPUシミュレーション「VORTEXEL」の設計",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-09",
+   "slot": "17",
+   "deadline": null,
+   "source": "CAPCOM R&D（RE:2026 登壇資料／Docswell）",
+   "note": "『モンハン』の草火事と風が、少ないメモリでどう動くかが分かる",
+   "reminded": []
+  },
+  {
+   "id": "1eea7ebfb60a907c",
+   "url": "https://devblogs.microsoft.com/directx/directstorage-1-4-and-the-game-asset-conditioning-library-1-2-are-now-available/",
+   "title": "DirectStorage 1.4が正式版に。Zstd対応と、BCnテクスチャを最大約半分にするGACL",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-09",
+   "slot": "17",
+   "deadline": null,
+   "source": "DirectX Developer Blog（Microsoft）",
+   "note": "配布サイズを減らす具体的な手段と、その使い分けが学べる",
+   "reminded": []
+  },
+  {
+   "id": "61008cbf2bac323c",
+   "url": "https://erfan-ahmadi.github.io/blog/templates-in-gpu-shaders/",
+   "title": "HLSLのテンプレートで、GPUの機能やデータの置き場所の違いを吸収する。Nablaの設計",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "17",
+   "deadline": null,
+   "source": "Erfan Ahmadi（個人ブログ）",
+   "note": "シェーダーの重複コードを減らす設計の考え方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "98d4f58f30db6ffa",
+   "url": "https://levtech.jp/media/detail_980/",
+   "title": "AIにテストを書かせると「通るだけ」になる。受け入れテストと二重ループで防ぐ運用",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-09",
+   "slot": "17",
+   "deadline": null,
+   "source": "レバテックLAB",
+   "note": "試すなら：実装を見せずにAIへテストだけ書かせてみる",
+   "reminded": []
+  },
+  {
+   "id": "24a0d379a503ad29",
+   "url": "https://unity.com/blog/game-audio-for-beginners",
+   "title": "AIでゲームを作るときは「音」も言葉にする。Unity公式が示す、プロンプトの書き方と5つの決めごと",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "試すなら：3つの操作に鳴らしたい音を、一文ずつ書き足す",
+   "reminded": []
+  },
+  {
+   "id": "411f1c22fb357766",
+   "url": "https://tech.speee.jp/entry/think-before-you-automate%3A",
+   "title": "AI自動化の「成功事例」が成果に届かなかった理由。作業をAIに置き換える前に、なくせないかを考える",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "17",
+   "deadline": null,
+   "source": "Speee DEVELOPER BLOG",
+   "note": "試すなら：毎週の作業を「なくす・残す・任せる」に仕分ける",
+   "reminded": []
+  },
+  {
+   "id": "628c75cb5496192b",
+   "url": "https://qiita.com/takasuke22/items/9ebb12ddc06afc622ed3",
+   "title": "AIに「おすすめ」を聞く前に「地図」を作らせる。新しい分野を学び始める6ステップ",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "試すなら：学びたい分野で「推薦なし」の地図づくりを頼む",
+   "reminded": []
+  },
+  {
+   "id": "7ccdad2d51659dc1",
+   "url": "https://tinysubversions.com/spelunkyGen/",
+   "title": "『Spelunky』のレベル生成を解剖。4×4の部屋と「必ず解ける道」から作る",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-09",
+   "slot": "17",
+   "deadline": null,
+   "source": "Darius Kazemi（tinysubversions.com）",
+   "note": "「必ず解ける」乱数生成の基本が、16部屋で分かる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -8627,6 +8731,13 @@
    "slot": "10",
    "date": "2026-12-09",
    "count": 9,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261209-17-161731",
+   "slot": "17",
+   "date": "2026-12-09",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -10290,6 +10401,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "固定長の配列と多次元ビュー",
+   "date": "2026-12-09"
+  },
+  {
+   "term": "ミップマップとMipLevels",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "ミップマップとサブリソース",
+   "date": "2026-12-09"
+  },
+  {
+   "term": "MostDetailedMipとResourceMinLODClamp",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "ミップマップとサブリソース",
+   "date": "2026-12-09"
+  },
+  {
+   "term": "サブリソース番号とミップ別UAV",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "ミップマップとサブリソース",
    "date": "2026-12-09"
   }
  ],
