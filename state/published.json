@@ -7905,6 +7905,32 @@
    "source": "Hacker News（Ask HN）",
    "note": "「作っても届かない」不安に、開発者たちが返した具体策",
    "reminded": []
+  },
+  {
+   "id": "15ce191e1dcda1a9",
+   "url": "https://devblogs.microsoft.com/directx/warp-is-now-redistributable-with-your-windows-applications/",
+   "title": "「WARP」が製品に同梱できるようになった：GPUがない環境でも Direct3D 12 を動かす“保険”の作り方",
+   "category": "programmer",
+   "importance": 3,
+   "date": "2026-12-10",
+   "slot": "learn",
+   "deadline": null,
+   "source": "DirectX Developer Blog",
+   "note": "プログラマーとして押さえておきたい点：GPU がない環境で動かす“保険”を、製品に同梱できる",
+   "reminded": []
+  },
+  {
+   "id": "2a08a4d35e78e423",
+   "url": "https://unity.com/blog/hell-maiden-unity-timeline-level-design",
+   "title": "『Hell Maiden』の進行設計：Unity の Timeline を「12分間の進行表」にして、ウェーブもボスも時間軸で組む",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-10",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "企画に活かせる視点：敵の出現を“配列”ではなく“時間軸の表”で持つと、バランス調整が速くなる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -8830,6 +8856,13 @@
    "slot": "22",
    "date": "2026-12-09",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261210-learn-064701",
+   "slot": "learn",
+   "date": "2026-12-10",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -13331,6 +13364,90 @@
    "track": "planner",
    "level": "発展",
    "q": "ゲームの主人公のモノローグが、実際の出来事と食い違っていたことに、終盤でプレイヤーが気づく。語り手の話をそのまま信用できなくなる、この語りの手法を何と呼ぶ？"
+  },
+  {
+   "id": "a0259596eebf",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードを実行したときの出力は？（C++17 以降、必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "4685f1b33574",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "ID3D12GraphicsCommandList::ExecuteIndirect を、MaxCommandCount = 100 と、NULL ではない pCountBuffe"
+  },
+  {
+   "id": "ba22ef5ea65d",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の HLSL コードで、a と b の値の組み合わせとして正しいのは？"
+  },
+  {
+   "id": "372205d0ca0c",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次の HLSL コードで、r の値は？"
+  },
+  {
+   "id": "bc9ffa94a250",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "フレームごとのリニア（アリーナ）アロケータ（ポインタを進めて確保し、reset() で先頭に戻して一括解放する）の領域に、placement new で std::vector<i"
+  },
+  {
+   "id": "d9383da81485",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "ゲーム内の経過時間を 32 ビットの float 変数に、毎フレーム deltaTime（約 1/60 秒）ずつ足して持っている。つけっぱなしで 2 日近く（約 40 時間）以上経"
+  },
+  {
+   "id": "b3d414a304f9",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "3 次元ベクトル v = (0, 0, 0) を、「v ÷ （v の長さ）」で正規化しようとした（IEEE 754 の 32 ビット float で計算する）。各成分の結果として正"
+  },
+  {
+   "id": "c538cdbb105c",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "面の法線 n = (1, 1, 0) と、その面に沿う接線 t = (1, −1, 0)（n·t = 0）がある。この面を持つモデルを、x 方向だけ 2 倍にする拡大縮小行列 S "
+  },
+  {
+   "id": "b67fd2c0f71e",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "要素数 1 万個の整数のコンテナに、「値の大小で並べた順序を保ったまま」新しい値を挿入する処理を大量に行う。挿入位置は先頭から線形に探して決める。std::list は途中への挿入"
+  },
+  {
+   "id": "2cfd5b7e2621",
+   "topic": "design",
+   "track": "planner",
+   "level": "基礎",
+   "q": "対戦ゲームの強すぎるキャラを調整する。「攻撃力」「移動速度」「ダッシュのクールタイム」の 3 つを同時に少しずつ弱めた版でテストすると、勝率が下がりすぎた。次の調整で、原因を切り分"
+  },
+  {
+   "id": "62d905fe7530",
+   "topic": "level",
+   "track": "planner",
+   "level": "発展",
+   "q": "探索型のゲームのレベルデザインでいう「ハードゲート」と「ソフトゲート」の違いとして、正しいのは？"
+  },
+  {
+   "id": "0b3448459532",
+   "topic": "biz",
+   "track": "planner",
+   "level": "発展",
+   "q": "ある運営型ゲームで、課金したユーザーのうち上位 1% が、売上全体の約 60% を占めていることが分かった。この状態の主なリスクとして、最も適切なのは？"
   }
  ],
  "themes": [
@@ -13441,16 +13558,20 @@
   {
    "date": "2026-12-09",
    "title": "期限つきの宝物"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "あと1ミリが届かない"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 142,
-  "mechanic": 142,
-  "theme": 142,
-  "constraint": 142,
-  "feeling": 140,
-  "prompt": 140
+  "genre": 147,
+  "mechanic": 147,
+  "theme": 147,
+  "constraint": 147,
+  "feeling": 145,
+  "prompt": 145
  },
  "last_daily_mail": "2026-12-09",
  "specials": [
