@@ -7827,6 +7827,84 @@
    "source": "Darius Kazemi（tinysubversions.com）",
    "note": "「必ず解ける」乱数生成の基本が、16部屋で分かる",
    "reminded": []
+  },
+  {
+   "id": "301a4f178962f73f",
+   "url": "https://qiita.com/shir11/items/80380f99f1b8bb1e8424",
+   "title": "AIにマダミスを遊ばせて比べる。情報は「渡さない」で隠し、司会はコードで固定した",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-09",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "NPCにどこまで情報を持たせるか。AIに遊ばせて分かった設計のコツ",
+   "reminded": []
+  },
+  {
+   "id": "92c2b01c0ce8c129",
+   "url": "https://automaton-media.com/articles/newsjp/20261209-483610/",
+   "title": "人間の1万4000倍速で抜け道を探す。3Dアクションコースの自動プレイテスト研究",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-09",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（SIGGRAPH Asia発表の紹介）",
+   "note": "ステージの抜け道を自動で洗い出す。直す／残すは設計者の判断",
+   "reminded": []
+  },
+  {
+   "id": "57f883f8dcb30a64",
+   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+   "title": "AIでコードは増えたが、完成は増えない？ ハーバード大の655社分析が示す「レビュー渋滞」",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-09",
+   "slot": "22",
+   "deadline": null,
+   "source": "ITmedia（ハーバード大の論文紹介）／はてなブックマーク",
+   "note": "AI時代に価値が上がるのは「書く力」より「確かめる力」という分析",
+   "reminded": []
+  },
+  {
+   "id": "23bb6cac217822bb",
+   "url": "https://cherishfangames.substack.com/p/my-first-indie-game-launch-postmortem",
+   "title": "ウィッシュリスト2.6万で発売、1週間で約3900本。インディー開発者の「発売1週間後」の数字",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "22",
+   "deadline": null,
+   "source": "Cherish Fan（Substack）",
+   "note": "個人開発者の発売後の数字。ウィッシュリストの見方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "4b258ff2e22527cd",
+   "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+   "title": "個人OSSが、知らないうちにOpenAIの研究論文で使われていた。選ばれた理由を読み解く",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（harumikunさん）",
+   "note": "小さなOSSでも、READMEと例が整っていれば意外な所で選ばれる",
+   "reminded": []
+  },
+  {
+   "id": "c76ae3362f178d35",
+   "url": "https://news.ycombinator.com/item?id=50808749",
+   "title": "「AIで作る力が上がったのに燃え尽きた」。Hacker Newsで939ポイントの相談と、寄せられた助言",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-09",
+   "slot": "22",
+   "deadline": null,
+   "source": "Hacker News（Ask HN）",
+   "note": "「作っても届かない」不安に、開発者たちが返した具体策",
+   "reminded": []
   }
  ],
  "batches": [
@@ -8745,6 +8823,13 @@
    "slot": "special",
    "date": "2026-12-09",
    "count": 4,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261209-22-211527",
+   "slot": "22",
+   "date": "2026-12-09",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -10429,6 +10514,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "ミップマップとサブリソース",
+   "date": "2026-12-09"
+  },
+  {
+   "term": "メッシュシェーダーと SetMeshOutputCounts",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "メッシュシェーダー",
+   "date": "2026-12-09"
+  },
+  {
+   "term": "増幅シェーダーと DispatchMesh",
+   "level": "発展",
+   "area": "shader",
+   "theme": "メッシュシェーダー",
+   "date": "2026-12-09"
+  },
+  {
+   "term": "SV_CullPrimitive（プリミティブ単位のカリング）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "メッシュシェーダー",
    "date": "2026-12-09"
   }
  ],
@@ -13346,7 +13452,7 @@
   "feeling": 140,
   "prompt": 140
  },
- "last_daily_mail": "2026-12-08",
+ "last_daily_mail": "2026-12-09",
  "specials": [
   {
    "date": "2026-11-16",
