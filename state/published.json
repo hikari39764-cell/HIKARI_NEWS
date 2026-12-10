@@ -2036,7 +2036,8 @@
    "source": "itch.io（discolexia）",
    "note": "参加条件：ソロ〜8人、初心者歓迎。生成AIは全面禁止",
    "reminded": [
-    7
+    7,
+    3
    ]
   },
   {
@@ -6054,7 +6055,9 @@
    "deadline": "2026-12-17",
    "source": "リクナビ（株式会社サクセス）",
    "note": "対象：28卒プランナー志望／条件：選考なし・先着／応募：リクナビから12/17まで",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "af16da05df6513e1",
@@ -6067,7 +6070,9 @@
    "deadline": "2026-12-17",
    "source": "リクナビ（株式会社サクセス）",
    "note": "対象：28卒プログラマー志望（理系歓迎）／条件：選考なし・先着／応募：リクナビから12/17まで",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "e3c4b4dd171cec02",
@@ -7931,6 +7936,110 @@
    "source": "Unity Blog",
    "note": "企画に活かせる視点：敵の出現を“配列”ではなく“時間軸の表”で持つと、バランス調整が速くなる",
    "reminded": []
+  },
+  {
+   "id": "cb517d005a384349",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "title": "車の設計をAIエージェントに任せる。マツダ×OpenAIの「作る→シミュレーション→直す」ループ",
+   "category": "ai",
+   "importance": 5,
+   "date": "2026-12-10",
+   "slot": "10",
+   "deadline": null,
+   "source": "OpenAI",
+   "note": "「測れる指標があればAIに直させられる」。バランス調整にも通じる設計ループ",
+   "reminded": []
+  },
+  {
+   "id": "96f32edcbc651717",
+   "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+   "title": "「プロンプトだけではハーネスではない」。AIエージェントを支える仕組みを、ガイドとセンサーで整理する",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-10",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn（Nowcast）",
+   "note": "AIへの「同じ注意」を仕組みに変える考え方。ガイドとセンサーの組で置く",
+   "reminded": []
+  },
+  {
+   "id": "4144c4d10b8748ad",
+   "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
+   "title": "「個人単位で最適化する」。複数のAIツールを使い分ける開発者の環境と、AGENTS.mdの書き方",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-10",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn（@nkpoid）",
+   "note": "指示ファイルは「正本を1つ」「定期的に削る」。今日から試せる運用の型",
+   "reminded": []
+  },
+  {
+   "id": "db701df9b0b1c517",
+   "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
+   "title": "SQLite開発者が語る「AIバグ報告の猛攻」。1日20件をさばけるのは、30秒で終わるテストがあるから",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-10",
+   "slot": "10",
+   "deadline": null,
+   "source": "HackerNoon",
+   "note": "AIが修正を量産する時代、効くのは「30秒で終わるテスト」という実例",
+   "reminded": []
+  },
+  {
+   "id": "03dad387ed57fda0",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html",
+   "title": "AIエージェントに「共有APIキー」をやめさせる。AnthropicらのOAuth系の新標準「WAG」",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-10",
+   "slot": "10",
+   "deadline": null,
+   "source": "@IT（ITmedia）",
+   "note": "AIに鍵を渡すときの考え方が学べる。共有キーより「エージェントごとの権限」",
+   "reminded": []
+  },
+  {
+   "id": "eda48e81972516f7",
+   "url": "https://www.4gamer.net/games/999/G999901/20261209050/",
+   "title": "無料で使える「ルーカスアーツ風ADV」エンジン『TyCAPGE』。ブラウザで動き、AI向けプロンプトガイド付き",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-10",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "動詞方式ADVを無料で作れる。部屋1つの超短編から試せる",
+   "reminded": []
+  },
+  {
+   "id": "628c8c0a38ba94da",
+   "url": "https://www.4gamer.net/games/999/G999901/20261209028/",
+   "title": "「Day of the Devs」で世界初公開の7作。小さな規模で光る「ひとひねり」のルール設計",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-10",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "「既存ジャンル＋新しい軸1つ」の見本が一度に見られる。企画の発想練習に",
+   "reminded": []
+  },
+  {
+   "id": "3c30c3d33101c9d6",
+   "url": "https://automaton-media.com/articles/newsjp/20261209-483657/",
+   "title": "Steamの30%手数料をめぐる集団訴訟、2027年5月に陪審裁判へ。対象は約3万2000の開発者・企業",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-10",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "30%手数料の行方に直結。販売の前提を知り、手元に残る金額を計算する材料に",
+   "reminded": []
   }
  ],
  "batches": [
@@ -8863,6 +8972,13 @@
    "slot": "learn",
    "date": "2026-12-10",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261210-10-091628",
+   "slot": "10",
+   "date": "2026-12-10",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -10569,6 +10685,27 @@
    "area": "shader",
    "theme": "メッシュシェーダー",
    "date": "2026-12-09"
+  },
+  {
+   "term": "std::jthread",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "スレッドの協調終了（停止要求）",
+   "date": "2026-12-10"
+  },
+  {
+   "term": "stop_token と stop_callback",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "スレッドの協調終了（停止要求）",
+   "date": "2026-12-10"
+  },
+  {
+   "term": "condition_variable_any の停止対応 wait",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "スレッドの協調終了（停止要求）",
+   "date": "2026-12-10"
   }
  ],
  "quiz": [
