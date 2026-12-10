@@ -8040,6 +8040,110 @@
    "source": "AUTOMATON",
    "note": "30%手数料の行方に直結。販売の前提を知り、手元に残る金額を計算する材料に",
    "reminded": []
+  },
+  {
+   "id": "8b8b8aeea2c7c954",
+   "url": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+   "title": "Unity 6.7 LTSが登場。Unity 7に備える「Project Auditor」と、ベイク不要のGI",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-10",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "Unity 7に向けて今の作品で何を直すべきか、Project Auditorで先に確認できる",
+   "reminded": []
+  },
+  {
+   "id": "115fd4b775725306",
+   "url": "https://80.lv/articles/interview-castlevania-belmont-s-curse-built-its-2d-look-with-layers-of-3d-depth/",
+   "title": "2Dに見える3D。『Castlevania: Belmont's Curse』の背景制作とアニメの割り切り",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-10",
+   "slot": "17",
+   "deadline": null,
+   "source": "80 Level",
+   "note": "2D風を3Dで作る発想と、アニメーションの割り切り方が学べる",
+   "reminded": []
+  },
+  {
+   "id": "d4d5cf53f3935c21",
+   "url": "https://80.lv/articles/exploring-rope-physics-knot-tying-simulation-in-3d/",
+   "title": "ゲームのロープは結び目を作れない。「硬い棒の連結」で結ぶ物理シミュレーション",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-10",
+   "slot": "17",
+   "deadline": null,
+   "source": "80 Level",
+   "note": "「なぜこの物理モデルでは作れないのか」を考える練習になる",
+   "reminded": []
+  },
+  {
+   "id": "b128c8a5c4ed475c",
+   "url": "https://qiita.com/ditchcrimson/items/8435729c75961de80891",
+   "title": "ClaudeにISUCONを8時間自律で解かせる。指示を足すほど弱くなった3か月・159回の記録",
+   "category": "ai_howto",
+   "importance": 5,
+   "date": "2026-12-10",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita / @ditchcrimson",
+   "note": "AIに任せる前に「何で測るか」を決める。159回の実験が教えてくれる",
+   "reminded": []
+  },
+  {
+   "id": "38a221c5025d39ca",
+   "url": "https://qiita.com/yangon/items/2fb1d6902bc7a6f6e534",
+   "title": "コードを1行も書かずに3Dドライブゲームを公開。AIに「自分の目」を持たせた4つの工夫",
+   "category": "ai_howto",
+   "importance": 5,
+   "date": "2026-12-10",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita / @yangon",
+   "note": "試すなら「AIにスクリーンショットを撮らせて自分で直させる」ところから",
+   "reminded": []
+  },
+  {
+   "id": "1acae01c3c29d438",
+   "url": "https://qiita.com/shouheitakai/items/2fa8fadb7ec7758c1890",
+   "title": "仕様書をやめて「受け入れ条件」だけにした。AIに叩き台を作らせ、人が決めるのは2点",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-10",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita / @shouheitakai（カオナビ Advent Calendar）",
+   "note": "試すなら、企画書の代わりに「完成の基準」を10個書いてAIに渡す",
+   "reminded": []
+  },
+  {
+   "id": "151713e29697b2e1",
+   "url": "https://qiita.com/yuyanz/items/c6b957ed738457b2057e",
+   "title": "AIの長い回答を、差分表示とタブ付きのHTMLで読む。添削の「修正前後」が一目で分かる",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-10",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita / @yuyanz",
+   "note": "試すなら、自己PRをAIに直させて「差分で見せて」と頼む",
+   "reminded": []
+  },
+  {
+   "id": "8afebff9e817ec92",
+   "url": "https://fgiesen.wordpress.com/2011/07/09/a-trip-through-the-graphics-pipeline-2011-index/",
+   "title": "GPUの中身を一本ずつ追う定番連載「A trip through the Graphics Pipeline 2011」",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-10",
+   "slot": "17",
+   "deadline": null,
+   "source": "The ryg blog（Fabian Giesen）",
+   "note": "GPUの中で何が起きているかを知る、グラフィックスプログラマーの必読連載",
+   "reminded": []
   }
  ],
  "batches": [
@@ -8977,6 +9081,13 @@
   {
    "branch": "claude/inbox-20261210-10-091628",
    "slot": "10",
+   "date": "2026-12-10",
+   "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261210-17-161553",
+   "slot": "17",
    "date": "2026-12-10",
    "count": 8,
    "status": "ok"
@@ -10705,6 +10816,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "スレッドの協調終了（停止要求）",
+   "date": "2026-12-10"
+  },
+  {
+   "term": "ワークグラフ",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "ワークグラフ（GPUがGPUの仕事を作る）",
+   "date": "2026-12-10"
+  },
+  {
+   "term": "ノードの起動モード（Broadcasting / Coalescing / Thread）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "ワークグラフ（GPUがGPUの仕事を作る）",
+   "date": "2026-12-10"
+  },
+  {
+   "term": "出力レコードの確保と再帰（OutputComplete / NodeMaxRecursionDepth）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "ワークグラフ（GPUがGPUの仕事を作る）",
    "date": "2026-12-10"
   }
  ],
