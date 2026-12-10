@@ -8248,6 +8248,32 @@
    "source": "サイバーエージェント（公式採用ページ）",
    "note": "28卒プランナー／経験不問／1/6・1/20・2/3・2/17締切／マイページで書類選考に回答",
    "reminded": []
+  },
+  {
+   "id": "b44130948b67a06a",
+   "url": "https://godotengine.org/article/godot-4-8-putting-all-the-pieces-together/",
+   "title": "Godot 4.8 が登場：物理クエリの高速化、テクスチャのストリーミング、子ノード削除は最大220倍速に",
+   "category": "programmer",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Godot Engine",
+   "note": "プログラマーとして押さえておきたい点：『メモリを確保しない API』『計測して数字で示す最適化』は、エンジンが違っても使える考え方。",
+   "reminded": []
+  },
+  {
+   "id": "1a9b5f3ebfe3039f",
+   "url": "https://www.4gamer.net/games/066/G106605/20261210044/",
+   "title": "『DON'T REWIND』の恐怖設計：映像を「見続けるほど」幽霊が近づく。調べる行為そのものをリスクにする",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-11",
+   "slot": "learn",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "企画に活かせる視点：「調べる」「見る」といった情報収集の行動にリスクを持たせると、数値を減らさなくても緊張感のある選択が作れる。",
+   "reminded": []
   }
  ],
  "batches": [
@@ -9208,6 +9234,13 @@
    "slot": "22",
    "date": "2026-12-10",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261211-learn-064552",
+   "slot": "learn",
+   "date": "2026-12-11",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -13856,6 +13889,90 @@
    "track": "planner",
    "level": "発展",
    "q": "ある運営型ゲームで、課金したユーザーのうち上位 1% が、売上全体の約 60% を占めていることが分かった。この状態の主なリスクとして、最も適切なのは？"
+  },
+  {
+   "id": "6ea67ac42d55",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードを実行したときの出力は？（C++20 以降、必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "e5c8ddef1cc7",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "要素がすべて 7 の std::vector<int> v（要素数 1000）を、次の比較関数でソートした。正しい説明は？"
+  },
+  {
+   "id": "e73724c90744",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "DX12 のルートシグネチャで、ディスクリプタヒープを経由せず「ルートディスクリプタ」としてルートパラメータに直接置けるものはどれ？"
+  },
+  {
+   "id": "9e0fb12b2609",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "あるフレームで、同じテクスチャをコンピュートシェーダーの SRV として読み、そのあとの描画パスではピクセルシェーダーの SRV として読む。このテクスチャを、ひとつ前のレンダータ"
+  },
+  {
+   "id": "3023da742f4e",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次の HLSL コードで、c の値は？"
+  },
+  {
+   "id": "f1e5caa5882f",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "uv は 0〜1 の範囲で、画面の左端が uv.x = 0、右端が uv.x = 1 とする。次のピクセルシェーダーを実行したとき、白く（m = 1）なるのはどこ？"
+  },
+  {
+   "id": "4e9aaadaa002",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "当たり判定を、ビットマスクのレイヤーで管理している。「相手の layer & 自分の mask が 0 でなければ当たる」というルールで、弾は「敵」と「壁」だけに当たり、プレイヤー"
+  },
+  {
+   "id": "2043416e9517",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "オイラー角（ヨー・ピッチ・ロール）で3D の姿勢を表すとき、「ジンバルロック」が起こる状況の説明として正しいのは？"
+  },
+  {
+   "id": "a168dab42dd9",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "3D ゲームで「LOD（Level of Detail）」を使う主な目的として、最も適切なのは？"
+  },
+  {
+   "id": "c1a1c3eda301",
+   "topic": "level",
+   "track": "planner",
+   "level": "応用",
+   "q": "広い円形のアリーナで戦闘エリアを作った。中央に遮蔽物が1つだけあり、プレイテストではほぼ全員が「中央の遮蔽物の裏に隠れて撃つ」という同じ戦い方になってしまった。レベルデザインの改善"
+  },
+  {
+   "id": "ba26ae049484",
+   "topic": "ux",
+   "track": "planner",
+   "level": "応用",
+   "q": "新しいチュートリアルのユーザビリティテストをする。テスターの協力者は最大15人分の予算がある。ニールセン（Nielsen Norman Group）の考え方に沿った進め方として、最"
+  },
+  {
+   "id": "be3c4d45852a",
+   "topic": "biz",
+   "track": "planner",
+   "level": "発展",
+   "q": "ガチャの当たり（排出率 2%、毎回独立）を、天井なしで1個引くまでに必要なガチャの回数は平均（期待値）で何回？ 1回 300 円としたとき、当たり1個にかかる平均の費用はいくらにな"
   }
  ],
  "themes": [
@@ -13970,16 +14087,20 @@
   {
    "date": "2026-12-10",
    "title": "あと1ミリが届かない"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "あとから気づく"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 147,
-  "mechanic": 147,
-  "theme": 147,
-  "constraint": 147,
-  "feeling": 145,
-  "prompt": 145
+  "genre": 152,
+  "mechanic": 152,
+  "theme": 152,
+  "constraint": 152,
+  "feeling": 150,
+  "prompt": 150
  },
  "last_daily_mail": "2026-12-10",
  "specials": [
