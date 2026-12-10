@@ -8144,6 +8144,110 @@
    "source": "The ryg blog（Fabian Giesen）",
    "note": "GPUの中で何が起きているかを知る、グラフィックスプログラマーの必読連載",
    "reminded": []
+  },
+  {
+   "id": "dc9afe4b14df53c3",
+   "url": "https://fragcoord.xyz/t/tf1bv2g5",
+   "title": "シェーダー数学を10段階で登る。足し算から積分までを動くコードで整理した記事",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-10",
+   "slot": "22",
+   "deadline": null,
+   "source": "FragCoord（Xor）／Hacker News",
+   "note": "数学が苦手でも、動かしながら10段階で登れる。自分の現在地が分かる地図",
+   "reminded": []
+  },
+  {
+   "id": "077cc92791bb1bad",
+   "url": "https://qiita.com/Latte72R/items/547a48b47df6944e43b1",
+   "title": "Out-of-Order実行の効果を、実行時間だけで確かめる。メモリ待ちが約1.9倍速になった実験",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-10",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（Latte72R）",
+   "note": "なぜ連続配列が速いのかを、自分で測って確かめる手順まで学べる",
+   "reminded": []
+  },
+  {
+   "id": "7671097c21456b35",
+   "url": "https://s.conao3.com/blog/2026/2ce74f",
+   "title": "「必ず人の推理だけで解ける」パズルをLean 4で保証。約3時間で作った論理パズルの設計",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-10",
+   "slot": "22",
+   "deadline": null,
+   "source": "conao3のブログ／はてなブックマーク",
+   "note": "パズルの「ずるい盤面」を機械的に防ぐ考え方と、難易度の作り方が学べる",
+   "reminded": []
+  },
+  {
+   "id": "780fcc18a182ca18",
+   "url": "https://coveredge.cover-corp.com/list/8209",
+   "title": "面識ゼロのファン7人が作った格闘ゲーム『Idol Showdown』。ロールバック通信を作り直した話",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-10",
+   "slot": "22",
+   "deadline": null,
+   "source": "COVERedge／はてなブックマーク",
+   "note": "遠隔の7人チームの回し方と、ロールバック通信を作り直した理由が分かる",
+   "reminded": []
+  },
+  {
+   "id": "9f852f08165634a0",
+   "url": "https://togetter.com/li/2780990",
+   "title": "「KADOKAWAはIPを管理する会社」。就職説明会の一言に集まった、業界研究のヒント",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-10",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）／はてなブックマーク",
+   "note": "志望企業の「本当の稼ぎ方」を見る目が付く。業界研究の入口に",
+   "reminded": []
+  },
+  {
+   "id": "7e672477ae9ae9ef",
+   "url": "https://gaishishukatsu.com/recruiting_info/view/15432",
+   "title": "ゲームフリークの28卒プランナー本選考。提出物は「ゲーム分析レポート」と2本の企画",
+   "category": "chance",
+   "importance": 5,
+   "date": "2026-12-10",
+   "slot": "22",
+   "deadline": "2027-01-11",
+   "source": "ゲームフリーク（外就活の掲載ページ）",
+   "note": "28卒プランナー／1月11日10:00締切／ゲーム分析レポートと企画2本を提出",
+   "reminded": []
+  },
+  {
+   "id": "49b17f235244cc60",
+   "url": "https://gaishishukatsu.com/recruiting_info/view/15434",
+   "title": "ゲームフリークの28卒プログラマ・テクニカルアーティスト本選考。実技試験と成果物の提出あり",
+   "category": "chance",
+   "importance": 4,
+   "date": "2026-12-10",
+   "slot": "22",
+   "deadline": "2027-01-11",
+   "source": "ゲームフリーク（外就活の掲載ページ）",
+   "note": "28卒プログラマ・TA／1月11日10:00締切／成果物は「ゲームでなくてもOK」",
+   "reminded": []
+  },
+  {
+   "id": "a3b0c181ad16ba72",
+   "url": "https://www.cyberagent.co.jp/careers/students/event/detail/id=34042",
+   "title": "サイバーエージェントの「ゲームプランナーキャンプ」。1/6が最初の締切、長期インターンにつながる",
+   "category": "chance",
+   "importance": 4,
+   "date": "2026-12-10",
+   "slot": "22",
+   "deadline": "2027-01-06",
+   "source": "サイバーエージェント（公式採用ページ）",
+   "note": "28卒プランナー／経験不問／1/6・1/20・2/3・2/17締切／マイページで書類選考に回答",
+   "reminded": []
   }
  ],
  "batches": [
@@ -9097,6 +9201,13 @@
    "slot": "special",
    "date": "2026-12-10",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261210-22-211723",
+   "slot": "22",
+   "date": "2026-12-10",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -10844,6 +10955,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "ワークグラフ（GPUがGPUの仕事を作る）",
+   "date": "2026-12-10"
+  },
+  {
+   "term": "ByteAddressBuffer",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "バイトアドレスバッファ（生のバッファ）",
+   "date": "2026-12-10"
+  },
+  {
+   "term": "RWByteAddressBuffer と InterlockedAdd",
+   "level": "発展",
+   "area": "shader",
+   "theme": "バイトアドレスバッファ（生のバッファ）",
+   "date": "2026-12-10"
+  },
+  {
+   "term": "テンプレート版 Load<T> / Store<T>",
+   "level": "応用",
+   "area": "shader",
+   "theme": "バイトアドレスバッファ（生のバッファ）",
    "date": "2026-12-10"
   }
  ],
@@ -13849,7 +13981,7 @@
   "feeling": 145,
   "prompt": 145
  },
- "last_daily_mail": "2026-12-09",
+ "last_daily_mail": "2026-12-10",
  "specials": [
   {
    "date": "2026-11-16",
