@@ -8380,6 +8380,110 @@
    "source": "4Gamer.net（NVIDIA発表）",
    "note": "「描き直さず、ずらして間に合わせる」発想。遅延対策の考え方が学べる",
    "reminded": []
+  },
+  {
+   "id": "24b1d398cd262ad6",
+   "url": "https://cgworld.jp/flashnews/01-202612-Mueller-Smolder.html",
+   "title": "煙を「軽いデータ」にして描く。『007 First Light』の自社エンジン向けボリューム描画「Smolder」",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "17",
+   "deadline": null,
+   "source": "CGWORLD.jp（SIGGRAPH 2026 / IO Interactive）",
+   "note": "煙を軽くする3つの工夫。「何を削れば画質が落ちにくいか」の考え方が学べる",
+   "reminded": []
+  },
+  {
+   "id": "6574d83f371dc93b",
+   "url": "https://wassimulator.com/blog/programming-vehicles-in-games",
+   "title": "車のゲーム物理は「3つの部品」で考える。エンジン・タイヤ・車体の作り方（HNで再び話題）",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "17",
+   "deadline": null,
+   "source": "wassimulator.com（Hacker News 187pt）",
+   "note": "車を「3部品の循環」で作る発想が学べる。レースゲームを作るなら必読",
+   "reminded": []
+  },
+  {
+   "id": "1d9f958848f82db3",
+   "url": "https://unity.com/blog/when-is-your-video-game-ready-to-publish",
+   "title": "「どこまで作れば完成？」を決める。Unity公式が示す、公開前の判断基準とチェックリスト",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-11",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "締め切り前に使える完成チェックリスト。作品を人に見せる前にまず確認",
+   "reminded": []
+  },
+  {
+   "id": "5780d7496fa7b47c",
+   "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
+   "title": "AIに任せるほど成長が止まる。インターンが書いた「承認マシーン」にならない4つの習慣",
+   "category": "ai_howto",
+   "importance": 5,
+   "date": "2026-12-11",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（COUNTER WORKS）",
+   "note": "AIを使う学生が一度は読むべき内容。「任せる前に3行考える」から試せる",
+   "reminded": []
+  },
+  {
+   "id": "3e9fba4d585f1fd8",
+   "url": "https://zenn.dev/ispec_inc/articles/246d924e179939",
+   "title": "「鍵となる」「ここで大事なのは」を消したい。Claudeの日本語を自然にするスキル比較の記録",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（ispec）",
+   "note": "AIの文章のクセを直す具体的な問いが学べる。作品紹介にそのまま使える",
+   "reminded": []
+  },
+  {
+   "id": "eae611ffec7e0369",
+   "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261211",
+   "title": "プロンプトに書くだけでは守られない。AIが出す結果を「機械で検査」するハーネスの作り方（食べログ）",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "17",
+   "deadline": null,
+   "source": "食べログ Tech Blog",
+   "note": "AIの出力を「信じる」でなく「検査する」。小さなスクリプトから試せる",
+   "reminded": []
+  },
+  {
+   "id": "a1d08cd43b031003",
+   "url": "https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11",
+   "title": "AIで「ちゃんとした」記事を書く。各工程の使い方を★で評価した、執筆フローの振り返り",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-11",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（レバテック開発部）",
+   "note": "作品紹介や制作記録を書くとき、AIに任せる工程と任せない工程の線引きが分かる",
+   "reminded": []
+  },
+  {
+   "id": "a173c5467ce90f30",
+   "url": "https://gameprogrammingpatterns.com/object-pool.html",
+   "title": "弾も敵もエフェクトも、毎回つくらない。『Game Programming Patterns』のObject Poolの章",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "17",
+   "deadline": null,
+   "source": "Game Programming Patterns（Robert Nystrom）",
+   "note": "弾やパーティクルが多いゲームを作るなら、一度は通る定番のメモリ設計",
+   "reminded": []
   }
  ],
  "batches": [
@@ -9352,6 +9456,13 @@
   {
    "branch": "claude/inbox-20261211-10-091621",
    "slot": "10",
+   "date": "2026-12-11",
+   "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261211-17-161550",
+   "slot": "17",
    "date": "2026-12-11",
    "count": 8,
    "status": "ok"
@@ -11143,6 +11254,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "比較と順序（C++20の三方比較）",
+   "date": "2026-12-11"
+  },
+  {
+   "term": "ビューポート",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "ビューポートとシザー（描画領域の指定）",
+   "date": "2026-12-11"
+  },
+  {
+   "term": "シザー矩形",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "ビューポートとシザー（描画領域の指定）",
+   "date": "2026-12-11"
+  },
+  {
+   "term": "ビューポート配列とSV_ViewportArrayIndex",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "ビューポートとシザー（描画領域の指定）",
    "date": "2026-12-11"
   }
  ],
