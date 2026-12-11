@@ -8484,6 +8484,84 @@
    "source": "Game Programming Patterns（Robert Nystrom）",
    "note": "弾やパーティクルが多いゲームを作るなら、一度は通る定番のメモリ設計",
    "reminded": []
+  },
+  {
+   "id": "41d413a96068ed14",
+   "url": "https://automaton-media.com/articles/newsjp/20261211-484417/",
+   "title": "「賛否両論」から「圧倒的に好評」へ。『Storyteller』が3年半の無料アプデでレビューを覆した道のり",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（開発者のX投稿を紹介）",
+   "note": "発売後の改善でレビューは変えられる。3年半の更新の中身を学べる",
+   "reminded": []
+  },
+  {
+   "id": "abb26cd63179f9f9",
+   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+   "title": "AI製ドット絵がダサく見える理由は「グリッドと色数」。HNで話題の8つの作法",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "22",
+   "deadline": null,
+   "source": "Mopan Blog（Hacker News 166pt）",
+   "note": "AI素材をドット絵として整える具体的な数字とルールが学べる",
+   "reminded": []
+  },
+  {
+   "id": "57ce32e740b75e20",
+   "url": "https://togetter.com/li/2781748",
+   "title": "「武器の耐久度を成長に結びつけたら」Xの議論に見る、抜け道を見つけるプレイヤーの前提",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-11",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "システムを強さと結びつける前に、プレイヤーの最短手を想像する練習",
+   "reminded": []
+  },
+  {
+   "id": "35a5027fda3f4f1c",
+   "url": "https://zenn.dev/kudosho/articles/ai-slop-starts-before-writing",
+   "title": "AIスロップは「書く前」に生まれる。資料レビューが重くなった原因と、書く前にやる3つの対策",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（kudosho）",
+   "note": "AIで書く前に3行で結論を言えるか。チーム制作の資料作りが変わる",
+   "reminded": []
+  },
+  {
+   "id": "9834319264ef0676",
+   "url": "https://qiita.com/shivvvvvv/items/b8abc77db8e755aa3167",
+   "title": "AI時代の勉強法は「ロードマップ→質問→クイズ」。新卒エンジニアが回している4ステップ",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（@shivvvvvv、Qiita人気記事）",
+   "note": "AIに教わって分かった気になる人へ。クイズで確かめる学び方の型",
+   "reminded": []
+  },
+  {
+   "id": "0c4c998b685aad63",
+   "url": "https://togetter.com/li/2781681",
+   "title": "AI製プレゼンで「市場規模の根拠は？」と聞かれ絶句。Xで広がった反応から学ぶ数字の確かめ方",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-11",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "発表や面接で数字の根拠を聞かれたとき、答えられる準備はあるか",
+   "reminded": []
   }
  ],
  "batches": [
@@ -9472,6 +9550,13 @@
    "slot": "special",
    "date": "2026-12-11",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261211-22-211430",
+   "slot": "22",
+   "date": "2026-12-11",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -11282,6 +11367,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "ビューポートとシザー（描画領域の指定）",
+   "date": "2026-12-11"
+  },
+  {
+   "term": "length と円の距離関数",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "距離関数（SDF）で図形を描く",
+   "date": "2026-12-11"
+  },
+  {
+   "term": "min / max による図形の合成",
+   "level": "発展",
+   "area": "shader",
+   "theme": "距離関数（SDF）で図形を描く",
+   "date": "2026-12-11"
+  },
+  {
+   "term": "中心差分で求める法線",
+   "level": "応用",
+   "area": "shader",
+   "theme": "距離関数（SDF）で図形を描く",
    "date": "2026-12-11"
   }
  ],
@@ -14375,7 +14481,7 @@
   "feeling": 150,
   "prompt": 150
  },
- "last_daily_mail": "2026-12-10",
+ "last_daily_mail": "2026-12-11",
  "specials": [
   {
    "date": "2026-11-16",
