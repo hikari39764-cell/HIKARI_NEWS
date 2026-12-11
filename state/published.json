@@ -3226,7 +3226,8 @@
    "source": "リクナビ（クリーチャーズ）",
    "note": "参加条件：28卒、OOPの経験。作品は任意だが出すと強い",
    "reminded": [
-    7
+    7,
+    3
    ]
   },
   {
@@ -3271,7 +3272,8 @@
    "source": "itch.io（UDC Jam #40）",
    "note": "参加条件：Unity使用、個人・チーム可。WebGLでの公開が推奨",
    "reminded": [
-    7
+    7,
+    3
    ]
   },
   {
@@ -8274,6 +8276,110 @@
    "source": "4Gamer.net",
    "note": "企画に活かせる視点：「調べる」「見る」といった情報収集の行動にリスクを持たせると、数値を減らさなくても緊張感のある選択が作れる。",
    "reminded": []
+  },
+  {
+   "id": "a11d57f90ec8f0be",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "title": "GitLabの全ページに、AIエージェントだけに見える「隠し指示」。外部ファイルを読ませる仕組みが議論に",
+   "category": "ai",
+   "importance": 5,
+   "date": "2026-12-11",
+   "slot": "10",
+   "deadline": null,
+   "source": "dera.page（個人ブログ）／Hacker News",
+   "note": "AIに読ませる文章は誰が書き換えられる？ エージェント時代の信頼境界を実例で学べる",
+   "reminded": []
+  },
+  {
+   "id": "4937bb769d43b7b6",
+   "url": "https://www.docker.com/blog/coding-agent-horror-stories-the-cve-that-did-not-exist/",
+   "title": "レビューAIが「存在しないCVE」を捏造。読み取り専用でも事故が起きる理由と6つの対策",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "10",
+   "deadline": null,
+   "source": "Docker公式ブログ（国内報道：@IT）",
+   "note": "AIの「重大な問題です」を信じる前に。実在確認を自動化する具体例つき",
+   "reminded": []
+  },
+  {
+   "id": "0fb51feae6db0195",
+   "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
+   "title": "コードを「箱と矢印」で見るClaudeプラグイン「Atlas」。知らないリポジトリの構造を数分でつかむ",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-11",
+   "slot": "10",
+   "deadline": null,
+   "source": "Robi Moller（個人ブログ）／Hacker News",
+   "note": "読んだことのないコードの全体像を、図でつかむ。OSS参加の最初の一歩に",
+   "reminded": []
+  },
+  {
+   "id": "42d3eac7fee01b96",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "title": "GoogleのAIゲーム作成「Playground」が30か国以上に拡大。説明するだけでブラウザゲームが作れる",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-11",
+   "slot": "10",
+   "deadline": null,
+   "source": "Google公式ブログ",
+   "note": "文章だけでゲームの試作ができる。企画の確認用に試す価値あり",
+   "reminded": []
+  },
+  {
+   "id": "2727e7701e33fdb0",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
+   "title": "Claudeの常駐エージェント「Duet」、研究プレビュー終了。日本でも有料プランで利用可能に",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-11",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia NEWS",
+   "note": "頼む前に動くAI。承認の頻度と安全のバランスは、アプリ設計の教材にもなる",
+   "reminded": []
+  },
+  {
+   "id": "091f6a43c91bbbad",
+   "url": "https://automaton-media.com/articles/newsjp/20261210-483842/",
+   "title": "海賊版でプレイすると「海賊に金を奪われる」。個人開発者が選んだDRMを使わない対策",
+   "category": "industry",
+   "importance": 5,
+   "date": "2026-12-11",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON（元はReddit r/gamedevの投稿）",
+   "note": "不正対策もゲームデザインで解く。個人開発者の発想の転換",
+   "reminded": []
+  },
+  {
+   "id": "f11c6d2e623702ee",
+   "url": "https://automaton-media.com/articles/interviewsjp/akibalost-20261210-483980/",
+   "title": "実写ゲーム『AKIBA LOST』、売上の約47%が中国。開発者が語る撮影・Steam審査・設計の裏側",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "「どこで売るか」を作る前に決めた。ニッチ作品の勝ち筋と審査遅れの実例",
+   "reminded": []
+  },
+  {
+   "id": "a07d57d591db11ae",
+   "url": "https://www.4gamer.net/games/869/G086964/20261210017/",
+   "title": "NVIDIAの「Reflex 2」、描画後に画面をずらして遅延を最大74%削減。VRの技術を応用",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-11",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer.net（NVIDIA発表）",
+   "note": "「描き直さず、ずらして間に合わせる」発想。遅延対策の考え方が学べる",
+   "reminded": []
   }
  ],
  "batches": [
@@ -9241,6 +9347,13 @@
    "slot": "learn",
    "date": "2026-12-11",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261211-10-091621",
+   "slot": "10",
+   "date": "2026-12-11",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -11010,6 +11123,27 @@
    "area": "shader",
    "theme": "バイトアドレスバッファ（生のバッファ）",
    "date": "2026-12-10"
+  },
+  {
+   "term": "三方比較演算子 <=> と = default",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "比較と順序（C++20の三方比較）",
+   "date": "2026-12-11"
+  },
+  {
+   "term": "比較カテゴリ（strong / weak / partial_ordering）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "比較と順序（C++20の三方比較）",
+   "date": "2026-12-11"
+  },
+  {
+   "term": "std::strong_order による浮動小数点の全順序",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "比較と順序（C++20の三方比較）",
+   "date": "2026-12-11"
   }
  ],
  "quiz": [
