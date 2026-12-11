@@ -8562,6 +8562,32 @@
    "source": "X で話題（Togetter）",
    "note": "発表や面接で数字の根拠を聞かれたとき、答えられる準備はあるか",
    "reminded": []
+  },
+  {
+   "id": "6e4d17091d505032",
+   "url": "https://unity.com/blog/vespertales-flood-fill-light",
+   "title": "「Vespertales」の自作2Dライティング：フラッドフィルで「光の地図」を作り、シェーダーは1回読むだけにする",
+   "category": "programmer",
+   "importance": 4,
+   "date": "2026-12-12",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Unity Blog（Nebli Games Studios / Jesús Morillo 氏）",
+   "note": "プログラマーとして押さえたい点：光を「数値の地図」にして、シェーダーは1回読むだけにする発想。",
+   "reminded": []
+  },
+  {
+   "id": "29f2b84b406d0589",
+   "url": "https://www.famitsu.com/article/202612/96809",
+   "title": "『ARMORED CORE PRISONER'S VIGIL』開発者に聞く：「罰金で手取りが減る」物語と、ホストが雇い、ゲストが雇われる協力プレイ",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-12",
+   "slot": "learn",
+   "deadline": null,
+   "source": "ファミ通.com（国内メディア独占インタビュー）",
+   "note": "企画に活かせる視点：設定をお金や役割のルールに落とすと、世界観が「遊び」になる。",
+   "reminded": []
   }
  ],
  "batches": [
@@ -9557,6 +9583,13 @@
    "slot": "22",
    "date": "2026-12-11",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261212-learn-063745",
+   "slot": "learn",
+   "date": "2026-12-12",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -14352,6 +14385,90 @@
    "track": "planner",
    "level": "発展",
    "q": "ガチャの当たり（排出率 2%、毎回独立）を、天井なしで1個引くまでに必要なガチャの回数は平均（期待値）で何回？ 1回 300 円としたとき、当たり1個にかかる平均の費用はいくらにな"
+  },
+  {
+   "id": "147cbe59fb30",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "947faa6e0291",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "深度ステンシル形式（プレーン 0 が深度、プレーン 1 がステンシル）の 2D テクスチャ配列がある。配列サイズ（ArraySize）は 2、ミップレベル数（MipLevels）は"
+  },
+  {
+   "id": "cfc5f75419a6",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "4x MSAA のレンダーターゲットに描画するピクセルシェーダーに、入力として uint sampleIdx : SV_SampleIndex を追加した。この変更の影響として正し"
+  },
+  {
+   "id": "5c4bfe71d64e",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次の HLSL コードで、Load(8) が読み出すのは？（ByteAddressBuffer の内容は uint が連続して並んでいるものとする）"
+  },
+  {
+   "id": "a7786376c16c",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "2D で、レイ P(t) = O + t·D（t ≥ 0）の O = (0, 0)、D = (1, 2) と、軸に平行な箱 x ∈ [2, 4]、y ∈ [2, 6] がある。スラ"
+  },
+  {
+   "id": "efb2f77846b9",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "縦の視野角（FOV）が 90°、アスペクト比（幅÷高さ）が 16:9 の透視投影カメラがある。横の視野角は約何度？"
+  },
+  {
+   "id": "97025a215313",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "1920×1080 のフルスクリーンの後処理（ピクセルシェーダーが重い）を、幅・高さともに 1/2 の 960×540 のレンダーターゲットで実行してから、フル解像度に拡大して合成"
+  },
+  {
+   "id": "bbfd30869c2c",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "「フラスタムカリング（視錐台カリング）」の説明として正しいのは？"
+  },
+  {
+   "id": "105a4d043b92",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "シーングラフのノードで、ワールド行列を dirty フラグ付きでキャッシュしている。親ノードを setLocal() で動かしたあと、すでに getWorld() を呼んだことのあ"
+  },
+  {
+   "id": "7e3198f17b76",
+   "topic": "design",
+   "track": "planner",
+   "level": "基礎",
+   "q": "シド・マイヤーの「ゲームとは、興味深い選択（決定）の連続である」という考え方で、「興味深い選択」と言えるものは？"
+  },
+  {
+   "id": "4ef29a168e9c",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "発展",
+   "q": "ファンタジー RPG の最終章。敵の大軍に囲まれて絶体絶命になった主人公たちの前に、それまで一度も話に出ていなかった「伝説の竜」が突然現れ、敵を一掃して物語が解決する。テストプレイ"
+  },
+  {
+   "id": "4c29c798cb2d",
+   "topic": "ux",
+   "track": "planner",
+   "level": "応用",
+   "q": "2 人のキャラクターを切り替えて進める 2D アクションがある。画面の左に A、右に B が表示されているが、切り替えボタンは「左のボタン＝B、右のボタン＝A」になっている。プレイ"
   }
  ],
  "themes": [
@@ -14470,16 +14587,20 @@
   {
    "date": "2026-12-11",
    "title": "あとから気づく"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "分けあうと軽くなる"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 152,
-  "mechanic": 152,
-  "theme": 152,
-  "constraint": 152,
-  "feeling": 150,
-  "prompt": 150
+  "genre": 157,
+  "mechanic": 157,
+  "theme": 157,
+  "constraint": 157,
+  "feeling": 155,
+  "prompt": 155
  },
  "last_daily_mail": "2026-12-11",
  "specials": [
