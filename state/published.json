@@ -8694,6 +8694,84 @@
    "source": "AUTOMATON",
    "note": "数字を上げる前に「縛り」を外す。バランス調整の別の手",
    "reminded": []
+  },
+  {
+   "id": "8b0bfe3e6bdb82d8",
+   "url": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine/",
+   "title": "『Arcane』風の街をUnreal Engineで作る。手描きdiffuseと光の角度で夕景を動かす工程",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-12",
+   "slot": "17",
+   "deadline": null,
+   "source": "80.lv（Juyeon Lee へのインタビュー）",
+   "note": "光の角度1つで空も窓の明かりも変わる、夕景の組み方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "0604c3620a26dec9",
+   "url": "https://qiita.com/shohei_yamamoto/items/66d1dd561a7eaf854381",
+   "title": "Claude Codeの便利機能7つを「場面別」に整理。advisor・ultracode・/btwの使いどころと落とし穴",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-12",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（KIYOラーニング Advent Calendar）",
+   "note": "試すならまず/btwとadvisor。できないことを先に知っておこう",
+   "reminded": []
+  },
+  {
+   "id": "6ba44f825b9761e9",
+   "url": "https://qiita.com/harunatotsuka/items/89da7395494f171ae1db",
+   "title": "AI画像の「直したいところだけ」を直す。Google Picsで背景変更と文字修正を試した記録",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-12",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（KDDIアイレット）",
+   "note": "全体にお願いせず、囲んでから指示。それだけで崩れにくい",
+   "reminded": []
+  },
+  {
+   "id": "9c5e1fa74a333da8",
+   "url": "https://qiita.com/tobisako/items/58603e6489bff6c9ed74",
+   "title": "動画生成AIで「首が伸びない」を直す。妖怪を量産して分かったプロンプトの鉄則",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-12",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@tobisako）",
+   "note": "15秒より5秒×3カット。失敗の表をそのまま使える",
+   "reminded": []
+  },
+  {
+   "id": "6110b9f535764f32",
+   "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+   "title": "AI開発に工程を足すほど失敗が増える？「非決定論の掛け算」を機械検査で断ち切る考え方",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-12",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（karamage）",
+   "note": "AIに任せるほど、通らないと進めない自動チェックが効く",
+   "reminded": []
+  },
+  {
+   "id": "bb504e4af9f45c75",
+   "url": "https://www.sirlin.net/ptw-book/introducingthe-scrub",
+   "title": "「ずるい」と感じたら読む。Sirlinの『Playing to Win』が教える“スクラブ”という落とし穴",
+   "category": "classic",
+   "importance": 3,
+   "date": "2026-12-12",
+   "slot": "17",
+   "deadline": null,
+   "source": "Sirlin.Net（David Sirlin『Playing to Win』）",
+   "note": "「ずるい」の正体を言葉にできる。Webで全文が無料",
+   "reminded": []
   }
  ],
  "batches": [
@@ -9703,6 +9781,13 @@
    "slot": "10",
    "date": "2026-12-12",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261212-17-161840",
+   "slot": "17",
+   "date": "2026-12-12",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -11555,6 +11640,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "意図しない暗黙変換を防ぐ",
+   "date": "2026-12-12"
+  },
+  {
+   "term": "バイナリ・オクルージョンクエリ",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "オクルージョンクエリとプレディケーション",
+   "date": "2026-12-12"
+  },
+  {
+   "term": "プレディケーション（SetPredication）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "オクルージョンクエリとプレディケーション",
+   "date": "2026-12-12"
+  },
+  {
+   "term": "前フレームのクエリ結果で描画を間引く",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "オクルージョンクエリとプレディケーション",
    "date": "2026-12-12"
   }
  ],
