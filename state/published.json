@@ -8772,6 +8772,58 @@
    "source": "Sirlin.Net（David Sirlin『Playing to Win』）",
    "note": "「ずるい」の正体を言葉にできる。Webで全文が無料",
    "reminded": []
+  },
+  {
+   "id": "9034200bdd7bb644",
+   "url": "https://arxiv.org/abs/2612.08749",
+   "title": "「予測が上手いAI」ほど弱くなる？ ポケモン対戦AIの論文が示した“部品の置き場所”",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-12",
+   "slot": "22",
+   "deadline": null,
+   "source": "arXiv（マンチェスター大学ほか）／AUTOMATONで話題",
+   "note": "AIの「部品の精度」と「全体の強さ」は別物。自作AIの評価の考え方が変わる一本。",
+   "reminded": []
+  },
+  {
+   "id": "dcd441b4ec8ca231",
+   "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+   "title": "AIが真似する「悪いお手本」を断つ。useEffectをLintで禁止して代替を用意した話",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-12",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（microCMS）",
+   "note": "「同じ指摘を2回しない」を仕組みにする方法。代替案をエラー文に書くのがコツ。",
+   "reminded": []
+  },
+  {
+   "id": "2740fc8ff9d1f93c",
+   "url": "https://speakerdeck.com/tonkotsuboy_com/index-024f6081-d8bb-42a4-9b5c-49b2815a5868",
+   "title": "AIが量産するPRをどう理解する？ 小さく分けて・型で書いて・実行結果を貼る7つの工夫",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-12",
+   "slot": "22",
+   "deadline": null,
+   "source": "SpeakerDeck（Zennfes Autumn 2026）／はてブIT",
+   "note": "AI時代の「レビューしやすく作る」技術。個人制作の変更履歴にもそのまま使える。",
+   "reminded": []
+  },
+  {
+   "id": "d59916b3a5d538e9",
+   "url": "https://zenn.dev/s_yoshida/articles/context-switch-battle",
+   "title": "Claude Codeを並列で走らせて疲れた人の3段階。親セッションだけと話す設計に落ち着くまで",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-12",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（GENDA Advent Calendar 2026）",
+   "note": "AIに任せる量が増えると人の「切り替え」が詰まる。親子構造という解き方を知る。",
+   "reminded": []
   }
  ],
  "batches": [
@@ -9795,6 +9847,13 @@
    "slot": "special",
    "date": "2026-12-12",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261212-22-211416",
+   "slot": "22",
+   "date": "2026-12-12",
+   "count": 4,
    "status": "ok"
   }
  ],
@@ -11668,6 +11727,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "オクルージョンクエリとプレディケーション",
+   "date": "2026-12-12"
+  },
+  {
+   "term": "reflect（反射ベクトル）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "反射と屈折",
+   "date": "2026-12-12"
+  },
+  {
+   "term": "refract（屈折ベクトル）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "反射と屈折",
+   "date": "2026-12-12"
+  },
+  {
+   "term": "屈折率を色ごとに変える（色収差）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "反射と屈折",
    "date": "2026-12-12"
   }
  ],
@@ -14849,7 +14929,7 @@
   "feeling": 155,
   "prompt": 155
  },
- "last_daily_mail": "2026-12-11",
+ "last_daily_mail": "2026-12-12",
  "specials": [
   {
    "date": "2026-11-16",
