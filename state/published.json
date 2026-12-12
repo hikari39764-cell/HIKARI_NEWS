@@ -8824,6 +8824,32 @@
    "source": "Zenn（GENDA Advent Calendar 2026）",
    "note": "AIに任せる量が増えると人の「切り替え」が詰まる。親子構造という解き方を知る。",
    "reminded": []
+  },
+  {
+   "id": "837bcd92d29ef586",
+   "url": "https://microsoft.github.io/DirectX-Specs/d3d/WorkLists.html",
+   "title": "D3D12の新機能案「Work Lists」：GPUが決めたPSOを、1回の呼び出しでまとめて実行する",
+   "category": "programmer",
+   "importance": 3,
+   "date": "2026-12-13",
+   "slot": "learn",
+   "deadline": null,
+   "source": "DirectX-Specs（Microsoft）",
+   "note": "プログラマーとして押さえておきたい点：ExecuteIndirect の限界と、次のAPIが何を解決しようとしているか",
+   "reminded": []
+  },
+  {
+   "id": "61702c68b866e285",
+   "url": "https://www.4gamer.net/games/056/G105640/20261212012/",
+   "title": "『ドラクエRPG 魔界樹と導かれし島』CBT：スマホ向けに「王道」をどう組み直したか",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-13",
+   "slot": "learn",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "企画に活かせる視点：既存シリーズの遊びを、スマホ向けにどう残してどう変えるか",
+   "reminded": []
   }
  ],
  "batches": [
@@ -9854,6 +9880,13 @@
    "slot": "22",
    "date": "2026-12-12",
    "count": 4,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261213-learn-063656",
+   "slot": "learn",
+   "date": "2026-12-13",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -14796,6 +14829,90 @@
    "track": "planner",
    "level": "応用",
    "q": "2 人のキャラクターを切り替えて進める 2D アクションがある。画面の左に A、右に B が表示されているが、切り替えボタンは「左のボタン＝B、右のボタン＝A」になっている。プレイ"
+  },
+  {
+   "id": "2471ec79015b",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み、C++11 以降）"
+  },
+  {
+   "id": "19f660448d63",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "8c5ee96a6ca6",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "D3D12_RESOURCE_DESC で、幅 1024・高さ 512 の Texture2D を MipLevels = 0 で作成した。ドキュメントによると、0 を指定すると "
+  },
+  {
+   "id": "a00b8f7f3aee",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "コンピュートキューで実行した結果のバッファを、同じフレームのうちにグラフィックスキューの描画で使いたい。CPU のスレッドは止めずに、GPU 同士で順序を保証するには、どうするのが"
+  },
+  {
+   "id": "f2fff0a7c406",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "C++ 側で、行ごとに 4 つの float を並べたワールド行列 M（行優先の配列）を、そのまま memcpy して定数バッファに書き込んだ。HLSL 側は「cbuffer C "
+  },
+  {
+   "id": "33544fb6b7a7",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "距離関数（符号付き距離。図形の内側では負、外側では正）で図形を作る次のコードがある。scene(p) < 0 になる点が作る図形は？"
+  },
+  {
+   "id": "c1a7e10cc07f",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "シーングラフのノードを、次のように「親も子も shared_ptr」で持たせた。ルートの shared_ptr を手放しても、ノードのデストラクタが呼ばれずメモリリークする。設計と"
+  },
+  {
+   "id": "7924f3635ee4",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "モデル行列 M に、x 方向だけ 2 倍に拡大する「非一様スケール」が含まれている。頂点の法線 n を M で変換すると、変換後の面と垂直でなくなってしまう。法線を正しく変換する行"
+  },
+  {
+   "id": "60dfeb0f5815",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "あるゲームの 1 フレームは 20 ms（50 fps）かかっている。プロファイラで見ると、そのうち物理演算が 5 ms で、残りの 15 ms は別の処理だった。物理演算だけを最"
+  },
+  {
+   "id": "ab0dfd90769a",
+   "topic": "ux",
+   "track": "planner",
+   "level": "基礎",
+   "q": "アクションRPGの戦闘で、8 種類のコマンドの操作方法を覚えていないと遊べず、説明書を見に戻る人が多かった。そこで、画面に「今使えるコマンドと対応するボタン」を常に表示する設計に変"
+  },
+  {
+   "id": "ce8d82ff7e9e",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "基礎",
+   "q": "物語の序盤。平穏に暮らしていた主人公の村が突然襲われ、幼なじみがさらわれる。この出来事をきっかけに、「幼なじみを取り戻す」という主人公の目的が生まれ、物語が動き出す。主人公の日常を"
+  },
+  {
+   "id": "a8527d201fa3",
+   "topic": "biz",
+   "track": "planner",
+   "level": "基礎",
+   "q": "運営型ゲームのガチャでよく使われる「天井」の説明として、正しいのは？"
   }
  ],
  "themes": [
@@ -14918,16 +15035,20 @@
   {
    "date": "2026-12-12",
    "title": "分けあうと軽くなる"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "ひとりだけ逆向き"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 157,
-  "mechanic": 157,
-  "theme": 157,
-  "constraint": 157,
-  "feeling": 155,
-  "prompt": 155
+  "genre": 162,
+  "mechanic": 162,
+  "theme": 162,
+  "constraint": 162,
+  "feeling": 160,
+  "prompt": 160
  },
  "last_daily_mail": "2026-12-12",
  "specials": [
