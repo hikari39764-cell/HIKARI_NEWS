@@ -9036,16 +9036,87 @@
    "source": "Game Programming Patterns（Robert Nystrom）",
    "note": "なぜ今でも価値があるか：物の数が増える全てのゲームで、そのまま使える考え方",
    "reminded": []
+  },
+  {
+   "id": "dd40f6d027cf6672",
+   "url": "https://qiita.com/chooser/items/50ad9f054d528f2fc51f",
+   "title": "Claudeのスキルは「説明文の書き方」で無駄に呼ばれる。108回の実験で見えた差",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-13",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita @chooser（人気記事）",
+   "note": "AIに「使わない場面」を教えると、コストが約4割減った実測",
+   "reminded": []
+  },
+  {
+   "id": "d3aed7214e1c0fc8",
+   "url": "https://qiita.com/gamenotane/items/21647eaf60cc7ad9659f",
+   "title": "個人ゲーム開発の企画を6つのゲートで選別。4案のうち2案を作る前に捨てた記録",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-13",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita @gamenotane（アドベントカレンダー）",
+   "note": "作る前に企画を捨てる基準が、そのまま真似できる形で載っている",
+   "reminded": []
+  },
+  {
+   "id": "b802c9540d925066",
+   "url": "https://github.com/McFredward/TableTop-Beamer",
+   "title": "ボードゲームの盤面に光と炎を映す。HNで349ptの投影演出ツールの仕組み",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-13",
+   "slot": "22",
+   "deadline": null,
+   "source": "GitHub / Hacker News（349pt）",
+   "note": "盤面に合わせる仕組みと、認識の限界を数字で書いた珍しいREADME",
+   "reminded": []
+  },
+  {
+   "id": "68e82d42d2509156",
+   "url": "https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64",
+   "title": "AIの「slop」は中身と文体で分けて考える。直す相手は誰かで手間が変わる",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-13",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita @kskwtnk（はてブIT人気）",
+   "note": "提出物をAIで作る人は、直す場所の優先順位がつけられる",
+   "reminded": []
+  },
+  {
+   "id": "c042219f1108e4af",
+   "url": "https://qiita.com/muo_jp/items/425847ec235aa3a06225",
+   "title": "AIで6〜7年物のUnityアプリを開発体制ごと作り替えた記録。実機QAからGodot検証まで",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-13",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita @muo_jp（Unity Advent Calendar）",
+   "note": "AI活用を「仕組み」にした1年分の判断が、時系列で読める",
+   "reminded": []
+  },
+  {
+   "id": "8b56b95054bb5df9",
+   "url": "https://qiita.com/tsunami273/items/5d88f82c1baa55cd404c",
+   "title": "「AIの説明で分かった気になって障害を出した」新卒エンジニアの1年の振り返り",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-13",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita @tsunami273（LITALICO Advent Calendar）",
+   "note": "AIで「分かった気」にならないための、実体験ベースの教訓",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261114-10-091526",
-   "slot": "10",
-   "date": "2026-11-14",
-   "count": 9,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261114-learn-044436",
    "slot": "learn",
@@ -10087,6 +10158,13 @@
    "slot": "special",
    "date": "2026-12-13",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261213-22-211527",
+   "slot": "22",
+   "date": "2026-12-13",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -12023,6 +12101,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "ウェーブ操作（Wave Intrinsics）",
+   "date": "2026-12-13"
+  },
+  {
+   "term": "register（t / s / b / u）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "リソースの割り当て（registerからバインドレスまで）",
+   "date": "2026-12-13"
+  },
+  {
+   "term": "NonUniformResourceIndex",
+   "level": "発展",
+   "area": "shader",
+   "theme": "リソースの割り当て（registerからバインドレスまで）",
+   "date": "2026-12-13"
+  },
+  {
+   "term": "ResourceDescriptorHeap（SM 6.6）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "リソースの割り当て（registerからバインドレスまで）",
    "date": "2026-12-13"
   }
  ],
@@ -15292,7 +15391,7 @@
   "feeling": 160,
   "prompt": 160
  },
- "last_daily_mail": "2026-12-12",
+ "last_daily_mail": "2026-12-13",
  "specials": [
   {
    "date": "2026-11-16",
