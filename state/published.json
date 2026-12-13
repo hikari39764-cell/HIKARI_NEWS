@@ -2038,7 +2038,8 @@
    "note": "参加条件：ソロ〜8人、初心者歓迎。生成AIは全面禁止",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -5184,7 +5185,8 @@
    "source": "任天堂 新卒採用サイト",
    "note": "対象は在学生（1・2年生もOK）／参加は選考に影響せず／マイページから予約",
    "reminded": [
-    7
+    7,
+    3
    ]
   },
   {
@@ -6090,7 +6092,8 @@
    "source": "CyberAgent ゲーム・エンタメ事業部 クリエイターサイト",
    "note": "対象：クリエイター（学生可否は要確認）／条件：交流目的で参加／応募：フォームから12/16 18:00まで",
    "reminded": [
-    7
+    7,
+    3
    ]
   },
   {
@@ -7262,7 +7265,8 @@
    "source": "任天堂 採用情報",
    "note": "対象：28卒の理工系／ものづくり経験が条件／選考には影響なし／12/16正午まで",
    "reminded": [
-    7
+    7,
+    3
    ]
   },
   {
@@ -8850,6 +8854,110 @@
    "source": "4Gamer.net",
    "note": "企画に活かせる視点：既存シリーズの遊びを、スマホ向けにどう残してどう変えるか",
    "reminded": []
+  },
+  {
+   "id": "ef60bdbf79e01c94",
+   "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+   "title": "Anthropic、AI研究の自動化リスクを「低」から「不確実」へ。次期モデルの事前学習は1月まで延期",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-13",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia AI+",
+   "note": "「AIがAIを作る」議論の前提と、公式評価と個人推計の違い",
+   "reminded": []
+  },
+  {
+   "id": "1df78f1b1b7d6516",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+   "title": "MicrosoftのコーディングAI「MAI Code 2.1」、性能はGPT-6.2 Astra並みで1タスクの費用は約10分の1",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-13",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia AI+（Artificial Analysisの評価）",
+   "note": "AIツールは「賢さ」より「1タスクの費用」で選ぶ視点が学べる",
+   "reminded": []
+  },
+  {
+   "id": "ecf87e45b5079567",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+   "title": "Google「Gemini Transcribe 1」発表。93言語・最長8時間の文字起こしで、料金は約38%安く",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-13",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia NEWS",
+   "note": "プレイテストの録音を文字にして、つまずき箇所を検索できる",
+   "reminded": []
+  },
+  {
+   "id": "dab8ae163e90ce2a",
+   "url": "https://qiita.com/searchlie/items/35638f5ef12a0dec9b99",
+   "title": "自作パズルをAIに解かせたら、壁の中を通る別解が出た。解法をそのままテストにする方法",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-13",
+   "slot": "10",
+   "deadline": null,
+   "source": "Qiita（searchlie）",
+   "note": "AIは作者の「想定外」を探す名人。解法をそのままテストにする発想",
+   "reminded": []
+  },
+  {
+   "id": "498f3a8824acbb81",
+   "url": "https://godotengine.org/releases/4.8/",
+   "title": "Godot 4.8が公開。軌跡VFXの「Trail3D」、ビジュアルシェーダーのノードグループ、テクスチャのミップストリーミング",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-13",
+   "slot": "10",
+   "deadline": null,
+   "source": "Godot Engine（公式）",
+   "note": "軌跡エフェクトとシェーダーの再利用が、無料で手に入る",
+   "reminded": []
+  },
+  {
+   "id": "c00b3262c63ec22a",
+   "url": "https://qiita.com/notfolder/items/226ccc9db517fb54723b",
+   "title": "1本のUnityゲームを5つのストアへ。公開まで89日の記録で分かった「待ち時間は作業の前にある」",
+   "category": "industry",
+   "importance": 5,
+   "date": "2026-12-13",
+   "slot": "10",
+   "deadline": null,
+   "source": "Qiita（notfolder）",
+   "note": "出す作業の待ち時間と落とし穴を、完成前に知っておける",
+   "reminded": []
+  },
+  {
+   "id": "6df4c979e48ddd40",
+   "url": "https://www.4gamer.net/games/394/G039457/20261209001/",
+   "title": "『Sky』コンセプトアーティストの発想術。連想マップ・逆転・単語の掛け算・制約の4つ",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-13",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "アイデアが出ない人へ。現場で使われる4つの手順と、作品集の見せ方",
+   "reminded": []
+  },
+  {
+   "id": "0b911ad9befbbcfd",
+   "url": "https://note.com/rokushou66/n/n068bb07dcf2d",
+   "title": "カードゲームの「読むコスト」を下げる。効果テキストの長文化を3作品で比べ、短くする3つの方法",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-13",
+   "slot": "10",
+   "deadline": null,
+   "source": "note（緑青）",
+   "note": "効果テキストを短くする3つの方法と、「長文化＝売上減」とは言えない根拠",
+   "reminded": []
   }
  ],
  "batches": [
@@ -9887,6 +9995,13 @@
    "slot": "learn",
    "date": "2026-12-13",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261213-10-091608",
+   "slot": "10",
+   "date": "2026-12-13",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -11782,6 +11897,27 @@
    "area": "shader",
    "theme": "反射と屈折",
    "date": "2026-12-12"
+  },
+  {
+   "term": "構造化束縛",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "複数の値をまとめて受け取る（構造化束縛）",
+   "date": "2026-12-13"
+  },
+  {
+   "term": "tuple-like プロトコル（tuple_size / get）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "複数の値をまとめて受け取る（構造化束縛）",
+   "date": "2026-12-13"
+  },
+  {
+   "term": "std::apply（タプルを引数に展開）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "複数の値をまとめて受け取る（構造化束縛）",
+   "date": "2026-12-13"
   }
  ],
  "quiz": [
