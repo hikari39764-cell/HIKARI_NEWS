@@ -8958,6 +8958,84 @@
    "source": "note（緑青）",
    "note": "効果テキストを短くする3つの方法と、「長文化＝売上減」とは言えない根拠",
    "reminded": []
+  },
+  {
+   "id": "f14fb5f057d2aa7c",
+   "url": "https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine/",
+   "title": "第二次大戦の英空軍パイロットをUE5で作る。シミュレーションの「圧力」で膨らみを出す手順",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-13",
+   "slot": "17",
+   "deadline": null,
+   "source": "80 Level",
+   "note": "ポートフォリオ向けキャラの作り方を、判断の理由つきで追える",
+   "reminded": []
+  },
+  {
+   "id": "4112fe6b60fb76f9",
+   "url": "https://80.lv/articles/recreating-chinese-residential-architecture-with-houdini-unreal-engine-5/",
+   "title": "中国の高層住宅を丸ごと自動生成。HoudiniとUE5を自作プラグインでつなぐ設計",
+   "category": "tech",
+   "importance": 2,
+   "date": "2026-12-13",
+   "slot": "17",
+   "deadline": null,
+   "source": "80 Level",
+   "note": "ツール作りを仕事にしたい人に。ツール設計の姿勢が分かる",
+   "reminded": []
+  },
+  {
+   "id": "c335fd92a3d1c225",
+   "url": "https://zenn.dev/wwwave/articles/b77bc357329a5d",
+   "title": "AIに開発を回させる「ソフトウェアファクトリー」を1日半動かした記録。13件マージ、9件は人待ち",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-13",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（wwwave's Techblog）",
+   "note": "AIに任せる範囲と人が見る範囲の線引きを、数字つきで学べる",
+   "reminded": []
+  },
+  {
+   "id": "baadd638966781ed",
+   "url": "https://qiita.com/tomoki-miso/items/4590307b3cf6250e2b64",
+   "title": "Claude Codeのスキルを1112ファイルのログで集計。使われたのは「面倒な作業を自動化した自作」だった",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-13",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "自分のAI環境を育てるヒントが、実際の利用数字から見える",
+   "reminded": []
+  },
+  {
+   "id": "e74f2109b3fe4b51",
+   "url": "https://unity.com/blog/automate-3d-data-prep-ai-agents-and-pipelines",
+   "title": "UnityがAIエージェントで3Dデータ整備を自動化。繰り返しは「プロンプトでなくパイプライン」に",
+   "category": "ai_howto",
+   "importance": 2,
+   "date": "2026-12-13",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "AIに任せる作業と、固めて自動化する作業の分け方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "5ec44ae0716bc39c",
+   "url": "https://gameprogrammingpatterns.com/spatial-partition.html",
+   "title": "敵が増えても重くならない。『Game Programming Patterns』のSpatial Partitionの章",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-13",
+   "slot": "17",
+   "deadline": null,
+   "source": "Game Programming Patterns（Robert Nystrom）",
+   "note": "なぜ今でも価値があるか：物の数が増える全てのゲームで、そのまま使える考え方",
+   "reminded": []
   }
  ],
  "batches": [
@@ -10002,6 +10080,13 @@
    "slot": "10",
    "date": "2026-12-13",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261213-17-161601",
+   "slot": "17",
+   "date": "2026-12-13",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -11917,6 +12002,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "複数の値をまとめて受け取る（構造化束縛）",
+   "date": "2026-12-13"
+  },
+  {
+   "term": "ウェーブとレーン",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "ウェーブ操作（Wave Intrinsics）",
+   "date": "2026-12-13"
+  },
+  {
+   "term": "ウェーブ内リダクション（WaveActiveSum）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "ウェーブ操作（Wave Intrinsics）",
+   "date": "2026-12-13"
+  },
+  {
+   "term": "プレフィックスカウントによるストリーム圧縮",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "ウェーブ操作（Wave Intrinsics）",
    "date": "2026-12-13"
   }
  ],
