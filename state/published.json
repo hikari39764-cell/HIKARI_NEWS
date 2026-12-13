@@ -9114,16 +9114,22 @@
    "source": "Qiita @tsunami273（LITALICO Advent Calendar）",
    "note": "AIで「分かった気」にならないための、実体験ベースの教訓",
    "reminded": []
+  },
+  {
+   "id": "2a4e30cd76df2e66",
+   "url": "https://store.steampowered.com/app/5504120/UNDERGROUND_CASINO/",
+   "title": "『UNDERGROUND CASINO』：マシンが7回で爆発して道になる。財布は別々、ノルマは合計の協力ギャンブル",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-14",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Steam ストアページ / AUTOMATON",
+   "note": "企画に活かせる視点：消耗を「進む手段」に変える、個人の財布と共有ノルマの組み合わせ",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261114-learn-044436",
-   "slot": "learn",
-   "date": "2026-11-14",
-   "count": 39,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261114-learn-063759",
    "slot": "?",
@@ -10165,6 +10171,13 @@
    "slot": "22",
    "date": "2026-12-13",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261214-learn-063847",
+   "slot": "learn",
+   "date": "2026-12-14",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -15254,6 +15267,90 @@
    "track": "planner",
    "level": "基礎",
    "q": "運営型ゲームのガチャでよく使われる「天井」の説明として、正しいのは？"
+  },
+  {
+   "id": "d5638d4a07b5",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み、C++17 以降とする）"
+  },
+  {
+   "id": "e08a1d05b3c4",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "まだ実行中で、join も detach もしていないスレッドオブジェクトがスコープを抜けて破棄されるとき、std::thread（C++11）と std::jthread（C++"
+  },
+  {
+   "id": "5c02f51b0288",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "DX12 のゲームで、リニア空間で計算した色を sRGB として正しく出力したい。フリップモデル（DXGI_SWAP_EFFECT_FLIP_DISCARD）のスワップチェーンで、"
+  },
+  {
+   "id": "61a17a1fbc4e",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次の HLSL コードで、float2(a, b) の値として正しいのは？"
+  },
+  {
+   "id": "fff559b65d85",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "Unity のコルーチン（IEnumerator を返すメソッドと yield return を使う仕組み）について、正しい説明は？"
+  },
+  {
+   "id": "27a58ca16994",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "ゲームのセーブデータをファイルに書き出す処理を作っている。セーブ中に電源が落ちたりクラッシュしても、前回のセーブデータが壊れないようにしたい。設計として最も適切なのは？"
+  },
+  {
+   "id": "604736e9385a",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "キャラクターのモデルを、スケール (−1, 1, 1) で左右に反転（ミラー）して描いた。背面カリング（三角形の頂点の並ぶ向きで表裏を判定して、裏向きの面を捨てる）が有効なままだと"
+  },
+  {
+   "id": "7247bbd40165",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "透視投影された三角形で、テクスチャ座標 u を「スクリーン上の位置」に対して単純に線形補間すると、斜めから見た床のテクスチャが歪む。この歪みを避ける「透視補正補間」の考え方として正"
+  },
+  {
+   "id": "58d2f62a9e01",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "プロファイラの計測方式には、「サンプリング型」と「インストルメンテーション型（関数の出入りに計測コードを挿入する方式）」がある。違いの説明として正しいのは？"
+  },
+  {
+   "id": "cf252d2ed39e",
+   "topic": "design",
+   "track": "planner",
+   "level": "発展",
+   "q": "落ちものパズルで、7 種類のブロックを「毎回、独立に完全ランダム」で選ぶと、特定の種類が長い間まったく出ない（ドロート）ことがあり、プレイヤーは理不尽に感じる。そこで「7 種類を "
+  },
+  {
+   "id": "8abad33fb349",
+   "topic": "level",
+   "track": "planner",
+   "level": "発展",
+   "q": "オープンワールドのゲームで、2 つのエリアの境目を通るたびに、次のエリアの読み込みが間に合わず、一瞬カクつく。エンジン側の最適化に加えて、レベルデザイン側でできる対処として最も適切"
+  },
+  {
+   "id": "8a6956c9d61f",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "応用",
+   "q": "分岐のあるアドベンチャーで、重要な選択を「村を助ける（善）」と「見捨てて報酬を受け取る（悪）」の 2 択にした。プレイテストでは、「どうせ毎回、善を選ぶだけで、選ぶ意味を感じない」"
   }
  ],
  "themes": [
@@ -15380,16 +15477,20 @@
   {
    "date": "2026-12-13",
    "title": "ひとりだけ逆向き"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "いちばん小さい勝利"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 162,
-  "mechanic": 162,
-  "theme": 162,
-  "constraint": 162,
-  "feeling": 160,
-  "prompt": 160
+  "genre": 167,
+  "mechanic": 167,
+  "theme": 167,
+  "constraint": 167,
+  "feeling": 165,
+  "prompt": 165
  },
  "last_daily_mail": "2026-12-13",
  "specials": [
