@@ -3229,7 +3229,8 @@
    "note": "参加条件：28卒、OOPの経験。作品は任意だが出すと強い",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -3275,7 +3276,8 @@
    "note": "参加条件：Unity使用、個人・チーム可。WebGLでの公開が推奨",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -6062,7 +6064,8 @@
    "source": "リクナビ（株式会社サクセス）",
    "note": "対象：28卒プランナー志望／条件：選考なし・先着／応募：リクナビから12/17まで",
    "reminded": [
-    7
+    7,
+    3
    ]
   },
   {
@@ -6077,7 +6080,8 @@
    "source": "リクナビ（株式会社サクセス）",
    "note": "対象：28卒プログラマー志望（理系歓迎）／条件：選考なし・先着／応募：リクナビから12/17まで",
    "reminded": [
-    7
+    7,
+    3
    ]
   },
   {
@@ -9127,16 +9131,126 @@
    "source": "Steam ストアページ / AUTOMATON",
    "note": "企画に活かせる視点：消耗を「進む手段」に変える、個人の財布と共有ノルマの組み合わせ",
    "reminded": []
+  },
+  {
+   "id": "f6b56b6d7f0c14b7",
+   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+   "title": "声だけで故郷の町144km²をゲーム化。古いEcho DotとCodexで作った開発記録",
+   "category": "ai",
+   "importance": 5,
+   "date": "2026-12-14",
+   "slot": "10",
+   "deadline": null,
+   "source": "Quesma Blog（Hacker News 282pt）",
+   "note": "地元を題材にAIと作る手順と、AIに遊ばせて検証する発想が学べる",
+   "reminded": []
+  },
+  {
+   "id": "9509cdd83ffcbd8a",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "title": "AIコーディングツールの設定ファイルを狙うワームが拡散中。点検する場所と対処法",
+   "category": "ai",
+   "importance": 5,
+   "date": "2026-12-14",
+   "slot": "10",
+   "deadline": null,
+   "source": "AIR Research Lab（Hacker News）",
+   "note": "フォルダを開くだけで実行される罠。自分のリポジトリを今日点検できる",
+   "reminded": []
+  },
+  {
+   "id": "054e347a214f8c5d",
+   "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+   "title": "週末のCIがLLMを呼び続け、約15万円に。原因のループと再発防止の5つの手",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-14",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn（TimeTree）",
+   "note": "AI APIを使うなら、課金の上限と実行回数の歯止めを先に作ろう",
+   "reminded": []
+  },
+  {
+   "id": "dbc27f8f3e6de42a",
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai",
+   "title": "約49万人のClaudeユーザーに聞いた「AIに望むこと」。安全性か、使いやすさか",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-14",
+   "slot": "10",
+   "deadline": null,
+   "source": "Anthropic Institute／ITmedia AI+",
+   "note": "AIを巡る世界の本音を数字で知る。作品集でのAI利用の書き方も考えたい",
+   "reminded": []
+  },
+  {
+   "id": "64a787516da6f1ac",
+   "url": "https://letsdatascience.com/news/tracebit-lures-offensive-ai-agents-into-playing-games-in-aws-26a10bc8",
+   "title": "攻撃用AIをゲームで足止めする実験。NetHackに2時間のうち104分を使ったモデルも",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-14",
+   "slot": "10",
+   "deadline": null,
+   "source": "Tracebit Research（LetsDataScience経由）",
+   "note": "罠で攻撃を検知する発想と、AIが寄り道する性質を数字で知る",
+   "reminded": []
+  },
+  {
+   "id": "58ecefdbc83c711a",
+   "url": "https://www.4gamer.net/games/036/G003691/20261211102/",
+   "title": "AIで真似される時代の売り込み方。GTA VI非公式移植と、体験版を見送るインディー",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-14",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（Access Accepted）",
+   "note": "映像や体験版をどこまで見せるか。発売前の見せ方を考える材料に",
+   "reminded": []
+  },
+  {
+   "id": "0449cdc4b78e7d9c",
+   "url": "https://www.gamespark.jp/article/2026/12/13/176080.html",
+   "title": "「ひとつの宿に二つのギルド」から5年。ボードゲームの手触りを守った3人開発",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-14",
+   "slot": "10",
+   "deadline": null,
+   "source": "Game*Spark",
+   "note": "核になる一文と、早めに遊んでもらう大切さ。長期開発のヒントが多い",
+   "reminded": []
+  },
+  {
+   "id": "bbc4ed4e1bfe7307",
+   "url": "https://automaton-media.com/articles/newsjp/whiskerwood-20261213-484742/",
+   "title": "日本語のふりがなを学年で選べる『Whiskerwood』。きっかけは開発者の子どもの漢字学習",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-14",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "読み手に合わせて文字の見せ方を変える工夫。自作にも入れやすい",
+   "reminded": []
+  },
+  {
+   "id": "d3fad6080bb16e34",
+   "url": "https://automaton-media.com/articles/newsjp/20261213-484766/",
+   "title": "掘って、稼いで、爆発する。最大8人協力『アンダーグラウンドカジノ』の「リスクの設計」",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-14",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "回数の上限ひとつで判断を生む設計。協力プレイのノルマ設計も参考に",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261114-learn-063759",
-   "slot": "?",
-   "date": "2026-11-14",
-   "count": 0,
-   "status": "error: news 第 1 条：section 必须是 ['planner', 'programmer'] 之一\nnews 第 2 条：section 必须是 ['planner', 'programmer'] 之一"
-  },
   {
    "branch": "claude/inbox-20261114-17-161546",
    "slot": "17",
@@ -10178,6 +10292,13 @@
    "slot": "learn",
    "date": "2026-12-14",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261214-10-091803",
+   "slot": "10",
+   "date": "2026-12-14",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -12136,6 +12257,27 @@
    "area": "shader",
    "theme": "リソースの割り当て（registerからバインドレスまで）",
    "date": "2026-12-13"
+  },
+  {
+   "term": "未定義動作（UB）と符号付き整数オーバーフロー",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "未定義動作とコンパイラの最適化",
+   "date": "2026-12-14"
+  },
+  {
+   "term": "std::unreachable（C++23）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "未定義動作とコンパイラの最適化",
+   "date": "2026-12-14"
+  },
+  {
+   "term": "[[assume]] 属性（C++23）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "未定義動作とコンパイラの最適化",
+   "date": "2026-12-14"
   }
  ],
  "quiz": [
