@@ -9430,16 +9430,35 @@
    "source": "GameBusiness.jp",
    "note": "対象：作品を持つ個人・チーム（学生は出展料割引）／1/31 16:00締切",
    "reminded": []
+  },
+  {
+   "id": "ab1fe09bff6e6673",
+   "url": "https://80.lv/articles/this-weird-god-game-lets-you-play-as-giant-hand/",
+   "title": "Godot製の箱庭「巨大な手」の作り方：指ごとの2本のレイでIK、古典的な平面反射で水を描く",
+   "category": "programmer",
+   "importance": 3,
+   "date": "2026-12-15",
+   "slot": "learn",
+   "deadline": null,
+   "source": "80.lv（開発者Osuikaの試作を紹介）",
+   "note": "最新機能に頼らず、昔ながらの手法で見た目を作る発想が学べる",
+   "reminded": []
+  },
+  {
+   "id": "9493126f7146b963",
+   "url": "https://unity.com/blog/game-idea-generator",
+   "title": "アイデアに詰まったら：10の質問で「1文の企画」にまとめる Unity 公式ガイド",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-15",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Unity 公式ブログ",
+   "note": "質問に答えるだけで、作りきれる大きさの「1文の企画」ができる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261114-22-211538",
-   "slot": "22",
-   "date": "2026-11-14",
-   "count": 6,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261115-learn-063717",
    "slot": "learn",
@@ -10481,6 +10500,13 @@
    "slot": "22",
    "date": "2026-12-14",
    "count": 10,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261215-learn-063627",
+   "slot": "learn",
+   "date": "2026-12-15",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -15717,6 +15743,90 @@
    "track": "planner",
    "level": "応用",
    "q": "分岐のあるアドベンチャーで、重要な選択を「村を助ける（善）」と「見捨てて報酬を受け取る（悪）」の 2 択にした。プレイテストでは、「どうせ毎回、善を選ぶだけで、選ぶ意味を感じない」"
+  },
+  {
+   "id": "f24a64637c4b",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "CPU の SIMD 命令（SSE の _mm_add_ps など）を使うと、float の配列の加算を速くできる。その理由として正しいのは？"
+  },
+  {
+   "id": "6bb943219699",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "弾やパーティクルのように、短い間に大量に作られては消えるオブジェクトを「オブジェクトプール」（先にまとめて作っておき、使い終わったものを再利用する仕組み）で管理する。主な利点は？"
+  },
+  {
+   "id": "31ebf9d60dec",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "プレイヤーの正面方向の単位ベクトルを f、プレイヤーから敵へ向かう単位ベクトルを d とする。「敵が正面から左右それぞれ 60° 以内（合計 120° の扇形）にいる」かどうかを判"
+  },
+  {
+   "id": "2426bdd6bb8e",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "回転だけを表す 3×3 の行列 R（拡大縮小や反転を含まない、正規直交な行列）がある。R の逆行列 R⁻¹ と常に等しくなるのは？"
+  },
+  {
+   "id": "62a33ab196f5",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "敵のリスト（std::vector<Enemy>）を for ループで更新している途中で、倒された敵を v.erase() でその場で取り除いたところ、敵の更新が飛ばされたりクラッ"
+  },
+  {
+   "id": "d945ba24a693",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "多数の敵が「いちばん近い仲間の位置」を見て動く群れの AI を、1 つの配列に対して 1 体ずつ順番に更新している。すると、今フレームの更新が終わった仲間と、まだ前フレームの位置の"
+  },
+  {
+   "id": "5ec1d1987837",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の HLSL コードを実行したときの a と b の値の組み合わせとして正しいのは？"
+  },
+  {
+   "id": "d069eaa68f22",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードを実行したとき、出力として正しいのは？"
+  },
+  {
+   "id": "9ae4f6c62881",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "Direct3D 12 の「ビューポート」と「シザー矩形」の違いとして正しいのは？"
+  },
+  {
+   "id": "8ae7461c9116",
+   "topic": "design",
+   "track": "planner",
+   "level": "応用",
+   "q": "アクションゲームのプレイテストで、多くのテスターが「敵を攻撃しても、当たったのかどうか分からない」「手応えがない」と感じた。ダメージ計算や当たり判定は仕様どおり正しく動いている。ル"
+  },
+  {
+   "id": "561c18298f94",
+   "topic": "level",
+   "track": "planner",
+   "level": "応用",
+   "q": "2D アクションのステージを、グレーボックスで作っている。キャラクターの水平方向の移動速度は 6 m/s、ジャンプの初速（上向き）は 8 m/s、重力加速度は 20 m/s² であ"
+  },
+  {
+   "id": "6d81b5ccca02",
+   "topic": "biz",
+   "track": "planner",
+   "level": "応用",
+   "q": "あるゲームの開発費が 2,100 万円、販売価格が 1 本 2,000 円である。ストアに売上の 30% が手数料として引かれるものとし、ほかの費用・税・値引きは考えない。開発費を"
   }
  ],
  "themes": [
@@ -15847,16 +15957,20 @@
   {
    "date": "2026-12-14",
    "title": "いちばん小さい勝利"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "ひとつ前の部屋"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 167,
-  "mechanic": 167,
-  "theme": 167,
-  "constraint": 167,
-  "feeling": 165,
-  "prompt": 165
+  "genre": 172,
+  "mechanic": 172,
+  "theme": 172,
+  "constraint": 172,
+  "feeling": 170,
+  "prompt": 170
  },
  "last_daily_mail": "2026-12-14",
  "specials": [
