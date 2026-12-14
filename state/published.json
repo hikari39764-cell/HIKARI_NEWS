@@ -9300,16 +9300,139 @@
    "source": "Richard Fabian『Data-Oriented Design』（無料の縮約版）",
    "note": "if文だらけのUpdateを、データの置き方で軽くする発想が学べる",
    "reminded": []
+  },
+  {
+   "id": "e1fe206af5ca65d2",
+   "url": "https://qiita.com/iki122/items/508e41441287240e1fd5",
+   "title": "「無償施策だから軽い」が大失敗に。長期運営ゲームのQA予算削減の振り返り",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-14",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（グリーグループ 品質管理 Advent Calendar 2026）",
+   "note": "「テストを減らす」前に読みたい、QA担当者本人の失敗談",
+   "reminded": []
+  },
+  {
+   "id": "e262b5599d30ad8d",
+   "url": "https://automaton-media.com/articles/newsjp/20261214-484938/",
+   "title": "配信者の「発掘」で同接1.7万人。おでこカード推理ゲーム『Stuck On Me』の広がり方",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-14",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "デモ版が配信者に見つかって同接が伸びた過程が学べる",
+   "reminded": []
+  },
+  {
+   "id": "b8c8b4dbdc964823",
+   "url": "https://qiita.com/mega_yadoran/items/894f5906185750677e98",
+   "title": "ブラウザで作る小さなゲームの手本。『蘭に名乗る練習』のTypeScript実装メモ",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-14",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "小さな作品を速く仕上げたい人向け。実装の割り切り方が参考になる",
+   "reminded": []
+  },
+  {
+   "id": "9817676a7d0c407b",
+   "url": "https://togetter.com/li/2783600",
+   "title": "難しい話のゲームには「おバカキャラ」を。Xの投稿から考える、説明役の置き方",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-14",
+   "slot": "22",
+   "deadline": null,
+   "source": "Togetter（X の投稿まとめ）",
+   "note": "説明が長くなる悩みへのヒント。Xで出た賛否の整理つき",
+   "reminded": []
+  },
+  {
+   "id": "0fb303fd36b3ea35",
+   "url": "https://togetter.com/li/2783577",
+   "title": "操作は「閉」ボタンだけ。ホラー『最後のエレベーター』が評判になった理由",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-14",
+   "slot": "22",
+   "deadline": null,
+   "source": "Togetter（X の話題まとめ）",
+   "note": "操作1つでも成立する絞り込み方と、迷いが議論を呼ぶ仕組み",
+   "reminded": []
+  },
+  {
+   "id": "ce3e33f0024df269",
+   "url": "https://automaton-media.com/articles/newsjp/20261214-484930/",
+   "title": "『ホロウナイト シルクソング』の無料大型拡張で同接が10倍に。数字で見るアップデートの効き方",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-14",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "無料の大型拡張が数字をどう動かしたか、実例で分かる",
+   "reminded": []
+  },
+  {
+   "id": "977ea45d4bed1c82",
+   "url": "https://gaishishukatsu.com/recruiting_info/view/15590",
+   "title": "ゲームフリークの28卒向け1dayインターン。進行管理（プロジェクトマネージャー）を仮想ケースで体験",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-14",
+   "slot": "22",
+   "deadline": "2026-12-20",
+   "source": "外資就活（ゲームフリーク 28卒インターン掲載）",
+   "note": "対象：28卒／N1相当・10名程度／履歴書PDFとESで12/20 10:00締切",
+   "reminded": []
+  },
+  {
+   "id": "bb69e431a972c44e",
+   "url": "https://paiza.jp/student/job_offers/39908",
+   "title": "ポリゴンマジックの28卒エンジニア募集。説明会は12/17、選考はESとポートフォリオ",
+   "category": "chance",
+   "importance": 2,
+   "date": "2026-12-14",
+   "slot": "22",
+   "deadline": "2026-12-17",
+   "source": "paiza（ポリゴンマジック 28卒エンジニア募集）",
+   "note": "対象：28卒エンジニア／初回は説明会参加が必須／ES＋ポートフォリオ",
+   "reminded": []
+  },
+  {
+   "id": "c30bfd90f03bfd32",
+   "url": "https://gamewith.jp/pc/article/show/4505",
+   "title": "学生ゲームジャム「BitSummit Game Jam NEXT 2027」。作品はBitSummitで展示される",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-14",
+   "slot": "22",
+   "deadline": "2027-01-31",
+   "source": "GameWith（BitSummit実行委員会の発表を紹介）",
+   "note": "対象：国内の学生／参加無料・キックオフ参加が条件／1/31締切",
+   "reminded": []
+  },
+  {
+   "id": "d006e14ea07742d5",
+   "url": "https://www.gamebusiness.jp/article/2026/10/15/28328.html",
+   "title": "BitSummit 2027の出展エントリーが開始。代表者が学生ならブース料は3分の1",
+   "category": "chance",
+   "importance": 2,
+   "date": "2026-12-14",
+   "slot": "22",
+   "deadline": "2027-01-31",
+   "source": "GameBusiness.jp",
+   "note": "対象：作品を持つ個人・チーム（学生は出展料割引）／1/31 16:00締切",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261114-learn-120557",
-   "slot": "learn",
-   "date": "2026-11-14",
-   "count": 37,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261114-22-211538",
    "slot": "22",
@@ -10351,6 +10474,13 @@
    "slot": "special",
    "date": "2026-12-14",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261214-22-211727",
+   "slot": "22",
+   "date": "2026-12-14",
+   "count": 10,
    "status": "ok"
   }
  ],
@@ -12350,6 +12480,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "シェーダーのコンパイルとリフレクション",
+   "date": "2026-12-14"
+  },
+  {
+   "term": "スウィズル（swizzle）とマスク",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "ベクトルと型の扱い",
+   "date": "2026-12-14"
+  },
+  {
+   "term": "成分ごとの演算（per-component）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "ベクトルと型の扱い",
+   "date": "2026-12-14"
+  },
+  {
+   "term": "最小精度型（min16float）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "ベクトルと型の扱い",
    "date": "2026-12-14"
   }
  ],
@@ -15707,7 +15858,7 @@
   "feeling": 165,
   "prompt": 165
  },
- "last_daily_mail": "2026-12-13",
+ "last_daily_mail": "2026-12-14",
  "specials": [
   {
    "date": "2026-11-16",
