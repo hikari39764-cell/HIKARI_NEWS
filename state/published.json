@@ -9248,16 +9248,61 @@
    "source": "AUTOMATON",
    "note": "回数の上限ひとつで判断を生む設計。協力プレイのノルマ設計も参考に",
    "reminded": []
+  },
+  {
+   "id": "3a90b1713113e11c",
+   "url": "https://arxiv.org/abs/2611.39169",
+   "title": "網点ではなく「線の重なり」でディザを作る。Hölder Ditherの数式とシェーダー向きの理由",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-14",
+   "slot": "17",
+   "deadline": null,
+   "source": "arXiv（Ergun Akleman）",
+   "note": "数行のシェーダーで、手描き風ハッチングを作るヒントになる",
+   "reminded": []
+  },
+  {
+   "id": "88cb0c73530f8a07",
+   "url": "https://gamebiz.jp/news/436442",
+   "title": "ゲーム開発未経験からGodot＋AIで3Dオンライン協力ゲームへ。約1か月・約2万円の開発記",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-14",
+   "slot": "17",
+   "deadline": null,
+   "source": "GameBiz（GodotCon Tokyo 2026 レポート）",
+   "note": "未経験でも3D・オンラインまで届いた、AIとの分担の実例",
+   "reminded": []
+  },
+  {
+   "id": "6a27a27282207d99",
+   "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
+   "title": "手動152回を51回に減らし、残りをClaude Codeに。カウシェのリグレッションテスト自動化",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-14",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（カウシェ Advent Calendar 2026）",
+   "note": "試すなら、まず手元のチェックリストを減らしてからAIに渡す",
+   "reminded": []
+  },
+  {
+   "id": "ec7fce151d2c506a",
+   "url": "https://www.dataorienteddesign.com/dodbook/node4.html",
+   "title": "フラグの代わりに「表」を持つ。『Data-Oriented Design』のExistential Processing",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-14",
+   "slot": "17",
+   "deadline": null,
+   "source": "Richard Fabian『Data-Oriented Design』（無料の縮約版）",
+   "note": "if文だらけのUpdateを、データの置き方で軽くする発想が学べる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261114-17-161546",
-   "slot": "17",
-   "date": "2026-11-14",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261114-learn-115840",
    "slot": "learn",
@@ -10299,6 +10344,13 @@
    "slot": "10",
    "date": "2026-12-14",
    "count": 9,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261214-17-161739",
+   "slot": "17",
+   "date": "2026-12-14",
+   "count": 4,
    "status": "ok"
   }
  ],
@@ -12277,6 +12329,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "未定義動作とコンパイラの最適化",
+   "date": "2026-12-14"
+  },
+  {
+   "term": "DXC（DirectX Shader Compiler）",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "シェーダーのコンパイルとリフレクション",
+   "date": "2026-12-14"
+  },
+  {
+   "term": "シェーダーリフレクション",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "シェーダーのコンパイルとリフレクション",
+   "date": "2026-12-14"
+  },
+  {
+   "term": "リフレクションの分離（-Qstrip_reflect / -Fre）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "シェーダーのコンパイルとリフレクション",
    "date": "2026-12-14"
   }
  ],
