@@ -9549,16 +9549,113 @@
    "source": "Shacknews",
    "note": "デモと発売の計画は、審査の遅れを見込んで余裕を持って組むべきだと分かる",
    "reminded": []
+  },
+  {
+   "id": "27debf082148d7e7",
+   "url": "https://shopify.engineering/bfcm-skate-game",
+   "title": "ブラウザで4K・120fps・20MB未満。Shopifyのスケートゲームが見せた軽量化の工夫",
+   "category": "tech",
+   "importance": 5,
+   "date": "2026-12-15",
+   "slot": "17",
+   "deadline": null,
+   "source": "Shopify Engineering",
+   "note": "素材を増やさず1枚のシェーダーで見せる。軽さと見た目を両立する発想が学べる",
+   "reminded": []
+  },
+  {
+   "id": "ad9b4bce1e01bbe7",
+   "url": "https://zenn.dev/watabe_h/articles/unity-content-directories-asset",
+   "title": "Unity 6.6の「Content Directories」でアセット基盤を試作。DLC対応で見えた限界",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-15",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（アプリボット／渡部）",
+   "note": "新機能の使い方より「包み方」と「限界の見極め方」が学べる",
+   "reminded": []
+  },
+  {
+   "id": "5101b66812794df7",
+   "url": "https://unity.com/blog/game-physics-for-beginners",
+   "title": "物理は「リアルさ」より「手触り」。Unity公式が整理した、物理設定5つと決めておく4つの問い",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-15",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "物理を数式ではなく「手触り」の道具として設計する考え方が身につく",
+   "reminded": []
+  },
+  {
+   "id": "cf086ea8a789dfa6",
+   "url": "https://design-tech.xtone.co.jp/entry/2026/12/14/150000",
+   "title": "社内ジャムで2週間・14本。Godot×Claude Codeで試作を量産した人の進め方",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-15",
+   "slot": "17",
+   "deadline": null,
+   "source": "Xtone Design & Tech Talk",
+   "note": "試すならこうする：3本並べて試作し、手応えのある1本だけ磨く",
+   "reminded": []
+  },
+  {
+   "id": "ee191777e36f7683",
+   "url": "https://cgworld.jp/flashnews/01-202612-UE-GPT6.html",
+   "title": "AIに3Dシーンを作らせず、「PCGツール」を作らせる。Epicのモン・サン・ミシェル制作",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-15",
+   "slot": "17",
+   "deadline": null,
+   "source": "CGWORLD（Epic Gamesの記事を紹介）",
+   "note": "試すならこうする：AIに「作品」でなく「配置ツール」を書かせる",
+   "reminded": []
+  },
+  {
+   "id": "16cea83b182c6719",
+   "url": "https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides",
+   "title": "AIの出来をどう測る？スライドと文章のEvalを、12時間かけて作った記録",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-15",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn",
+   "note": "試すならこうする：自分が直したくなった点を10個書き出して採点表にする",
+   "reminded": []
+  },
+  {
+   "id": "76bc829eca0c4b09",
+   "url": "https://qiita.com/suwa_nobu/items/240970ccdfad5dc1d0d9",
+   "title": "AIの調べ物は「見込みの数字」で偏る。検索語を点検する5つの対策",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-15",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "試すならこうする：AIに「検索に使った語」も一緒に出させて点検する",
+   "reminded": []
+  },
+  {
+   "id": "9f1b83b78329a7ac",
+   "url": "http://lizengland.com/blog/2014/04/the-door-problem/",
+   "title": "ドア1枚から見える、ゲームデザインの仕事。Liz Englandの『The Door Problem』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-15",
+   "slot": "17",
+   "deadline": null,
+   "source": "Liz England（個人ブログ）",
+   "note": "なぜ今でも価値があるか：ゲームデザインの「地味で大事な部分」を一目で伝える",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261115-10-091624",
-   "slot": "10",
-   "date": "2026-11-15",
-   "count": 9,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261115-17-161627",
    "slot": "17",
@@ -10600,6 +10697,13 @@
    "slot": "10",
    "date": "2026-12-15",
    "count": 7,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261215-17-161658",
+   "slot": "17",
+   "date": "2026-12-15",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -12641,6 +12745,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "符号付き・符号なし整数の安全な比較",
+   "date": "2026-12-15"
+  },
+  {
+   "term": "リザーブドリソース",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "リザーブドリソース（タイルドリソース）",
+   "date": "2026-12-15"
+  },
+  {
+   "term": "UpdateTileMappings",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "リザーブドリソース（タイルドリソース）",
+   "date": "2026-12-15"
+  },
+  {
+   "term": "GetResourceTilingとパックドミップ",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "リザーブドリソース（タイルドリソース）",
    "date": "2026-12-15"
   }
  ],
