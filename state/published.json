@@ -2022,7 +2022,8 @@
    "note": "参加条件：誰でも・エンジン自由。HTML5版の提出が必須、AI使用は歓迎",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -5529,7 +5530,8 @@
    "note": "無料で触れる国産C++エンジンの条件と公開日が分かる。エンジン比較の題材にも",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -9456,16 +9458,100 @@
    "source": "Unity 公式ブログ",
    "note": "質問に答えるだけで、作りきれる大きさの「1文の企画」ができる",
    "reminded": []
+  },
+  {
+   "id": "ee9a46c1cdcaac1c",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "title": "GPT-6.3 Astraに3Dモデリングとゲーム改修を任せてみた。Simon Willisonの実験記録",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-15",
+   "slot": "10",
+   "deadline": null,
+   "source": "Simon Willison's Weblog",
+   "note": "AIにゲーム改修と3Dを丸ごと任せると何が起きるか、成功と失敗の両方が見える",
+   "reminded": []
+  },
+  {
+   "id": "91f25bb73689731a",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "title": "AIに「検査付きのプログラム」を書かせてから答えさせる。IBMのProgrammatic Inference",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-15",
+   "slot": "10",
+   "deadline": null,
+   "source": "Hugging Face Blog（IBM Research）",
+   "note": "NPCのセリフ生成など、AIを組み込む時の「検査して再生成」の設計に使える",
+   "reminded": []
+  },
+  {
+   "id": "8c968238b42b64d9",
+   "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+   "title": "AIエージェントに.envの鍵を読まれた。OpenAIのAPIキーが盗用された開発者の対策一覧",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-15",
+   "slot": "10",
+   "deadline": null,
+   "source": "mrlokans.work（HN 100pt超）",
+   "note": "AIコーディングを始める前に、APIキーと権限まわりで最低限やっておく対策がわかる",
+   "reminded": []
+  },
+  {
+   "id": "250fe17bbcbb989e",
+   "url": "https://openai.com/index/meet-skydive/",
+   "title": "画面を「映像」で見て操作するMac用AI「Skydive」。操作から反応までが最大26倍速い",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-15",
+   "slot": "10",
+   "deadline": null,
+   "source": "OpenAI",
+   "note": "「スクショの繰り返し」から「連続映像」へ。AI操作の設計がどう変わったかが分かる",
+   "reminded": []
+  },
+  {
+   "id": "ad52e70ec33d82c8",
+   "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+   "title": "任天堂がeショップの審査基準を更新。低品質・そっくり・紛らわしいゲームを8項目で禁止",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-15",
+   "slot": "10",
+   "deadline": null,
+   "source": "Game Developer",
+   "note": "家庭用機で出す前に知っておきたい、「出せない作品」の8つの基準",
+   "reminded": []
+  },
+  {
+   "id": "547f33ec3f433088",
+   "url": "https://automaton-media.com/articles/newsjp/20261214-484911/",
+   "title": "『バイオショック』がSteamで過去最高の同接に。セール・更新・新展開が重なった再燃の作り方",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-15",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "旧作が再び遊ばれる仕組みを、セール・更新・発表の重ね方で学べる",
+   "reminded": []
+  },
+  {
+   "id": "7d9f3e4ad3e13e92",
+   "url": "https://shacknews.com/article/151510/steam-next-fest-feb-2027-canceled",
+   "title": "Steam Next Fest 2027年2月版が中止。審査の滞留が原因で、リリース時期の計画に影響",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-15",
+   "slot": "10",
+   "deadline": null,
+   "source": "Shacknews",
+   "note": "デモと発売の計画は、審査の遅れを見込んで余裕を持って組むべきだと分かる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261115-learn-063717",
-   "slot": "learn",
-   "date": "2026-11-15",
-   "count": 14,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261115-10-091624",
    "slot": "10",
@@ -10507,6 +10593,13 @@
    "slot": "learn",
    "date": "2026-12-15",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261215-10-091501",
+   "slot": "10",
+   "date": "2026-12-15",
+   "count": 7,
    "status": "ok"
   }
  ],
@@ -12528,6 +12621,27 @@
    "area": "shader",
    "theme": "ベクトルと型の扱い",
    "date": "2026-12-14"
+  },
+  {
+   "term": "符号付き・符号なしの比較の落とし穴",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "符号付き・符号なし整数の安全な比較",
+   "date": "2026-12-15"
+  },
+  {
+   "term": "std::cmp_less と std::in_range",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "符号付き・符号なし整数の安全な比較",
+   "date": "2026-12-15"
+  },
+  {
+   "term": "std::ssize と逆順ループ",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "符号付き・符号なし整数の安全な比較",
+   "date": "2026-12-15"
   }
  ],
  "quiz": [
