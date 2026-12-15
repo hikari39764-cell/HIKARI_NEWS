@@ -9731,16 +9731,35 @@
    "source": "Qiita（グリーグループ品質管理 アドベントカレンダー）",
    "note": "リリース初日に起きる4つの不具合と、サポート側の備えを知る",
    "reminded": []
+  },
+  {
+   "id": "59df1d1e1ca197f1",
+   "url": "https://www.proceduralpixels.com/blog/fast-realtime-water-simulation",
+   "title": "Unityで作る浅い水のシミュレーション：1枚のテクスチャと4つの小さなシェーダーで、128×128なら約0.05ms",
+   "category": "programmer",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Procedural Pixels（Jan Mróz）",
+   "note": "1枚のテクスチャと全画面パスだけで水が動く。GPUシミュレーションの入門にちょうどいい",
+   "reminded": []
+  },
+  {
+   "id": "f92baacd9963d0ac",
+   "url": "https://80.lv/articles/how-melon-sandbox-went-from-ragdoll-physics-to-a-usd1-37-million-creator-economy/",
+   "title": "「Melon Sandbox」が“作る人の場”になるまで：道具を階段状に用意し、クリエイターへ137万ドルを還元した設計",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "learn",
+   "deadline": null,
+   "source": "80 Level（PlayDucky 共同創業者へのインタビュー）",
+   "note": "企画に活かせる視点：作る人の“成長の階段”と、全員同じ条件の運営ルール",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261116-learn-063620",
-   "slot": "learn",
-   "date": "2026-11-16",
-   "count": 13,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261116-10-091632",
    "slot": "10",
@@ -10782,6 +10801,13 @@
    "slot": "22",
    "date": "2026-12-15",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261216-learn-063721",
+   "slot": "learn",
+   "date": "2026-12-16",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -16165,6 +16191,90 @@
    "track": "planner",
    "level": "応用",
    "q": "あるゲームの開発費が 2,100 万円、販売価格が 1 本 2,000 円である。ストアに売上の 30% が手数料として引かれるものとし、ほかの費用・税・値引きは考えない。開発費を"
+  },
+  {
+   "id": "bfa61435ffc0",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み、C++17 以降とする）"
+  },
+  {
+   "id": "505375016198",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "D3D12_RESOURCE_HEAP_TIER_1 までしか対応しない GPU で、1 つの ID3D12Heap に、頂点バッファ（バッファ）とレンダーターゲット用テクスチャを"
+  },
+  {
+   "id": "a1f6c3d8c977",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次の HLSL コードで、a と b の値の組み合わせとして正しいのは？"
+  },
+  {
+   "id": "d989c6419477",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "1 ウェーブが 32 レーンの GPU（Shader Model 6.0 以降）で、次のコンピュートシェーダーを Dispatch(1, 1, 1) で 1 グループ（32 スレッ"
+  },
+  {
+   "id": "672ea1256cf5",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "シミュレーションを固定タイムステップ（1/60 秒）で進めるループを、「フレームの実時間を accumulator に足し、accumulator が 1/60 秒以上ある間、up"
+  },
+  {
+   "id": "849c7b812c32",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "C++ で「角度 90° の sin」を求めるつもりで、次のコードを書いた。出力される値に最も近いのは？"
+  },
+  {
+   "id": "fa0727171dd4",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "リニア空間（光の物理量に比例する値）で、黒（0.0）と白（1.0）を 50% ずつ混ぜた色を、sRGB の 8bit の値（0〜255）で表すと、およそいくつになる？"
+  },
+  {
+   "id": "fbd75a07a187",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "1024×1024 ピクセル（ミップマップなし）のテクスチャを、DXGI_FORMAT_BC7_UNORM で圧縮して持つ。非圧縮の RGBA8（1 ピクセル 4 バイト）と比べた"
+  },
+  {
+   "id": "8b55703c5e2c",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の関数について、コードレビューで「(A) は return s; に直すべき」と指摘された。この指摘の理由として正しいのは？"
+  },
+  {
+   "id": "adc04dadc69c",
+   "topic": "design",
+   "track": "planner",
+   "level": "基礎",
+   "q": "ゲーム開発の初期に「ペーパープロトタイプ（紙のプロトタイプ）」を作る主な目的として、最も適切なのは？"
+  },
+  {
+   "id": "2edaf07fe1ac",
+   "topic": "ux",
+   "track": "planner",
+   "level": "発展",
+   "q": "課金を促すポップアップで、「購入する」は大きく目立つボタンなのに、断るボタンは小さく薄い文字で「いいえ、弱いままでいいです」と書かれている。このように、断る選択肢を恥ずかしさや罪悪"
+  },
+  {
+   "id": "914badd3216c",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "基礎",
+   "q": "企画書の冒頭などに書く、物語を 1〜2 文でまとめたもの（ログライン）に、通常含める要素として最も適切なのは？"
   }
  ],
  "themes": [
@@ -16299,16 +16409,20 @@
   {
    "date": "2026-12-15",
    "title": "ひとつ前の部屋"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "水たまりのむこう側"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 172,
-  "mechanic": 172,
-  "theme": 172,
-  "constraint": 172,
-  "feeling": 170,
-  "prompt": 170
+  "genre": 177,
+  "mechanic": 177,
+  "theme": 177,
+  "constraint": 177,
+  "feeling": 175,
+  "prompt": 175
  },
  "last_daily_mail": "2026-12-15",
  "specials": [
