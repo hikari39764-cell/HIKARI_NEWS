@@ -9653,16 +9653,87 @@
    "source": "Liz England（個人ブログ）",
    "note": "なぜ今でも価値があるか：ゲームデザインの「地味で大事な部分」を一目で伝える",
    "reminded": []
+  },
+  {
+   "id": "16d988d06744f8fe",
+   "url": "https://gihyo.jp/article/2026/12/greg-kh-interview",
+   "title": "AIパッチの正解は約半分。Linuxメンテナーが語るAI時代のOSSと若手への助言",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-15",
+   "slot": "22",
+   "deadline": null,
+   "source": "gihyo.jp（はてブで話題）",
+   "note": "AIの時代にOSSへ関わる心得と、学生がやるべき2つの準備が分かる",
+   "reminded": []
+  },
+  {
+   "id": "2da0a536ad0ac20c",
+   "url": "https://togetter.com/li/2783959",
+   "title": "3COINSのボドゲ16種が発売中止に。「ルールに著作権はない」だけでは済まない理由",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-15",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）／Game Watch",
+   "note": "「ルールに著作権なし」の先にある、参考作品との付き合い方を考える",
+   "reminded": []
+  },
+  {
+   "id": "13f0c17d11b38b63",
+   "url": "https://automaton-media.com/articles/newsjp/20261215-485072/",
+   "title": "ツクール公式が無料のゲーム投稿サービス「ゲームメグリン」を公開。作品の置き場に",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-15",
+   "slot": "22",
+   "deadline": "2027-01-15",
+   "source": "AUTOMATON",
+   "note": "自作ゲームを無料で公開できる新しい置き場。キャンペーンは1/15まで",
+   "reminded": []
+  },
+  {
+   "id": "8e28522498f76ede",
+   "url": "https://automaton-media.com/articles/newsjp/20261215-485053/",
+   "title": "『Library Of Ruina』の類似指摘は「影響を認めて直接会う」で決着。著作権譲渡とクレジットまで",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-15",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "「似ている」と言われたときの対応を、実際の決着から学べる",
+   "reminded": []
+  },
+  {
+   "id": "85a515fcba9db0d1",
+   "url": "https://qiita.com/BastelColor/items/795cd038cc640e27b786",
+   "title": "ぷにぷに変形を9手法で比較。単独開発『まるのみぱにっく！』の負荷測定つき",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-15",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（Unityタグの注目記事）",
+   "note": "9つの変形手法を実測で比べ、世界観との相性で選んだ過程が読める",
+   "reminded": []
+  },
+  {
+   "id": "8fafd6eb81fb35e3",
+   "url": "https://qiita.com/TakaGame11/items/47c742e331427fe1e553",
+   "title": "リリース直後、サポートで何が起きる？ CS担当が書いた準備と初動の記録",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-15",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（グリーグループ品質管理 アドベントカレンダー）",
+   "note": "リリース初日に起きる4つの不具合と、サポート側の備えを知る",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261115-22-211612",
-   "slot": "22",
-   "date": "2026-11-15",
-   "count": 6,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261116-learn-063620",
    "slot": "learn",
@@ -10704,6 +10775,13 @@
    "slot": "special",
    "date": "2026-12-15",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261215-22-211640",
+   "slot": "22",
+   "date": "2026-12-15",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -12766,6 +12844,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "リザーブドリソース（タイルドリソース）",
+   "date": "2026-12-15"
+  },
+  {
+   "term": "RWTexture2D（書き込み可能テクスチャ）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "書き込み可能テクスチャ（UAV）",
+   "date": "2026-12-15"
+  },
+  {
+   "term": "型付きUAVロード",
+   "level": "発展",
+   "area": "shader",
+   "theme": "書き込み可能テクスチャ（UAV）",
+   "date": "2026-12-15"
+  },
+  {
+   "term": "ラスタライザ順序ビュー（ROV）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "書き込み可能テクスチャ（UAV）",
    "date": "2026-12-15"
   }
  ],
@@ -16211,7 +16310,7 @@
   "feeling": 170,
   "prompt": 170
  },
- "last_daily_mail": "2026-12-14",
+ "last_daily_mail": "2026-12-15",
  "specials": [
   {
    "date": "2026-11-16",
