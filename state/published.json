@@ -5189,7 +5189,8 @@
    "note": "対象は在学生（1・2年生もOK）／参加は選考に影響せず／マイページから予約",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -6099,7 +6100,8 @@
    "note": "対象：クリエイター（学生可否は要確認）／条件：交流目的で参加／応募：フォームから12/16 18:00まで",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -7272,7 +7274,8 @@
    "note": "対象：28卒の理工系／ものづくり経験が条件／選考には影響なし／12/16正午まで",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -9757,16 +9760,126 @@
    "source": "80 Level（PlayDucky 共同創業者へのインタビュー）",
    "note": "企画に活かせる視点：作る人の“成長の階段”と、全員同じ条件の運営ルール",
    "reminded": []
+  },
+  {
+   "id": "ee80c8b267d0d138",
+   "url": "https://go.dev/blog/llm-era",
+   "title": "Goプロジェクトが示したAI時代の貢献ルール。「責任を持つのは人」",
+   "category": "ai",
+   "importance": 5,
+   "date": "2026-12-16",
+   "slot": "10",
+   "deadline": null,
+   "source": "The Go Blog（HNで293pt／Blueskyでも話題）",
+   "note": "AIで書いたコードを、人に出す前に何を確かめるか。",
+   "reminded": []
+  },
+  {
+   "id": "aece44d4932472d3",
+   "url": "https://aba.hatenablog.com/entry/2026/12/15/194822",
+   "title": "AIがゲームを自律で作る時代、作り手の楽しみはどこに残る？",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "10",
+   "deadline": null,
+   "source": "ABAの日誌（はてなブックマークで話題）",
+   "note": "AIに作らせるだけで、本当に「作った」と言えるのか。",
+   "reminded": []
+  },
+  {
+   "id": "c061f56dae5cd320",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "title": "Google「Lyria 4」。鼻歌から曲を作り、歌詞や楽器を部分的に直せる",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "10",
+   "deadline": null,
+   "source": "Google（DeepMind）／ITmedia AI＋でも報道",
+   "note": "鼻歌からBGMの叩き台を作り、区間だけ直せる。",
+   "reminded": []
+  },
+  {
+   "id": "b14c2b6f4293d599",
+   "url": "https://openai.com/business/customer-stories/mixi-codex",
+   "title": "MIXIのQAがCodexで実機プレイ。AIが「ゲームに不慣れな人と同じ所で迷う」",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-16",
+   "slot": "10",
+   "deadline": null,
+   "source": "OpenAI（MIXI導入事例）",
+   "note": "AIが詰まる場所は、初心者が詰まる場所と重なる。",
+   "reminded": []
+  },
+  {
+   "id": "650a8372208467a7",
+   "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+   "title": "AI時代に「自分が賢くなくなる」不安へ。Simon Willisonの答えは「学び続ける」",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "10",
+   "deadline": null,
+   "source": "Simon Willison's Weblog（元はHacker News）",
+   "note": "AIに任せるほど、下の階層を知る人が強くなる。",
+   "reminded": []
+  },
+  {
+   "id": "b60ec958b22eecc2",
+   "url": "https://www.4gamer.net/games/618/G061824/20261216001/",
+   "title": "『Vampire Survivors』が公式MOD対応。キャラ追加の仕組みと5周年の見せ方",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer／Gematsuの発表報道",
+   "note": "発売から5年、MOD対応で遊びを広げる打ち手。",
+   "reminded": []
+  },
+  {
+   "id": "fb3feac2cee5cdda",
+   "url": "https://automaton-media.com/articles/newsjp/20261215-485061/",
+   "title": "筆で斬り、書いた文字で技を放つ『SUMIGIRI』。ゲームジャムの縛りから製品版へ",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-16",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "6色の縛りが、筆で戦うゲームを生んだ。",
+   "reminded": []
+  },
+  {
+   "id": "9c3500c66f418762",
+   "url": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
+   "title": "GTA VIの予算はなぜ見積もれない？ 決算書から分かる「開発費より宣伝費」の実態",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-16",
+   "slot": "10",
+   "deadline": null,
+   "source": "Game Developer（Opinion）",
+   "note": "大作の採算は、開発費より宣伝費に隠れている。",
+   "reminded": []
+  },
+  {
+   "id": "4bf5f057dcd97fa7",
+   "url": "https://automaton-media.com/articles/newsjp/20261215-485117/",
+   "title": "初日1100万DL。UE5製『白銀の城』が街ごと遊び場にした宣伝の中身",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-16",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "ゲームの世界観を、現実の街の体験に変えた宣伝。",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261116-10-091632",
-   "slot": "10",
-   "date": "2026-11-16",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261116-17-162203",
    "slot": "17",
@@ -10808,6 +10921,13 @@
    "slot": "learn",
    "date": "2026-12-16",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261216-10-091527",
+   "slot": "10",
+   "date": "2026-12-16",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -12892,6 +13012,27 @@
    "area": "shader",
    "theme": "書き込み可能テクスチャ（UAV）",
    "date": "2026-12-15"
+  },
+  {
+   "term": "assert（アサート）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "診断情報とログ（アサート・呼び出し位置・スタックトレース）",
+   "date": "2026-12-16"
+  },
+  {
+   "term": "std::source_location（C++20）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "診断情報とログ（アサート・呼び出し位置・スタックトレース）",
+   "date": "2026-12-16"
+  },
+  {
+   "term": "std::stacktrace（C++23）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "診断情報とログ（アサート・呼び出し位置・スタックトレース）",
+   "date": "2026-12-16"
   }
  ],
  "quiz": [
