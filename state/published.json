@@ -9955,16 +9955,87 @@
    "source": "GameAnalytics Blog（Nathan Lovato）",
    "note": "なぜ今でも効くか：自作の「手触りの悪さ」を言葉にして直せるようになる",
    "reminded": []
+  },
+  {
+   "id": "ebad01ab66eb8dc2",
+   "url": "https://www.4gamer.net/games/067/G106727/20261215012/",
+   "title": "一文＋短い動画でゲームの面白さを伝える。個人開発者の告知が2本連続で100万インプレッション",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-16",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（4Gamer）",
+   "note": "ゲームを一文と動画で伝える型。自作の紹介文づくりにそのまま使える",
+   "reminded": []
+  },
+  {
+   "id": "cc8b42aa573c425a",
+   "url": "https://zenn.dev/ruccho/articles/unity-7-ecs-status",
+   "title": "Unity 7のECS for All。GameObjectがそのままエンティティになり、10万個の回転が0.58msに",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（ruccho）",
+   "note": "10万個の回転を4方式で計測。ECSを使う価値の見積もり方が学べる",
+   "reminded": []
+  },
+  {
+   "id": "7e4f740e86c15c76",
+   "url": "https://automaton-media.com/articles/newsjp/20261216-485288/",
+   "title": "『Splitgate』開発元の6つの失敗。人気急増、人員急拡大、ポータルを外したトレーラー",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（1047 Gamesの振り返りを紹介）",
+   "note": "ヒット後に失速した当事者の分析。スコープと見積もりの教訓が学べる",
+   "reminded": []
+  },
+  {
+   "id": "c7c7b1ccdb39ee4b",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+   "title": "未経験の税理士がClaude Codeで1か月で業務ツールを自作。その後の保守は月約100時間",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "22",
+   "deadline": null,
+   "source": "ITmedia NEWS",
+   "note": "AIで作るのは速くても、直し続ける負担は残る。その現実を数字で見る",
+   "reminded": []
+  },
+  {
+   "id": "76090814840427f9",
+   "url": "https://qiita.com/Twokey/items/391e79708896b1adc0e1",
+   "title": "「AIで作れるけど楽しくない」から基礎を学び直した新人エンジニアの記録",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-16",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（@Twokey）",
+   "note": "AIに頼りすぎて楽しくなくなった人の立て直し方。学習の順序が参考になる",
+   "reminded": []
+  },
+  {
+   "id": "e4554fbd09789f94",
+   "url": "https://automaton-media.com/articles/newsjp/20261216-485343/",
+   "title": "「AIが開発する前提」で作られたRust製ゲームエンジン「Talos Engine」が登場",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-16",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（Xで話題）",
+   "note": "AI前提で設計し直したエンジン。再現できるテストの価値が見えてくる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261116-22-212107",
-   "slot": "22",
-   "date": "2026-11-16",
-   "count": 11,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261117-learn-063622",
    "slot": "learn",
@@ -11004,6 +11075,13 @@
   {
    "branch": "claude/special-20261216-special-181826",
    "slot": "special",
+   "date": "2026-12-16",
+   "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261216-22-211523",
+   "slot": "22",
    "date": "2026-12-16",
    "count": 6,
    "status": "ok"
@@ -13131,6 +13209,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "テクスチャ配列とキューブマップ",
+   "date": "2026-12-16"
+  },
+  {
+   "term": "GetDimensions",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "テクスチャの情報を読み出す（サンプリング以外）",
+   "date": "2026-12-16"
+  },
+  {
+   "term": "CalculateLevelOfDetail",
+   "level": "発展",
+   "area": "shader",
+   "theme": "テクスチャの情報を読み出す（サンプリング以外）",
+   "date": "2026-12-16"
+  },
+  {
+   "term": "Gather",
+   "level": "応用",
+   "area": "shader",
+   "theme": "テクスチャの情報を読み出す（サンプリング以外）",
    "date": "2026-12-16"
   }
  ],
@@ -16664,7 +16763,7 @@
   "feeling": 175,
   "prompt": 175
  },
- "last_daily_mail": "2026-12-15",
+ "last_daily_mail": "2026-12-16",
  "specials": [
   {
    "date": "2026-11-16",
