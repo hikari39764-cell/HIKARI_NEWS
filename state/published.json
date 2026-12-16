@@ -10033,16 +10033,35 @@
    "source": "AUTOMATON（Xで話題）",
    "note": "AI前提で設計し直したエンジン。再現できるテストの価値が見えてくる",
    "reminded": []
+  },
+  {
+   "id": "7066424c3bad572a",
+   "url": "https://github.com/mmlab-cv/BlendAnything",
+   "title": "『BlendAnything』：骨格の違うキャラ同士でも、アニメーションを混ぜて移し替えられる Blender アドオン",
+   "category": "programmer",
+   "importance": 3,
+   "date": "2026-12-17",
+   "slot": "learn",
+   "deadline": null,
+   "source": "GitHub（mmlab-cv/BlendAnything）・80.lv",
+   "note": "骨格が違っても動きを混ぜられる。研究発の Blender アドオンの仕組み",
+   "reminded": []
+  },
+  {
+   "id": "a31939273f34c2e6",
+   "url": "https://automaton-media.com/articles/interviewsjp/wj-20261216-485276/",
+   "title": "『ワルツとジャム』開発者に聞く：「入門作」は簡単なゲームではない。能力は小出しに、難しさは隠し要素へ",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-17",
+   "slot": "learn",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "「簡単」と「親切」は別物。入門作で難しさをどこに置いたか",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261117-learn-063622",
-   "slot": "learn",
-   "date": "2026-11-17",
-   "count": 14,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261117-10-091628",
    "slot": "10",
@@ -11084,6 +11103,13 @@
    "slot": "22",
    "date": "2026-12-16",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261217-learn-063622",
+   "slot": "learn",
+   "date": "2026-12-17",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -16614,6 +16640,90 @@
    "track": "planner",
    "level": "基礎",
    "q": "企画書の冒頭などに書く、物語を 1〜2 文でまとめたもの（ログライン）に、通常含める要素として最も適切なのは？"
+  },
+  {
+   "id": "ee6c2dacbd83",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードをコンパイルしたとき、(1) と (2) の行についてどうなる？"
+  },
+  {
+   "id": "124812970ab0",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済みとする）"
+  },
+  {
+   "id": "962a23ac36ba",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "ID3D12GraphicsCommandList::Close を、すでに Close 済みのコマンドリストに対してもう一度呼ぶと、ドキュメント上どうなる？"
+  },
+  {
+   "id": "002530beb2ac",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "同じコマンドリストの中で、Dispatch A が UAV のバッファ buf へ書き込み、直後の Dispatch B が同じ buf を UAV のまま読み込んで A の結果を"
+  },
+  {
+   "id": "90a499b6efcf",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次の HLSL コードで、r の値は？（行列の初期化子は、先頭の要素から行ごとに順に入るものとする）"
+  },
+  {
+   "id": "f92a3de92620",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の HLSL コードで、c の値は？"
+  },
+  {
+   "id": "6da473e9f8cc",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "ゲームの当たり判定を、「ブロードフェーズ」と「ナローフェーズ」の2段階に分ける設計がある。この2段階にする主な目的として、最も適切なのは？"
+  },
+  {
+   "id": "aa1a61f68762",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "単位クォータニオン q = (x, y, z, w) と、その全成分の符号を反転した −q = (−x, −y, −z, −w) で、それぞれ同じ点を回転させたとき、結果の関係とし"
+  },
+  {
+   "id": "841bc7e2b54a",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次の関数は、毎フレーム何万回も呼ばれる。結果を変えずに、より速くしたい。最も適切な書き換えは？（r は 0 以上とする）"
+  },
+  {
+   "id": "7bda48c4026e",
+   "topic": "design",
+   "track": "planner",
+   "level": "基礎",
+   "q": "ジェーン・マクゴニガルは、著書『Reality Is Broken』で、ゲームには共通する 4 つの特徴があると述べている。「ゴール」「ルール」「フィードバックシステム」のほかに、"
+  },
+  {
+   "id": "97c2649d800d",
+   "topic": "ux",
+   "track": "planner",
+   "level": "発展",
+   "q": "新作ゲームのメニューを作っている。他のゲームやアプリで慣れた「決定」「戻る」の割り当てや、メニューの並べ方から大きく外れた、独自の操作系にしたい。ヤコブの法則（Jakob's La"
+  },
+  {
+   "id": "52d7e259b8d8",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "応用",
+   "q": "推理アドベンチャーで、プレイヤーの注意を別の容疑者へ向けさせるための「偽の手がかり（レッドヘリング）」を入れた。プレイヤーに「ずるい」と思われにくくする扱いとして、最も適切なのは？"
   }
  ],
  "themes": [
@@ -16752,16 +16862,20 @@
   {
    "date": "2026-12-16",
    "title": "水たまりのむこう側"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "消すほど、見えてくる"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 177,
-  "mechanic": 177,
-  "theme": 177,
-  "constraint": 177,
-  "feeling": 175,
-  "prompt": 175
+  "genre": 182,
+  "mechanic": 182,
+  "theme": 182,
+  "constraint": 182,
+  "feeling": 180,
+  "prompt": 180
  },
  "last_daily_mail": "2026-12-16",
  "specials": [
