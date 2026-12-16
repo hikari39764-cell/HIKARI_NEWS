@@ -9877,16 +9877,87 @@
    "source": "AUTOMATON",
    "note": "ゲームの世界観を、現実の街の体験に変えた宣伝。",
    "reminded": []
+  },
+  {
+   "id": "f28e618a6370bc62",
+   "url": "https://cgworld.jp/article/202612-cgw337-el1000.html",
+   "title": "HD-2Dをアクション向けに進化。『冒険家エリオットの千年物語』のドット×3D背景の作り方",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "17",
+   "deadline": null,
+   "source": "CGWORLD",
+   "note": "ドットと3Dを混ぜるときの「割り切り」の実例が学べる",
+   "reminded": []
+  },
+  {
+   "id": "7446c419a6e214d1",
+   "url": "https://zenn.dev/aishift/articles/9e56800d48ccc4",
+   "title": "人のレビューを必須にしない運用を2か月。リードタイム中央値は23.3時間から1.3時間へ",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（AI Shift）",
+   "note": "試すならまず、機械で落とせる検査を増やしてからAIレビューを足す",
+   "reminded": []
+  },
+  {
+   "id": "b21cfdff8d086f78",
+   "url": "https://levtech.jp/media/detail_994/",
+   "title": "「SOLID原則で」とAIに頼んでも設計は良くならない。目的と解決したい問題を伝える指示の書き方",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "17",
+   "deadline": null,
+   "source": "レバテックLAB",
+   "note": "AIへの指示を「用語」から「目的」に書き換えるヒントになる",
+   "reminded": []
+  },
+  {
+   "id": "91af11cc44c154a7",
+   "url": "https://zenn.dev/upgradetech/articles/3fc9b899552c25",
+   "title": "スマホからPCのClaude Codeを操作する「Remote Control」。便利さの前に押さえたい注意点",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-16",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（upgradetech）",
+   "note": "試すならまず、見せたくないファイルをdenyに入れてから起動する",
+   "reminded": []
+  },
+  {
+   "id": "a355cf02472f59b9",
+   "url": "https://unity.com/blog/unity-spark-internal-game-jam-2026",
+   "title": "AIゲーム作成ツール「Unity Spark」の社内ジャムで見えたコツ。先に設計書、先にグレーボックス",
+   "category": "ai_howto",
+   "importance": 2,
+   "date": "2026-12-16",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "試すなら「企画書→グレーボックス→画風1枚」の順で始める",
+   "reminded": []
+  },
+  {
+   "id": "b50b15eafefcdd6e",
+   "url": "https://www.gameanalytics.com/blog/squeezing-more-juice-out-of-your-game-design",
+   "title": "「ジュース」でゲームの手触りを足す。Nathan Lovatoが整理した、演出の足し方と引き際",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-16",
+   "slot": "17",
+   "deadline": null,
+   "source": "GameAnalytics Blog（Nathan Lovato）",
+   "note": "なぜ今でも効くか：自作の「手触りの悪さ」を言葉にして直せるようになる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261116-17-162203",
-   "slot": "17",
-   "date": "2026-11-16",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261116-special-033416",
    "slot": "special",
@@ -10928,6 +10999,13 @@
    "slot": "10",
    "date": "2026-12-16",
    "count": 9,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261216-17-161652",
+   "slot": "17",
+   "date": "2026-12-16",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -13032,6 +13110,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "診断情報とログ（アサート・呼び出し位置・スタックトレース）",
+   "date": "2026-12-16"
+  },
+  {
+   "term": "テクスチャ配列",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "テクスチャ配列とキューブマップ",
+   "date": "2026-12-16"
+  },
+  {
+   "term": "キューブマップ",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "テクスチャ配列とキューブマップ",
+   "date": "2026-12-16"
+  },
+  {
+   "term": "キューブマップ配列",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "テクスチャ配列とキューブマップ",
    "date": "2026-12-16"
   }
  ],
