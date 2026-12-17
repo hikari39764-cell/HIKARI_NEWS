@@ -10182,16 +10182,126 @@
    "source": "X で話題（Togetter）",
    "note": "割る前の手がかりで運が推理に変わる。小さなゲームに使える工夫",
    "reminded": []
+  },
+  {
+   "id": "5e91fa49f0897eb9",
+   "url": "https://unity.com/blog/design-recognizable-video-game-characters",
+   "title": "覚えられるキャラの作り方。Unity公式が示す5要素と6つの自己チェック",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-17",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "学べること：黒塗りとグレースケールで、自作キャラの弱点が今日見つかる",
+   "reminded": []
+  },
+  {
+   "id": "2c18152f19580647",
+   "url": "https://80.lv/articles/how-to-build-stylized-wayfinder-inspired-japanese-hare-shrine-in-unreal-engine-5/",
+   "title": "背景アートの作り方。UE5『Wayfinder』風の神社で使った霧カードと落ち葉",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-17",
+   "slot": "17",
+   "deadline": null,
+   "source": "80 Level",
+   "note": "学べること：霧カードと落ち葉で、背景に奥行きを足す小さな手順",
+   "reminded": []
+  },
+  {
+   "id": "bce6bfd042a9908d",
+   "url": "https://80.lv/articles/how-blendanything-transfers-motion-between-different-character-rigs/",
+   "title": "骨格が違うキャラ同士でアニメを混ぜる。拡散モデル「BlendAnything」の仕組み",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-17",
+   "slot": "17",
+   "deadline": null,
+   "source": "80 Level（MMLab研究者の解説）",
+   "note": "読む理由：骨格が違うとなぜ動きが混ざらないのか、仕組みから分かる",
+   "reminded": []
+  },
+  {
+   "id": "6dd80537521d1bb1",
+   "url": "https://www.intel.com/content/www/us/en/developer/topic-technology/gamedev/tsnc.html",
+   "title": "PBRテクスチャを最大18倍小さく。IntelのTexture Set Neural Compression",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-17",
+   "slot": "17",
+   "deadline": null,
+   "source": "Intel Developer",
+   "note": "学べること：BCnの次にある、ニューラルなテクスチャ圧縮の考え方",
+   "reminded": []
+  },
+  {
+   "id": "4990cd449ab662ab",
+   "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
+   "title": "Pythonを4000行・2週間でTypeScriptへ。人のレビューより「差分テスト」を信じた手順",
+   "category": "ai_howto",
+   "importance": 5,
+   "date": "2026-12-17",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（bitA Advent Calendar）",
+   "note": "試すならこうする：旧版と新版に同じ入力を流し、結果を機械で比べる",
+   "reminded": []
+  },
+  {
+   "id": "4b038b14f835e52b",
+   "url": "https://zenn.dev/kroyeeg/articles/c34abdc96a7433",
+   "title": "AIのコードを1行ずつ直す時代から、工程を設計する時代へ。計画→レビュー→人の関門",
+   "category": "ai_howto",
+   "importance": 5,
+   "date": "2026-12-17",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（ヘンリー Advent Calendar）",
+   "note": "試すならこうする：実装の前に計画を出させ、範囲を人が確認する",
+   "reminded": []
+  },
+  {
+   "id": "fd899f993e0602c3",
+   "url": "https://shuymn.me/posts/2026-12-17-rethinking-software-factory",
+   "title": "「Software Factoryは要らない」。捨てる前提で素早く作り、理解を残す開発",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-17",
+   "slot": "17",
+   "deadline": null,
+   "source": "shuymn.me（はてなブックマークで話題）",
+   "note": "読む理由：AIに任せすぎて理解が薄れる不安に、逆の視点をくれる",
+   "reminded": []
+  },
+  {
+   "id": "130496e200fdc748",
+   "url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+   "title": "デジタル庁「AI駆動開発実践ガイドブック」。プロンプト例22本と5つのチェックリスト",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-17",
+   "slot": "17",
+   "deadline": null,
+   "source": "デジタル庁",
+   "note": "試すならこうする：AIに触らせるものと責任の所在を、先に書き出す",
+   "reminded": []
+  },
+  {
+   "id": "b024c9a608d761ba",
+   "url": "https://users.cs.northwestern.edu/~hunicke/MDA.pdf",
+   "title": "ゲームを「ルール・動き・感情」の3層で分解する。定番論文『MDA』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-17",
+   "slot": "17",
+   "deadline": null,
+   "source": "Hunicke, LeBlanc, Zubek（GDC Game Design and Tuning Workshop）",
+   "note": "なぜ今も価値があるか：「面白くない」の原因を3層で切り分けられる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261117-17-161800",
-   "slot": "17",
-   "date": "2026-11-17",
-   "count": 5,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261117-special-181635",
    "slot": "special",
@@ -11231,6 +11341,13 @@
   {
    "branch": "claude/inbox-20261217-10-091700",
    "slot": "10",
+   "date": "2026-12-17",
+   "count": 9,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261217-17-161555",
+   "slot": "17",
    "date": "2026-12-17",
    "count": 9,
    "status": "ok"
@@ -13400,6 +13517,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "コルーチン（処理の中断と再開）",
+   "date": "2026-12-17"
+  },
+  {
+   "term": "ラスタライザー順序付きビュー（ROV）",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "ラスタライザー順序付きビュー（ROV）",
+   "date": "2026-12-17"
+  },
+  {
+   "term": "ROVsSupportedとRasterizerOrderedTexture2D",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "ラスタライザー順序付きビュー（ROV）",
+   "date": "2026-12-17"
+  },
+  {
+   "term": "ROVによる順序保証つき自前ブレンド（OITの土台）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "ラスタライザー順序付きビュー（ROV）",
    "date": "2026-12-17"
   }
  ],
