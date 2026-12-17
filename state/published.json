@@ -10299,16 +10299,139 @@
    "source": "Hunicke, LeBlanc, Zubek（GDC Game Design and Tuning Workshop）",
    "note": "なぜ今も価値があるか：「面白くない」の原因を3層で切り分けられる",
    "reminded": []
+  },
+  {
+   "id": "b31d39cbea089847",
+   "url": "https://qiita.com/Sekimendy/items/90e90bd0482c2e95f06e",
+   "title": "「この訳のほうが自然」は起票すべき？ ゲームLQAで線引きを決めた4区分",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-17",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（はてブ・Qiitaで話題）",
+   "note": "好みの指摘で揉める現場に効く、4区分と受付レベルの作り方",
+   "reminded": []
+  },
+  {
+   "id": "e5c915a955cf0fe6",
+   "url": "https://news.denfaminicogamer.jp/interview/261217e",
+   "title": "30年前のRPGを復刻するまで。契約調査に約2年、倉庫でソースコードを探した『エストポリス伝記』",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-17",
+   "slot": "22",
+   "deadline": null,
+   "source": "電ファミニコゲーマー（はてブ「ゲーム」で話題）",
+   "note": "ソース紛失と権利不明から復刻する作業の実態が分かる",
+   "reminded": []
+  },
+  {
+   "id": "54078765e3fd7a86",
+   "url": "https://www.nintendo.com/jp/topics/article/52a25000-66fb-4f4b-b3e2-7a9686ed64e4",
+   "title": "ZUNが語る「難しくないと面白くない」。東方の難易度と、ファンの思い出と戦う曲づくり",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-17",
+   "slot": "22",
+   "deadline": null,
+   "source": "Nintendo トピックス「Hello! インディー」（はてブで話題）",
+   "note": "「易しくして」の声に、難度を守ったまま入口を広げる考え方",
+   "reminded": []
+  },
+  {
+   "id": "eb7e1eebf8b3a3e3",
+   "url": "https://togetter.com/li/2784993",
+   "title": "非戦闘員を武装解除して戦場へ。『Master of Epic』「血のバレンタイン」から見える設計の失敗",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-17",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "同意と情報の透明性が欠けたイベントが、コミュニティを壊した過程",
+   "reminded": []
+  },
+  {
+   "id": "c27672561e1de7ce",
+   "url": "https://togetter.com/li/2783592",
+   "title": "かわいい麻雀が突然「乱闘」に。個人開発「治安極悪麻雀」が好評な理由は音と隠し方",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-17",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "ギャップと「押したくなるボタン」で小さな作品が目立つ例",
+   "reminded": []
+  },
+  {
+   "id": "a7512d2f13387d48",
+   "url": "https://togetter.com/li/2784533",
+   "title": "人口37人の「経済大国」を埋める。個人RPG開発者がXの「いいね」で国民を募集した工夫",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-17",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "素材の不足を、ファン参加の企画に変える作り方と条件の決め方",
+   "reminded": []
+  },
+  {
+   "id": "79fbb68e28a5731b",
+   "url": "https://www.nintendo.co.jp/jobs/recruit/requirements/index.html",
+   "title": "任天堂の2028年度新卒採用。プランナーは「学部・専門不問」、ゲーム開発職とイベントの日程",
+   "category": "chance",
+   "importance": 4,
+   "date": "2026-12-17",
+   "slot": "22",
+   "deadline": null,
+   "source": "任天堂 新卒採用サイト",
+   "note": "対象：2028年3月卒まで／プランナーは学部不問／イベント受付は職種別で、制作企画系は1/15開始予定",
+   "reminded": []
+  },
+  {
+   "id": "d036cda966739317",
+   "url": "https://www.gamebusiness.jp/article/2026/11/17/28714.html",
+   "title": "プログラマーで落ちて、プランナーで内定。ラセングルの若手が語る「やりたいことを貫く」就活",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-17",
+   "slot": "22",
+   "deadline": null,
+   "source": "GameBusiness.jp（キャリアクエスト）",
+   "note": "対象：ゲームプランナー・プログラマー志望／現役社員の体験談／職種変更の判断材料",
+   "reminded": []
+  },
+  {
+   "id": "537fd723959bc5d4",
+   "url": "https://www.gamespark.jp/article/2026/07/27/169781.html",
+   "title": "セガ8年目のプログラマーが語る、学生時代と仕事の違い。「遊んで提案できる人」が歓迎される",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-17",
+   "slot": "22",
+   "deadline": null,
+   "source": "Game*Spark（キャリアクエスト）",
+   "note": "対象：プログラマー志望／現役社員の1次情報／面接前に読んでおきたい仕事の実態",
+   "reminded": []
+  },
+  {
+   "id": "94bd080a01bfcc81",
+   "url": "https://news.mynavi.jp/article/20260629-4643213/",
+   "title": "ゲーム企業は学生に何を見せたいか。就活イベント「キャリアクエスト」で分かった、学生が欲しがる情報",
+   "category": "chance",
+   "importance": 2,
+   "date": "2026-12-17",
+   "slot": "22",
+   "deadline": null,
+   "source": "マイナビニュース",
+   "note": "対象：ゲーム業界志望の全学年／参加前に読んで質問を準備する用",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261117-22-211920",
-   "slot": "22",
-   "date": "2026-11-17",
-   "count": 5,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261118-learn-063630",
    "slot": "learn",
@@ -11350,6 +11473,13 @@
    "slot": "special",
    "date": "2026-12-17",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261217-22-211643",
+   "slot": "22",
+   "date": "2026-12-17",
+   "count": 10,
    "status": "ok"
   }
  ],
@@ -13538,6 +13668,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "ラスタライザー順序付きビュー（ROV）",
+   "date": "2026-12-17"
+  },
+  {
+   "term": "SV_IsFrontFace",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "ラスタライザーが使うシステム値（表裏判定・クリップ・カリング）",
+   "date": "2026-12-17"
+  },
+  {
+   "term": "SV_ClipDistance",
+   "level": "発展",
+   "area": "shader",
+   "theme": "ラスタライザーが使うシステム値（表裏判定・クリップ・カリング）",
+   "date": "2026-12-17"
+  },
+  {
+   "term": "SV_CullDistance",
+   "level": "応用",
+   "area": "shader",
+   "theme": "ラスタライザーが使うシステム値（表裏判定・クリップ・カリング）",
    "date": "2026-12-17"
   }
  ],
@@ -17159,7 +17310,7 @@
   "feeling": 180,
   "prompt": 180
  },
- "last_daily_mail": "2026-12-16",
+ "last_daily_mail": "2026-12-17",
  "specials": [
   {
    "date": "2026-11-16",
