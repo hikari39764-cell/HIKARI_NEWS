@@ -10429,16 +10429,35 @@
    "source": "マイナビニュース",
    "note": "対象：ゲーム業界志望の全学年／参加前に読んで質問を準備する用",
    "reminded": []
+  },
+  {
+   "id": "0262f94942deba95",
+   "url": "https://gpuopen.com/learn/unity-fsr/",
+   "title": "AMD が「FSR Upscaling」の Unity 向けプラグインを公開：HDRP / URP で低解像度に描いて引き上げる",
+   "category": "programmer",
+   "importance": 3,
+   "date": "2026-12-18",
+   "slot": "learn",
+   "deadline": null,
+   "source": "AMD GPUOpen",
+   "note": "解像度を下げて描く最適化を、Unity で試すまでの条件と手順",
+   "reminded": []
+  },
+  {
+   "id": "d04f1e35e5b8fed6",
+   "url": "https://unity.com/blog/difficulty-and-balancing-in-video-games",
+   "title": "「難しすぎる」では直せない：難易度を決める 8 つのレバーと、テスターの一言から原因を探す方法",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-18",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Unity 公式ブログ",
+   "note": "企画に活かせる視点：感想の言葉を「どのレバーか」に翻訳する",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261118-learn-063630",
-   "slot": "learn",
-   "date": "2026-11-18",
-   "count": 14,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261118-10-091523",
    "slot": "10",
@@ -11480,6 +11499,13 @@
    "slot": "22",
    "date": "2026-12-17",
    "count": 10,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261218-learn-063820",
+   "slot": "learn",
+   "date": "2026-12-18",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -17157,6 +17183,90 @@
    "track": "planner",
    "level": "応用",
    "q": "推理アドベンチャーで、プレイヤーの注意を別の容疑者へ向けさせるための「偽の手がかり（レッドヘリング）」を入れた。プレイヤーに「ずるい」と思われにくくする扱いとして、最も適切なのは？"
+  },
+  {
+   "id": "a140ba9d5283",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードを C++20 以降でコンパイルして実行したときの出力は？（必要なヘッダーはインクルード済みとする）"
+  },
+  {
+   "id": "c73041f1f6e9",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み、C++11 以降）"
+  },
+  {
+   "id": "f248cb2221cf",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "4×4 ピクセルのレンダーターゲットを、フルスクリーン三角形で次のピクセルシェーダーを使って描く。左上のピクセル（画面座標 (0, 0)）で、uv の値はどうなる？"
+  },
+  {
+   "id": "260ffc381916",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "幅 8192 × 高さ 8192 の DXGI_FORMAT_R8G8B8A8_UNORM テクスチャを CreateReservedResource で作った（ミップは 1 段、"
+  },
+  {
+   "id": "bb5f6df54990",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "sizeof が 80 バイトの定数バッファ用の構造体を、1 つのアップロードバッファの中に、フレームごとに連続して並べ、それぞれに CBV を作る。各構造体の先頭アドレス（Buf"
+  },
+  {
+   "id": "8c60e36b70db",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "ロックステップ方式の対戦ゲームで、ダメージの乱数と、爆発の火花の飛び方など「見た目だけ」の乱数を、同じ乱数生成器から取り出している。ある PC だけ、処理が重いときに画面外の火花の"
+  },
+  {
+   "id": "d65f88fbd2cc",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "y 軸が上向きの 3D 空間で、始点 O = (0, 2, 0)、向き D = (0.6, −0.8, 0)（単位ベクトル）のレイを撃つ。床は平面 y = 0 である。レイが床に当"
+  },
+  {
+   "id": "54796f2a071d",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "不透明なオブジェクトが大量にあり、ピクセルシェーダーが重いシーンで、描画順を「カメラに近い順（手前から奥）」に並べ替えたところ、フレームタイムが短くなった。深度テストと深度書き込み"
+  },
+  {
+   "id": "f72e0904e236",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "ゲームのある処理は、1 コアで実行すると合計 8 ms かかる。そのうち 2 ms は並列化できない直列部分で、残りの 6 ms は完全に均等に並列化できる。ジョブの分割や同期のオ"
+  },
+  {
+   "id": "14e9023dece9",
+   "topic": "level",
+   "track": "planner",
+   "level": "基礎",
+   "q": "ステージを作り始めるとき、通路の幅・段差の高さ・扉の大きさなどの寸法を決める、最も基本的な考え方は？"
+  },
+  {
+   "id": "91dfb4f1c085",
+   "topic": "ux",
+   "track": "planner",
+   "level": "基礎",
+   "q": "ホラーゲームで、敵が背後から近づいていることを「足音」だけで知らせている。聴覚に障害があるプレイヤーや、静かな環境でミュートにしているプレイヤーにも同じ情報が伝わるようにしたい。最"
+  },
+  {
+   "id": "dcfe8228b911",
+   "topic": "biz",
+   "track": "planner",
+   "level": "基礎",
+   "q": "開発の途中で「あの機能も入れたい」「この要望にも応えたい」と、最初の計画になかった機能が次々に追加される。納期や人員、予算は見直されないまま、作業量だけが膨らんでいく。この現象を何"
   }
  ],
  "themes": [
@@ -17299,16 +17409,20 @@
   {
    "date": "2026-12-17",
    "title": "消すほど、見えてくる"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "しまい忘れた季節"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 182,
-  "mechanic": 182,
-  "theme": 182,
-  "constraint": 182,
-  "feeling": 180,
-  "prompt": 180
+  "genre": 187,
+  "mechanic": 187,
+  "theme": 187,
+  "constraint": 187,
+  "feeling": 185,
+  "prompt": 185
  },
  "last_daily_mail": "2026-12-17",
  "specials": [
