@@ -1,97 +1,6 @@
 {
  "items": [
   {
-   "id": "b43f427534a5bfcf",
-   "url": "https://bsky.app/profile/enikofox.com",
-   "title": "（Bluesky）@enikofox.com のノイズ画像に関する投稿",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-14",
-   "slot": "10",
-   "deadline": null,
-   "source": "Bluesky",
-   "note": "",
-   "reminded": []
-  },
-  {
-   "id": "508712fbc8ca30a2",
-   "url": "https://github.com/ggml-org/llama.cpp/releases",
-   "title": "llama.cpp v1.0.0 リリース",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-14",
-   "slot": "10",
-   "deadline": null,
-   "source": "GitHub",
-   "note": "",
-   "reminded": []
-  },
-  {
-   "id": "39bb31687f1ba426",
-   "url": "https://zenn.dev/dress_code/articles/568fd547315abe",
-   "title": "AIエージェントが決定を勝手に変えてしまう5つのパターンと対策",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-14",
-   "slot": "10",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "",
-   "reminded": []
-  },
-  {
-   "id": "16f68e7585109074",
-   "url": "https://zenn.dev/oikon/articles/claude-code-recipe",
-   "title": "Claude Codeで最近使っているTips【2026/11】（/btw・Agent Teams・Remote Control）",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-14",
-   "slot": "10",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "",
-   "reminded": []
-  },
-  {
-   "id": "e241f51107a10ffe",
-   "url": "https://qiita.com/7mpy/items/5710fef43ba0e59204c6",
-   "title": "Claude Fable 5.2で大阪が舞台の3Dオープンワールドをブラウザゲーム化（VELA BAY）",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-14",
-   "slot": "10",
-   "deadline": null,
-   "source": "Qiita",
-   "note": "",
-   "reminded": []
-  },
-  {
-   "id": "7d62a8f17f3c735d",
-   "url": "https://9to5mac.com/2026/11/09/anthropic-upgrades-claude-with-new-fable-5-2-model-details-here/",
-   "title": "AnthropicがClaude Fable 5.2を公開、API料金は値下げで出力も最大30%高速に",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-14",
-   "slot": "10",
-   "deadline": null,
-   "source": "9to5Mac",
-   "note": "個人制作のコード生成にどのモデルを使うか、料金と用途で見直すきっかけに。",
-   "reminded": []
-  },
-  {
-   "id": "39d4d09a7955da1e",
-   "url": "https://80.lv/articles/this-new-shopkeeping-sim-is-like-cyberpunk-2077-meets-papers-please",
-   "title": "『Probably Stolen』がSteamで好発進、体験版66万人・発売日同接8.6万人",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-14",
-   "slot": "10",
-   "deadline": null,
-   "source": "80.lv",
-   "note": "一人の個人開発から始まり、体験版で需要を示してヒットに至った流れは企画の参考になる。",
-   "reminded": []
-  },
-  {
    "id": "56dac742ff29ffe2",
    "url": "https://huggingface.co/blog/3d-lora-finetuning",
    "title": "3D生成モデルTRELLIS.2をLoRAで微調整、靴の形状精度が大幅向上",
@@ -7261,7 +7170,9 @@
    "deadline": "2026-12-25",
    "source": "株式会社Colorful Palette（採用ページ）",
    "note": "対象：卒年不問のプランナー志望／書類→面接→課題選考／オンライン不可",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "b2fb33b9b7ba4668",
@@ -10455,16 +10366,126 @@
    "source": "Unity 公式ブログ",
    "note": "企画に活かせる視点：感想の言葉を「どのレバーか」に翻訳する",
    "reminded": []
+  },
+  {
+   "id": "f4b05fefcbbf792a",
+   "url": "https://zenn.dev/mkj/articles/dc7444d3bfb33e",
+   "title": "AIに任せる前に「合格ライン」を決める。検証方法を先に作ると、任せられる範囲が広がる",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-18",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn / mkj",
+   "note": "AIに仕事を渡す前に決めるべき3つ。バランス調整の自動化にも使える",
+   "reminded": []
+  },
+  {
+   "id": "db7066ebd75866c2",
+   "url": "https://claude.com/blog/dont-let-infrastructure-slow-down-your-agent-build",
+   "title": "AIエージェント開発が遅れる原因は「作る難しさ」ではなく「土台が無いこと」。Anthropicが挙げる7つの前提",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-18",
+   "slot": "10",
+   "deadline": null,
+   "source": "Claude blog（Anthropic）",
+   "note": "AIを作る側の話。評価の仕組みを先に作る発想は個人制作でも使える",
+   "reminded": []
+  },
+  {
+   "id": "329aa057841bfb64",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "title": "Mistral 5の「Nano」「Flash」。重みを公開、入力100万トークンあたり約0.1〜0.2ドル",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-18",
+   "slot": "10",
+   "deadline": null,
+   "source": "Mistral AI",
+   "note": "ゲームに組み込めるAIの選択肢が増えた。料金表から月額を見積もってみよう",
+   "reminded": []
+  },
+  {
+   "id": "1e1a6434939c4bad",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+   "title": "Metaの動画生成「Muse Video 2」。音声つき最長30秒、料金は1秒あたり0.08ドル",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-18",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia NEWS",
+   "note": "PV案やカットシーンの試作に使えるか。1秒の料金から費用を計算してみよう",
+   "reminded": []
+  },
+  {
+   "id": "86621a374f2bfa82",
+   "url": "https://qiita.com/hokutoh/items/6a88c1e786c7fa4818f6",
+   "title": "Claude Codeの使い方は「プロンプト術」から「環境づくり」へ。11の設定を整理した記事",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-18",
+   "slot": "10",
+   "deadline": null,
+   "source": "Qiita / hokutoh",
+   "note": "AIコーディングで事故を防ぐ設定のチェックリスト。今日から1つ試せる",
+   "reminded": []
+  },
+  {
+   "id": "160d46ba7de12dad",
+   "url": "https://www.famitsu.com/article/202612/97531",
+   "title": "テレビ演出家が作った「ゾンビになって人を追う」ゲーム。実在の街のステージと、難しさの置き方",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-18",
+   "slot": "10",
+   "deadline": null,
+   "source": "ファミ通.com",
+   "note": "核の遊びを決めて、周りを削る。難所を任意にする設計も参考に",
+   "reminded": []
+  },
+  {
+   "id": "12b665f55265d507",
+   "url": "https://automaton-media.com/articles/interviewsjp/everbrink-20261217-234342/",
+   "title": "Unityから乗り換えGodotで開発。『ハーヴェステラ』の高氏が語る「攻撃に乱数なし」4Xデッキ構築ローグライト",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-18",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "乱数を置く場所の決め方と、UnityからGodotへ移った開発の実情",
+   "reminded": []
+  },
+  {
+   "id": "5dfe9a8fd1075a4c",
+   "url": "https://hashout.jp/game/15395/",
+   "title": "一晩で110万プレイ、DL160万。無名の個人が当てた8本に共通する「共有しやすさ」と「リスクの低さ」",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-18",
+   "slot": "10",
+   "deadline": null,
+   "source": "Shiritomo GAME",
+   "note": "当たった個人作品の共通点。企画を点検するチェックに使える",
+   "reminded": []
+  },
+  {
+   "id": "8eccbf425d8a587d",
+   "url": "https://automaton-media.com/articles/newsjp/20261217-485725/",
+   "title": "ボツ覚悟で出した「開発者が踊るPV」案が通る。『Muffles' Life Sentence』のトレーラー裏話",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-18",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "目を引く動画と、作品を伝える動画は別物。PV作りで押さえたい線引き",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261118-10-091523",
-   "slot": "10",
-   "date": "2026-11-18",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261118-17-161756",
    "slot": "17",
@@ -11506,6 +11527,13 @@
    "slot": "learn",
    "date": "2026-12-18",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261218-10-091556",
+   "slot": "10",
+   "date": "2026-12-18",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -13716,6 +13744,27 @@
    "area": "shader",
    "theme": "ラスタライザーが使うシステム値（表裏判定・クリップ・カリング）",
    "date": "2026-12-17"
+  },
+  {
+   "term": "const メンバ関数",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "const の正しさ（メンバ関数と修飾）",
+   "date": "2026-12-18"
+  },
+  {
+   "term": "mutable",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "const の正しさ（メンバ関数と修飾）",
+   "date": "2026-12-18"
+  },
+  {
+   "term": "明示的オブジェクト引数（deducing this）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "const の正しさ（メンバ関数と修飾）",
+   "date": "2026-12-18"
   }
  ],
  "quiz": [
