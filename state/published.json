@@ -1,19 +1,6 @@
 {
  "items": [
   {
-   "id": "43738a69e67ded87",
-   "url": "https://unity.com/blog/how-to-organize-a-game-project-with-ai",
-   "title": "コード不要でAIとゲームを作る人へ。Unityが勧める「整理の10のコツ」",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-14",
-   "slot": "17",
-   "deadline": null,
-   "source": "Unity Blog",
-   "note": "試すなら、まず「1文のゲーム概要」から。AI制作の迷子を防ぐ型",
-   "reminded": []
-  },
-  {
    "id": "411b891a32005563",
    "url": "https://gafferongames.com/post/fix_your_timestep/",
    "title": "Fix Your Timestep!：ゲームループと物理の時間刻みを固定する定番解説",
@@ -10483,16 +10470,22 @@
    "source": "Zenn（セーフィー）",
    "note": "集まる意味はどこに残るか。勉強会やサークル運営のヒント",
    "reminded": []
+  },
+  {
+   "id": "bbb1dd8db483ec53",
+   "url": "https://www.splitgate.com/news/what-happened-at-1047-games",
+   "title": "Splitgate 開発元 1047 Games の振り返り：大ヒットの「次」で、何を急ぎ、何を見誤ったか",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "learn",
+   "deadline": null,
+   "source": "1047 Games（Splitgate 公式）",
+   "note": "企画に活かせる視点：ヒットの「次」で盛りすぎず、運営コストまで含めて設計する",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261119-learn-063755",
-   "slot": "learn",
-   "date": "2026-11-19",
-   "count": 14,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261119-10-091618",
    "slot": "10",
@@ -11534,6 +11527,13 @@
    "slot": "22",
    "date": "2026-12-18",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261219-learn-063620",
+   "slot": "learn",
+   "date": "2026-12-19",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -17358,6 +17358,90 @@
    "track": "planner",
    "level": "基礎",
    "q": "開発の途中で「あの機能も入れたい」「この要望にも応えたい」と、最初の計画になかった機能が次々に追加される。納期や人員、予算は見直されないまま、作業量だけが膨らんでいく。この現象を何"
+  },
+  {
+   "id": "612c50c7f74f",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードを実行したときの出力は？（C++11 以降、必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "e82bd1ea26a3",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "ec52e587dc02",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコンピュートシェーダーを Dispatch(1, 1, 1)（64 スレッド）で実行する。Counter の中身は事前に 0 とする。正しい説明は？"
+  },
+  {
+   "id": "4d97839b6e8e",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の HLSL コードの a と b の値の組み合わせとして正しいのは？"
+  },
+  {
+   "id": "545fe01a4ce8",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "D3D12_HEAP_TYPE_UPLOAD のバッファに、毎フレーム CPU から定数データを書き込む。Map と Unmap の扱いとして、ドキュメントに沿った正しいものは？"
+  },
+  {
+   "id": "f9309d858966",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "2D ゲームで、壁を直線 3x + 4y − 10 = 0 で表す。プレイヤーが点 P = (4, 3) にいるとき、P から直線までの最短距離は？"
+  },
+  {
+   "id": "0b979c1132f6",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次の 2 つの構造体の sizeof と、大量に並べるときの対処として正しいのは？（char は 1 バイト、int は 4 バイトで 4 バイト境界に配置される一般的な環境とする"
+  },
+  {
+   "id": "9a6de12d79d2",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "DX12 で、互いに依存しない小さなコマンドリストが 1 フレームに 8 本あり、同じコマンドキューで続けて実行したい。現状は ExecuteCommandLists(1, …) "
+  },
+  {
+   "id": "845e24649c3e",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "敵のクラスを Enemy → FlyingEnemy / SwimmingEnemy という継承で作っていた。そこへ「飛びも泳ぎもする敵」を足したくなった。両方を継承する菱形継承や"
+  },
+  {
+   "id": "f02de3f2f14b",
+   "topic": "level",
+   "track": "planner",
+   "level": "応用",
+   "q": "探索型アクションで、ステージ中盤に「飛び降りると戻れない一方通行の段差」を置いた。先へ進むには序盤の宝箱で手に入る「鍵」が必要で、鍵を持たずにも段差を降りられ、降りた先に鍵はない。"
+  },
+  {
+   "id": "b031510ec9d6",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "発展",
+   "q": "劇の構造を「導入・上昇・頂点・下降・結末」の 5 段階で説明したのは、グスタフ・フライタークである。ラスボスを倒した（頂点）あと、戦いの余波や仲間との別れ、残った問題の整理を描いて"
+  },
+  {
+   "id": "27a7fd092d9b",
+   "topic": "biz",
+   "track": "planner",
+   "level": "応用",
+   "q": "広告で獲得した新規ユーザー 1 人あたりの獲得費用（CPI）は 150 円。この集団の「1 人あたり累計課金額」は、D1 = 30 円、D3 = 70 円、D7 = 120 円、D"
   }
  ],
  "themes": [
@@ -17504,16 +17588,20 @@
   {
    "date": "2026-12-18",
    "title": "しまい忘れた季節"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "雨宿りのあいだだけ"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 187,
-  "mechanic": 187,
-  "theme": 187,
-  "constraint": 187,
-  "feeling": 185,
-  "prompt": 185
+  "genre": 192,
+  "mechanic": 192,
+  "theme": 192,
+  "constraint": 192,
+  "feeling": 190,
+  "prompt": 190
  },
  "last_daily_mail": "2026-12-18",
  "specials": [
