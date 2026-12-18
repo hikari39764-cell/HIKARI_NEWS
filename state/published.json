@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "e403958929b1de4a",
-   "url": "https://80.lv/articles/eve-online-dev-open-sources-its-physically-based-ssao-technology/",
-   "title": "EVE Onlineの開発元がSSAO「CORTAO」をMITで公開、GTAOより少ないサンプルで安定",
-   "category": "tech",
-   "importance": 5,
-   "date": "2026-11-14",
-   "slot": "17",
-   "deadline": null,
-   "source": "80 Level / GitHub（theagentd/CORTAO）",
-   "note": "AOを「少サンプルで安定させる」発想とシェーダーの実コードから学べる",
-   "reminded": []
-  },
-  {
-   "id": "97ba99091379f036",
-   "url": "https://unity.com/blog/seed-unity-rendering-performance",
-   "title": "プレイヤーが街を作り続けるSEED、Unity描画の負荷をどう見つけて直したか",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-14",
-   "slot": "17",
-   "deadline": null,
-   "source": "Unity Blog（Klang Games）",
-   "note": "「CPU律速かメモリ律速か」の見極め方と直し方の実例が学べる",
-   "reminded": []
-  },
-  {
-   "id": "386ce057a26e2611",
-   "url": "https://cgworld.jp/regular/202611-ue5tool-24.html",
-   "title": "UE5：テクスチャのインポート時にsRGBなどを自動設定するEditor Utility",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-14",
-   "slot": "17",
-   "deadline": null,
-   "source": "CGWORLD（連載：UE5 Editor Utility）",
-   "note": "毎回の手作業を自動化する第一歩。TA・ツール志望の入口に",
-   "reminded": []
-  },
-  {
-   "id": "e91e017a6cb77550",
-   "url": "https://cgworld.jp/flashnews/01-202611-Coyote-Houdini.html",
-   "title": "Houdiniで割ったメッシュをNiagaraで1ピースずつ動かす、破壊エフェクトの作り方",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-14",
-   "slot": "17",
-   "deadline": null,
-   "source": "CGWORLD（元記事：COYOTE VFXテックブログ）",
-   "note": "「ピースごとにパーティクル化→WPOで描く」という分業の発想が学べる",
-   "reminded": []
-  },
-  {
-   "id": "bc67ba2d498edf34",
-   "url": "https://zenn.dev/karamage/articles/5c3f8370b2b370",
-   "title": "AI同士の「敵対的レビュー」は効かない？ 検証にトークンを使うpstackの考え方",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-14",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（karamage）",
-   "note": "試すなら「完了条件＋見せてほしい証拠」を依頼文に書いてみる",
-   "reminded": []
-  },
-  {
-   "id": "6f6fff482120edaf",
-   "url": "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/",
-   "title": "Claude Fable 5.2に「このコードの持ち主はあなた」と伝えると、整理して直す率が約75%に",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-14",
-   "slot": "17",
-   "deadline": null,
-   "source": "Simon Willison's Weblog（Anthropic公式ガイドの引用）",
-   "note": "試すなら、CLAUDE.mdに「所有者・保守者」の一文を足して比べる",
-   "reminded": []
-  },
-  {
    "id": "43738a69e67ded87",
    "url": "https://unity.com/blog/how-to-organize-a-game-project-with-ai",
    "title": "コード不要でAIとゲームを作る人へ。Unityが勧める「整理の10のコツ」",
@@ -10483,16 +10405,87 @@
    "source": "Red Blob Games",
    "note": "なぜ今も価値があるか：図を動かしながら、視界と光の基本が一本で分かる",
    "reminded": []
+  },
+  {
+   "id": "f248a8ae8976cd1b",
+   "url": "https://www.invenglobal.com/articles/30046/solo-developed-rts-defilade-hits-1-on-steam-top-sellers-despite-disclosing-ai-use",
+   "title": "Godot製のソロRTS『Defilade』がSteam首位に。AI利用の開示と、割れる反応",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-18",
+   "slot": "22",
+   "deadline": null,
+   "source": "Inven Global／Wccftech（Xでの発言を紹介）",
+   "note": "AIの使い方をどう伝えるか。首位作品の開示例と賛否を知る",
+   "reminded": []
+  },
+  {
+   "id": "16431346085a6276",
+   "url": "https://automaton-media.com/articles/newsjp/20261218-485974/",
+   "title": "2年かけた作品を「AI slop」と言われた開発者。議論の焦点は紹介動画の「見せ方」",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-18",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（Redditの投稿を紹介）",
+   "note": "疑われたときの対処は動画にあり。「中身が見える」紹介の作り方",
+   "reminded": []
+  },
+  {
+   "id": "f21cd98236191ad1",
+   "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004113/",
+   "title": "PHPの脆弱性で、運営者は20分で終了を決めた。ブラウザゲーム「ワールドクエスト」の判断",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-18",
+   "slot": "22",
+   "deadline": null,
+   "source": "ITmedia NEWS（はてブで話題）",
+   "note": "公開後の保守で何が起きるか。20分の判断から学ぶ依存管理",
+   "reminded": []
+  },
+  {
+   "id": "a04b64b7b57bb3be",
+   "url": "https://qiita.com/mizumu/items/ede402d5f595f61a943b",
+   "title": "ツムツムの「21億点」エラーの正体。32bit整数の上限は、ゲームの設計でもよく踏む",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-18",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（人気記事）",
+   "note": "数値の上限を見積もる。長期運営ゲームで必ず向き合う壁",
+   "reminded": []
+  },
+  {
+   "id": "411ecfb6321eee9b",
+   "url": "https://togetter.com/li/2785257",
+   "title": "『小説家になろう』が「AI丸ごと」「加筆が限定的」を禁止。Xで割れた「どこまでOK？」",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-18",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）／小説家になろう公式",
+   "note": "AI利用の線引きは公開先ごとに違う。議論から見える迷いどころ",
+   "reminded": []
+  },
+  {
+   "id": "0e4656472a8b5e5f",
+   "url": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
+   "title": "盛り上がった社内Claude Code交流会に、誰も来なくなった。セーフィーの振り返り",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-18",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（セーフィー）",
+   "note": "集まる意味はどこに残るか。勉強会やサークル運営のヒント",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261118-22-211501",
-   "slot": "22",
-   "date": "2026-11-18",
-   "count": 6,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261119-learn-063755",
    "slot": "learn",
@@ -11532,6 +11525,13 @@
   {
    "branch": "claude/special-20261218-special-181640",
    "slot": "special",
+   "date": "2026-12-18",
+   "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261218-22-211449",
+   "slot": "22",
    "date": "2026-12-18",
    "count": 6,
    "status": "ok"
@@ -13785,6 +13785,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "Agility SDK（DX12ランタイムを自分で同梱する）",
+   "date": "2026-12-18"
+  },
+  {
+   "term": "saturate",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "内積で作る陰影の表現（リムライト）",
+   "date": "2026-12-18"
+  },
+  {
+   "term": "pow（べき乗で曲線を絞る）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "内積で作る陰影の表現（リムライト）",
+   "date": "2026-12-18"
+  },
+  {
+   "term": "リムライト（dot・saturate・powの組み合わせ）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "内積で作る陰影の表現（リムライト）",
    "date": "2026-12-18"
   }
  ],
@@ -17494,7 +17515,7 @@
   "feeling": 185,
   "prompt": 185
  },
- "last_daily_mail": "2026-12-17",
+ "last_daily_mail": "2026-12-18",
  "specials": [
   {
    "date": "2026-11-16",
