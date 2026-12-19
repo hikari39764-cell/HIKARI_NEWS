@@ -1,123 +1,6 @@
 {
  "items": [
   {
-   "id": "411b891a32005563",
-   "url": "https://gafferongames.com/post/fix_your_timestep/",
-   "title": "Fix Your Timestep!：ゲームループと物理の時間刻みを固定する定番解説",
-   "category": "classic",
-   "importance": 4,
-   "date": "2026-11-14",
-   "slot": "17",
-   "deadline": null,
-   "source": "Gaffer On Games（Glenn Fiedler）",
-   "note": "今も通用する「描画と更新を切り離す」ゲームループの設計原則",
-   "reminded": []
-  },
-  {
-   "id": "f8afd7a9e645bb80",
-   "url": "https://github.com/theagentd/CORTAO",
-   "title": "SSAO の新手法「CORTAO」が公開：円形オクルーダーで GTAO の弱点を解く",
-   "category": "programmer",
-   "importance": 4,
-   "date": "2026-11-14",
-   "slot": "learn",
-   "deadline": null,
-   "source": "GitHub（CORTAO README）／80.lv の報道を参照",
-   "note": "SSAO を GTAO 以外の発想で見直す、実装付きの教材になる",
-   "reminded": []
-  },
-  {
-   "id": "f0353eb23d847a5c",
-   "url": "https://unity.com/blog/video-game-rules-states-win-conditions",
-   "title": "Unity 公式解説：ルール・状態・勝敗条件を 5 ステップで企画に落とし込む",
-   "category": "planner",
-   "importance": 3,
-   "date": "2026-11-14",
-   "slot": "learn",
-   "deadline": null,
-   "source": "Unity Blog",
-   "note": "企画に活かせる視点：ゴールを 1 文で書けるかを最初に確認する",
-   "reminded": []
-  },
-  {
-   "id": "931e8f4c18eba5b9",
-   "url": "https://automaton-media.com/articles/newsjp/20261113-479219/",
-   "title": "「木の後ろにキャラが隠れたらどう見せる？」開発者の議論が白熱",
-   "category": "community",
-   "importance": 5,
-   "date": "2026-11-14",
-   "slot": "22",
-   "deadline": null,
-   "source": "X で話題（AUTOMATON）",
-   "note": "正解のない見せ方問題を、現場の開発者はどう判断しているか",
-   "reminded": []
-  },
-  {
-   "id": "4f67075c4af50f7d",
-   "url": "https://pc.watch.impress.co.jp/docs/news/2155676.html",
-   "title": "スクエニがローカルLLMでゲーム開発を検証、向く作業と向かない作業",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-14",
-   "slot": "22",
-   "deadline": null,
-   "source": "PC Watch（NVIDIAイベント発表）",
-   "note": "AIに任せられる作業と、まだ任せられない作業の線引きが分かる",
-   "reminded": []
-  },
-  {
-   "id": "7b5cb229ebddccc5",
-   "url": "https://alichraghi.github.io/blog/how-not-to-build-a-music-player/",
-   "title": "AIで一気に作った音楽プレーヤーを、4か月かけて書き直した話",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-14",
-   "slot": "22",
-   "deadline": null,
-   "source": "Hacker News / 個人ブログ",
-   "note": "AI任せで作ったコードの「読めない問題」を、実体験から学べる",
-   "reminded": []
-  },
-  {
-   "id": "54da382f83691d79",
-   "url": "https://zenn.dev/sae_eng/articles/0e9ed7205ebc41",
-   "title": "Claude Codeに早めに「忘れさせる」と、トークン使用量が約4割減った",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-14",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "AIとの長い会話を安く速く保つ具体的な設定と、その限界",
-   "reminded": []
-  },
-  {
-   "id": "7c081df1a701b2d4",
-   "url": "https://automaton-media.com/articles/newsjp/20261113-479193/",
-   "title": "ゲーム業界の解雇、「過半数がまだ失業中」との調査。学生が知っておきたい現実",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-14",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON（GDC調査）",
-   "note": "解雇と再就職の数字から、就活で何を準備すべきか考える材料に",
-   "reminded": []
-  },
-  {
-   "id": "b34b8817fc63ade8",
-   "url": "https://automaton-media.com/articles/newsjp/20261114-479284/",
-   "title": "Modなしの『Factorio』で「音楽再生工場」、2,499個のスピーカーで曲を鳴らす",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-14",
-   "slot": "22",
-   "deadline": null,
-   "source": "Reddit投稿の紹介（AUTOMATON）",
-   "note": "「できない」を工夫で突破する発想と、圧縮の実例が学べる",
-   "reminded": []
-  },
-  {
    "id": "f6fec5af6d6c76c7",
    "url": "https://80.lv/articles/this-manga-style-action-fps-uses-radial-gravity-to-turn-walls-into-floors/",
    "title": "Godot製FPS「Balitti」の球形ワールド：点重力と「上」の回し方",
@@ -10483,16 +10366,126 @@
    "source": "1047 Games（Splitgate 公式）",
    "note": "企画に活かせる視点：ヒットの「次」で盛りすぎず、運営コストまで含めて設計する",
    "reminded": []
+  },
+  {
+   "id": "1ac17e5a29e6c465",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "title": "AIベンチマークのスコアを鵜呑みにしない。採点ミスの実例と「ログを1時間読む」確かめ方",
+   "category": "ai",
+   "importance": 5,
+   "date": "2026-12-19",
+   "slot": "10",
+   "deadline": null,
+   "source": "Hamel's Blog（Hacker Newsで話題）",
+   "note": "モデルの順位表を信じる前に読んでおきたい、採点ミスの実例集。",
+   "reminded": []
+  },
+  {
+   "id": "4dd9438ca9419504",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "title": "24GBのGPU1枚で950億パラメータのモデルを秒間約108トークン。MoEの「専門家」をRAMに置く工夫",
+   "category": "ai",
+   "importance": 5,
+   "date": "2026-12-19",
+   "slot": "10",
+   "deadline": null,
+   "source": "GitHub（Hacker Newsで話題）",
+   "note": "VRAMに入らないAIを速く動かす工夫は、ゲームのストリーミングと同じ発想。",
+   "reminded": []
+  },
+  {
+   "id": "c0c7f0abf1ca077f",
+   "url": "https://dev.meta.ai/models/muse-glimmer",
+   "title": "Meta「Muse Glimmer 1.5」が重みを公開。30B・Apache 2.0で、手元のPCで動かせる",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "10",
+   "deadline": null,
+   "source": "Meta（Hacker Newsで話題）",
+   "note": "商用も視野に入るライセンスで、自分のPCで動かせる30Bモデル。",
+   "reminded": []
+  },
+  {
+   "id": "fb9ba942e81c1ff6",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "title": "Google「Gemini Helium」登場。料金据え置きで出力トークン4割減、サブエージェント向けの速いモデル",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-19",
+   "slot": "10",
+   "deadline": null,
+   "source": "Google（公式ブログ）",
+   "note": "料金そのままで出力が減る。AIの役割分担を考えるきっかけに。",
+   "reminded": []
+  },
+  {
+   "id": "26e5c303dc411285",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
+   "title": "ClaudeにEVEの市場を取引させたら？ 「スプレッド取り」は稼げたが、予想で買うと損切りできなかった",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-19",
+   "slot": "10",
+   "deadline": null,
+   "source": "@IT（ITmedia）／Anthropic公式ブログの解説",
+   "note": "ゲーム内経済がAIの試験場になる。自作ゲームの経済設計にも使える視点。",
+   "reminded": []
+  },
+  {
+   "id": "7a5524a7f2610ce8",
+   "url": "https://www.gamebusiness.jp/article/2026/12/09/29072.html",
+   "title": "ParadoxがAI利用を説明。「最終承認者もレビュー対象」「仮素材は別フォルダに隔離」という線引き",
+   "category": "industry",
+   "importance": 5,
+   "date": "2026-12-19",
+   "slot": "10",
+   "deadline": null,
+   "source": "GameBusiness.jp（Paradox公式フォーラム投稿の解説）",
+   "note": "炎上の原因は「AI」より「確認の穴」。自作ゲームのAI運用ルールの手本に。",
+   "reminded": []
+  },
+  {
+   "id": "2f5cef64c78748c1",
+   "url": "https://www.gamespark.jp/article/2026/12/18/176302.html",
+   "title": "クラファン約5,085万円の『誓いノ淵』、現体制での開発を中止。公開された費用内訳に見る「見通しの甘さ」",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "10",
+   "deadline": null,
+   "source": "Game*Spark",
+   "note": "支出の内訳が公開された開発中止。企画の見積もりの怖さを数字で知る。",
+   "reminded": []
+  },
+  {
+   "id": "05a92d80a60299f1",
+   "url": "https://www.4gamer.net/games/999/G999905/20261218044/",
+   "title": "中国ゲーム市場は約8.95兆円で過去最高。PCの伸びはモバイルの約2.2倍、海外売上も約3.83兆円",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-19",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer.net（中国ゲーム産業報告の解説）",
+   "note": "どの市場で何が伸びているか。企画や進路を考える数字の基礎に。",
+   "reminded": []
+  },
+  {
+   "id": "f9d331eea0653141",
+   "url": "https://automaton-media.com/articles/newsjp/20261218-485965/",
+   "title": "『Delta Force』に広がる「稼ぎ代行」。死んだら装備を失う設計が、国際的な代行ビジネスを生んだ",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-19",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON（BBC報道の解説）",
+   "note": "「失う怖さ」の設計が、思わぬ産業を生んだ例。抜け道の想定に使える。",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261119-10-091618",
-   "slot": "10",
-   "date": "2026-11-19",
-   "count": 9,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261119-17-161723",
    "slot": "17",
@@ -11534,6 +11527,13 @@
    "slot": "learn",
    "date": "2026-12-19",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261219-10-091514",
+   "slot": "10",
+   "date": "2026-12-19",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -13807,6 +13807,27 @@
    "area": "shader",
    "theme": "内積で作る陰影の表現（リムライト）",
    "date": "2026-12-18"
+  },
+  {
+   "term": "shared_ptr と make_shared",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "共有所有（shared_ptr）",
+   "date": "2026-12-19"
+  },
+  {
+   "term": "enable_shared_from_this",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "共有所有（shared_ptr）",
+   "date": "2026-12-19"
+  },
+  {
+   "term": "エイリアシングコンストラクタ",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "共有所有（shared_ptr）",
+   "date": "2026-12-19"
   }
  ],
  "quiz": [
