@@ -1,123 +1,6 @@
 {
  "items": [
   {
-   "id": "f6fec5af6d6c76c7",
-   "url": "https://80.lv/articles/this-manga-style-action-fps-uses-radial-gravity-to-turn-walls-into-floors/",
-   "title": "Godot製FPS「Balitti」の球形ワールド：点重力と「上」の回し方",
-   "category": "programmer",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "learn",
-   "deadline": null,
-   "source": "80 Level",
-   "note": "壁が床になる球形ワールドの作り方を、Godot の実装ベースで知る。",
-   "reminded": []
-  },
-  {
-   "id": "f84171a670aa2746",
-   "url": "https://unity.com/blog/ungodly-azra-games-mobile-rpg-unity",
-   "title": "モバイルRPG「UnGodly」の設計思想：コンソール品質の戦闘と「プレイヤーを尊重する」進行",
-   "category": "planner",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "learn",
-   "deadline": null,
-   "source": "Unity Blog（Azra Games 寄稿）",
-   "note": "「1回のプレイで何が完結するか」を設計する視点が学べる。",
-   "reminded": []
-  },
-  {
-   "id": "984d08da3cf7995c",
-   "url": "https://claude.com/resources/articles/building-always-on-agents",
-   "title": "常時稼働エージェントの作り方：受信箱・タイマー・記憶・権限・送信の5部品",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-15",
-   "slot": "10",
-   "deadline": null,
-   "source": "Claude 公式ブログ（はてブ IT 人気）",
-   "note": "エージェントを「作る側」に回りたい人へ。落ちても再開できる設計の基本形が分かる",
-   "reminded": []
-  },
-  {
-   "id": "9f394f52c8139719",
-   "url": "https://www.crissyfield.de/research/lovable-en/",
-   "title": "AIでつくったアプリの個人情報が丸見えに。Lovable製サイトの調査結果",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-15",
-   "slot": "10",
-   "deadline": null,
-   "source": "Crissy Field GmbH（Hacker News で585pt）",
-   "note": "AIで作ったアプリを公開する前に、ログアウト状態で見えるデータを確認しよう",
-   "reminded": []
-  },
-  {
-   "id": "24c575a4ea2ec625",
-   "url": "https://zenn.dev/sun_asterisk/articles/1d1c65b1fe409a",
-   "title": "週間制限を3日で使い切っていたClaude Code、モデルと思考量の使い分けで5日もつように",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "10",
-   "deadline": null,
-   "source": "Zenn（sun_asterisk）",
-   "note": "AIコーディングが続かない人へ。設定の変更だけで試せる節約の第一歩",
-   "reminded": []
-  },
-  {
-   "id": "720e9819e3d11799",
-   "url": "https://zenn.dev/caphtech/articles/qwen38-zh-ban",
-   "title": "ローカルLLMに混ざる中国語を消す。出力層の「行」を書き換えて27%→0%に",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "10",
-   "deadline": null,
-   "source": "Zenn（はてブ IT 人気）",
-   "note": "変えていないことを証明する、検証の作法ごと学べるLLM改造の実験記録",
-   "reminded": []
-  },
-  {
-   "id": "be81354d8a302a35",
-   "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
-   "title": "Google AntigravityのAIチーム機能「/teamwork」、並列で試して検証役が絞り込む設計とは",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "10",
-   "deadline": null,
-   "source": "Google Research Blog（Hacker News）",
-   "note": "AIに任せるときは検証役を先に用意する。その発想を大規模な実例で学べる",
-   "reminded": []
-  },
-  {
-   "id": "7daa961eaa6b8fac",
-   "url": "https://sensortower.com/blog/indie-and-new-ip-break-out-without-denting-aaa",
-   "title": "インディー作品の「ヒット」が1年で13本→33本に。Sensor Towerの調査",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-15",
-   "slot": "10",
-   "deadline": null,
-   "source": "Sensor Tower",
-   "note": "インディーは本当に勝てているのか。企画の前提になる数字がそろっている",
-   "reminded": []
-  },
-  {
-   "id": "cf16a0a90a9726ce",
-   "url": "https://www.famitsu.com/article/202611/93673",
-   "title": "『スーパーリアル麻雀VR』開発者が語る「計画だけ見ると大失敗」の理由",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "10",
-   "deadline": null,
-   "source": "ファミ通.com",
-   "note": "ヒットしても赤字になる理由。見積もりとスコープ管理の生きた教材",
-   "reminded": []
-  },
-  {
    "id": "9356a7dc7d6bab2a",
    "url": "https://www.famitsu.com/article/202611/94049",
    "title": "『牛丼店シミュレーター』は「米が切れたら即閉店」。現場10年の経験がゲームの核に",
@@ -10483,16 +10366,126 @@
    "source": "AUTOMATON（BBC報道の解説）",
    "note": "「失う怖さ」の設計が、思わぬ産業を生んだ例。抜け道の想定に使える。",
    "reminded": []
+  },
+  {
+   "id": "bd43a3093ed60b71",
+   "url": "https://www.evolvebenchmark.com/blog-posts/neural-radiance-caching-linear-algebra/",
+   "title": "ニューラル放射輝度キャッシュをDX12の行列演算で動かす。推論が最大9.6倍速く",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "17",
+   "deadline": null,
+   "source": "Evolve（Traverse Research）",
+   "note": "新機能の速さを「どう測り、どう読むか」が学べる",
+   "reminded": []
+  },
+  {
+   "id": "611f964f27ff8ea6",
+   "url": "https://firstfinal.studio/media/demos/crosslight-hull/index.html",
+   "title": "カスケードを使わない太陽光の影。カメラ視錐台の面に直接落とす「Crosslight Hull」",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-19",
+   "slot": "17",
+   "deadline": null,
+   "source": "First Final Studio（Graphics Programming weekly経由）",
+   "note": "CSMの弱点を別の発想で解く、グラフィックス好き向けの一本",
+   "reminded": []
+  },
+  {
+   "id": "0a007d13418eab51",
+   "url": "https://www.mattkeeter.com/blog/2026-11-23-snowflake/",
+   "title": "雪の結晶を1つの式で描く。Koch曲線の距離場を「折り返し」で作る解説",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "17",
+   "deadline": null,
+   "source": "Matt Keeter（個人ブログ）",
+   "note": "ループなしで図形を作る、SDFと折り返しの考え方が学べる",
+   "reminded": []
+  },
+  {
+   "id": "bb2187f8e9489988",
+   "url": "https://zenn.dev/uniquevision/articles/e1509097c79e8d",
+   "title": "Rustのホットリロードの仕組み。hot_lib_reloaderが関数だけを差し替える理由と限界",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-19",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（UNIQUE VISION）",
+   "note": "「どこまで差し替えてよいか」の線引きが分かる",
+   "reminded": []
+  },
+  {
+   "id": "5ab99b7309550e6f",
+   "url": "https://techblog.goinc.jp/entry/2026/12/20/090000",
+   "title": "アプリの中にMCPサーバーを入れて、AIにデバッグ機能を直接操作させる（GOのiOSチーム）",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "17",
+   "deadline": null,
+   "source": "GO Tech Blog",
+   "note": "試すなら、よく使うデバッグ機能を1つだけツール化してみる",
+   "reminded": []
+  },
+  {
+   "id": "1154fec7a1158cf5",
+   "url": "https://zenn.dev/hacobu/articles/a072cd829f43cd",
+   "title": "AIの「分からない」を4種類に分けて対処する。入社2か月の新人が使った学び方",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（Hacobu）",
+   "note": "試すなら、AIの答えを「確認済み／未確認」に分けさせる",
+   "reminded": []
+  },
+  {
+   "id": "a9f0ca5fd18ee60b",
+   "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+   "title": "AIが出す情報が多すぎて疲れたら。80%を「AI経由で読む」ことで負荷を減らす4つの工夫",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-19",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（choimake）",
+   "note": "試すなら、AIに「壊れそうな所を探して」と頼んでみる",
+   "reminded": []
+  },
+  {
+   "id": "a0bbcf7c42efe429",
+   "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+   "title": "Claude Code「Projects」で作業をクラウドに移す。使ってわかった利点と5つの注意点",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-19",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（atama plus）",
+   "note": "複数のAI作業を「役割ごとに分ける」設計の参考になる",
+   "reminded": []
+  },
+  {
+   "id": "411b891a32005563",
+   "url": "https://gafferongames.com/post/fix_your_timestep/",
+   "title": "ゲームループは「固定の時間刻み」で。Gaffer on Gamesの定番解説『Fix Your Timestep!』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "17",
+   "deadline": null,
+   "source": "Gaffer on Games（Glenn Fiedler）",
+   "note": "今のエンジンのFixedUpdateの意味まで、一本でつながる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261119-17-161723",
-   "slot": "17",
-   "date": "2026-11-19",
-   "count": 6,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261119-special-181521",
    "slot": "special",
@@ -11532,6 +11525,13 @@
   {
    "branch": "claude/inbox-20261219-10-091514",
    "slot": "10",
+   "date": "2026-12-19",
+   "count": 9,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261219-17-161655",
+   "slot": "17",
    "date": "2026-12-19",
    "count": 9,
    "status": "ok"
@@ -13827,6 +13827,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "共有所有（shared_ptr）",
+   "date": "2026-12-19"
+  },
+  {
+   "term": "ハルシェーダーとドメインシェーダー",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "テッセレーション（ハルシェーダー／ドメインシェーダー）",
+   "date": "2026-12-19"
+  },
+  {
+   "term": "パッチ定数関数とテッセレーション係数",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "テッセレーション（ハルシェーダー／ドメインシェーダー）",
+   "date": "2026-12-19"
+  },
+  {
+   "term": "パーティショニング方式とジオモーフィング",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "テッセレーション（ハルシェーダー／ドメインシェーダー）",
    "date": "2026-12-19"
   }
  ],
