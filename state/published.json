@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "9356a7dc7d6bab2a",
-   "url": "https://www.famitsu.com/article/202611/94049",
-   "title": "『牛丼店シミュレーター』は「米が切れたら即閉店」。現場10年の経験がゲームの核に",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "10",
-   "deadline": null,
-   "source": "ファミ通.com",
-   "note": "自分の経験を遊びのルールに変えるお手本。企画の芯の見つけ方が分かる",
-   "reminded": []
-  },
-  {
-   "id": "b45e65032edcb391",
-   "url": "https://www.gamedeveloper.com/production/polish-voice-actor-for-geralt-returns-for-the-witcher-3-with-ai",
-   "title": "『ウィッチャー3』新DLCで、脳卒中後の声優の声にAIを使った経緯。同意と条件は",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "10",
-   "deadline": null,
-   "source": "Game Developer",
-   "note": "AIを使うなら同意と条件をどう整えるか。業界の実例から考え方が学べる",
-   "reminded": []
-  },
-  {
-   "id": "f50ecadf9938819c",
-   "url": "https://gpuopen.com/learn/amd-directx12-agility-sdk-october-2026/",
-   "title": "DX12の新レイトレ機能をAMDが解説。クラスタ化ジオメトリでAS更新を軽くする",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-15",
-   "slot": "17",
-   "deadline": null,
-   "source": "AMD GPUOpen",
-   "note": "DX12の最新レイトレ機能と、試すための手順が一度に分かる",
-   "reminded": []
-  },
-  {
-   "id": "3a18666ed34b7c18",
-   "url": "https://panoskarabelas.com/blog/posts/finishing_a_game_engine/",
-   "title": "12年かけて自作エンジンを作った開発者が語る「エンジンを完成させる」ということ",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-15",
-   "slot": "17",
-   "deadline": null,
-   "source": "Panos Karabelas（個人ブログ）",
-   "note": "エンジン自作を考えている人が、始める前に読んでおきたい12年分の教訓",
-   "reminded": []
-  },
-  {
-   "id": "02e567371d1a9c30",
-   "url": "https://cgworld.jp/article/202611-zibraai.html",
-   "title": "炎や煙を約1/20〜1/50に圧縮してUEで再生。Zibra AIが語る圧縮と展開の仕組み",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "17",
-   "deadline": null,
-   "source": "CGWORLD",
-   "note": "大きなVFXデータを実用的なサイズにする発想と、実測の数字が学べる",
-   "reminded": []
-  },
-  {
-   "id": "1365b1c9a157e45f",
-   "url": "https://godotengine.org/article/dev-snapshot-godot-4-8-beta-3/",
-   "title": "Godot 4.8、ベータ3まで到達。VRAM節約のミップストリーミングなどが入る",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "17",
-   "deadline": null,
-   "source": "Godot Engine公式",
-   "note": "Godotを触っている人が、次の版で何が変わるかを先に知っておける",
-   "reminded": []
-  },
-  {
    "id": "f352dd7dc818f291",
    "url": "https://ziva.sh/blogs/godot-automated-playtesting",
    "title": "Godotゲームの自動プレイテスト、入力とAIの方法を6通り比較",
@@ -10483,16 +10405,87 @@
    "source": "Gaffer on Games（Glenn Fiedler）",
    "note": "今のエンジンのFixedUpdateの意味まで、一本でつながる",
    "reminded": []
+  },
+  {
+   "id": "126e2a4c5c186fd0",
+   "url": "https://automaton-media.com/articles/newsjp/20261219-486120/",
+   "title": "体験版に「実績」を入れて離脱点を特定。Steamの解除率だけで見つけた難所",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-19",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（元はReddit r/IndieDev の開発者投稿）",
+   "note": "分析ツールなしで離脱点が見える。体験版を出す前に知りたい方法",
+   "reminded": []
+  },
+  {
+   "id": "9c1144b4d19d8604",
+   "url": "https://zenn.dev/romgameclient/articles/f5058db7c280d6",
+   "title": "Unityで動かす「小さなニューラルネット」。UVからRGBを返して画像を再現する実験",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（Unity Advent Calendar 2026）",
+   "note": "UV→RGBのMLPをHLSLで動かす。最小例でNTCの発想が追える",
+   "reminded": []
+  },
+  {
+   "id": "50311dac31097e07",
+   "url": "https://zenn.dev/shiwasu/articles/50a3b0646cf8d2",
+   "title": "落ち葉を足で蹴散らす表現。Unityのパーティクルを「後からジョブで書き換える」方法",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（shiwasu）",
+   "note": "足元で舞う落ち葉の作り方。粒を毎フレーム後から直す発想が学べる",
+   "reminded": []
+  },
+  {
+   "id": "2711485214983cea",
+   "url": "https://automaton-media.com/articles/interviewsjp/hooded-horse-20261219-486034/",
+   "title": "売れるパブリッシャーは「ニッチに絞る」。Hooded Horse幹部が語る契約・価格・日本語対応",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（インタビュー）",
+   "note": "ニッチ特化と日本語対応の実例。インディーが売り方を考えるヒントに",
+   "reminded": []
+  },
+  {
+   "id": "adb87428a309e933",
+   "url": "https://qiita.com/daisuke_kohama/items/03793af6db23880aa29b",
+   "title": "AIで自分は速くなったのに、チームは遅くなる？ 「書く手間」が相手に移る仕組み",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（daisuke_kohama）",
+   "note": "AIで作った文章を送る前の4つの問い。チーム制作で役立つ",
+   "reminded": []
+  },
+  {
+   "id": "a00ae1204ef05b36",
+   "url": "https://qiita.com/itou_ta/items/73582b5e2e49c3943650",
+   "title": "新人がClaude Codeで2システムを開発。うまくいった設計ルールと、やりすぎた失敗",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-19",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（itou_ta）",
+   "note": "ルールは「破ると困るもの」だけ。AIに任せる線引きの実例",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261119-22-211728",
-   "slot": "22",
-   "date": "2026-11-19",
-   "count": 10,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261120-learn-063636",
    "slot": "learn",
@@ -11532,6 +11525,13 @@
   {
    "branch": "claude/special-20261219-special-181717",
    "slot": "special",
+   "date": "2026-12-19",
+   "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261219-22-211425",
+   "slot": "22",
    "date": "2026-12-19",
    "count": 6,
    "status": "ok"
@@ -13848,6 +13848,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "テッセレーション（ハルシェーダー／ドメインシェーダー）",
+   "date": "2026-12-19"
+  },
+  {
+   "term": "行列型と要素アクセス",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "行列型とメモリ上の並び順",
+   "date": "2026-12-19"
+  },
+  {
+   "term": "row_major / column_major",
+   "level": "発展",
+   "area": "shader",
+   "theme": "行列型とメモリ上の並び順",
+   "date": "2026-12-19"
+  },
+  {
+   "term": "#pragma pack_matrix",
+   "level": "応用",
+   "area": "shader",
+   "theme": "行列型とメモリ上の並び順",
    "date": "2026-12-19"
   }
  ],
@@ -17645,7 +17666,7 @@
   "feeling": 190,
   "prompt": 190
  },
- "last_daily_mail": "2026-12-18",
+ "last_daily_mail": "2026-12-19",
  "specials": [
   {
    "date": "2026-11-16",
