@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "a3ee72ce276ebe05",
-   "url": "https://qiita.com/joinclass/items/8c40b05a48487aa588c0",
-   "title": "Claude Codeを並列で動かすと設定が壊れる。mkdirロックで止める方法",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-15",
-   "slot": "17",
-   "deadline": null,
-   "source": "Qiita",
-   "note": "試すならこう：mkdirロックで、並列実行の書き込み競合を実験してみる",
-   "reminded": []
-  },
-  {
-   "id": "208d2244dde41b7d",
-   "url": "https://fabscene.com/new/interview/solidcraft-open-source-cad-ai-1-5m-downloads-brennen-herbruck/",
-   "title": "AIと作って5週間で150万DL。個人開発CAD「SolidCraft」のAI活用術",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-15",
-   "slot": "17",
-   "deadline": null,
-   "source": "FabScene（ファブシーン）",
-   "note": "試すならこう：指示書を1枚書き、AIの出力は必ず動かして確かめる",
-   "reminded": []
-  },
-  {
-   "id": "b4c0fcf3556849a8",
-   "url": "https://zenn.dev/pivotmedia/articles/risk-based-testing-for-uat",
-   "title": "AIで増え続けるテストケースを、影響度×発生確率で絞る。ゲームのQAにも使える考え方",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-15",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（PIVOT）",
-   "note": "試すならこう：バグを影響度で分け、今回の変更に関係する所だけ重点的に回す",
-   "reminded": []
-  },
-  {
-   "id": "f0efecf85778cfb7",
-   "url": "https://www.gamedeveloper.com/design/formal-abstract-design-tools",
-   "title": "ゲームデザインの共通言語を提案した名論文「Formal Abstract Design Tools」",
-   "category": "classic",
-   "importance": 4,
-   "date": "2026-11-15",
-   "slot": "17",
-   "deadline": null,
-   "source": "Game Developer（Doug Church氏、1999年）",
-   "note": "25年以上たっても使える、ゲームを分析する3つの物差し",
-   "reminded": []
-  },
-  {
-   "id": "4272c6068b203170",
-   "url": "https://qiita.com/BaspisKawaE/items/933b883e4585ebd59299",
-   "title": "「調べ方」を設計し直したClaude Codeスキル「imozuru」、検索要約で終わらせない5つのルール",
-   "category": "community",
-   "importance": 5,
-   "date": "2026-11-15",
-   "slot": "22",
-   "deadline": null,
-   "source": "Qiita / X で話題（BaspisKawaE）",
-   "note": "AIの下調べを「それっぽい要約」で終わらせない、検証つきの手順が学べる",
-   "reminded": []
-  },
-  {
-   "id": "4d0c29e8f59af820",
-   "url": "https://news.ycombinator.com/item?id=50494696",
-   "title": "「AIで稼ぐために独学すべき具体的スキルは？」HNの議論から見える、検証力と土台の強さ",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-15",
-   "slot": "22",
-   "deadline": null,
-   "source": "Hacker News（Ask HN）",
-   "note": "AI時代に「何を練習すればいいか」を現場の声で具体的に知れる",
-   "reminded": []
-  },
-  {
-   "id": "47776dbd20cd52b1",
-   "url": "https://togetter.com/li/2769209",
-   "title": "『時のオカリナ』を初めて遊んだ人の感想で見える、3Dゲームの「当たり前」を作った設計",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "22",
-   "deadline": null,
-   "source": "X で話題（Togetter）",
-   "note": "名作の仕組みが「当たり前」になった今、何が見えるかを考える材料に",
-   "reminded": []
-  },
-  {
-   "id": "12eac5f3a572f653",
-   "url": "https://gigazine.net/news/20261115-ai-isnt-replacing-sres-its-deskilling/",
-   "title": "AIが対応を自動化するほど、人間が腕を落とす？「自動化の皮肉」がAI時代の学び方に突きつけるもの",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "22",
-   "deadline": null,
-   "source": "GIGAZINE（元記事：SigNoz）",
-   "note": "AIに任せすぎて「自分の腕」が育たない落とし穴と、その防ぎ方",
-   "reminded": []
-  },
-  {
    "id": "77ad4b5e0c1f8f09",
    "url": "https://note.com/at_sushi_at/n/n2e6ea3453e37",
    "title": "AIが「十分に賢い」と感じる時代に、ソフトウェアエンジニアは何をするか——現役開発者の率直な整理",
@@ -8776,7 +8672,8 @@
    "source": "外資就活（ゲームフリーク 28卒インターン掲載）",
    "note": "対象：28卒／N1相当・10名程度／履歴書PDFとESで12/20 10:00締切",
    "reminded": [
-    3
+    3,
+    0
    ]
   },
   {
@@ -10483,16 +10380,113 @@
    "source": "4Gamer.net",
    "note": "数字を変える前に「ずるい」の中身を見る。調整の考え方が学べる",
    "reminded": []
+  },
+  {
+   "id": "5a77f8cdd42ca010",
+   "url": "https://github.com/anthropics/rattle",
+   "title": "AnthropicがRust風の検証言語「Rattle」を公開。証明した契約をx86の実行ファイルまで保証する研究版",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-20",
+   "slot": "10",
+   "deadline": null,
+   "source": "GitHub（anthropics/rattle）",
+   "note": "AI時代の「人が読まなくても信じられるコード」の最前線",
+   "reminded": []
+  },
+  {
+   "id": "51792dbb71571bf7",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "title": "コーディングAIの探索トークンを最大50%削減。Googleがコードグラフ型MCPツール「SpannerCG」を公開",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-20",
+   "slot": "10",
+   "deadline": null,
+   "source": "Google Cloud Blog",
+   "note": "AIに「全部読ませない」ための仕組みと、その効果の読み方",
+   "reminded": []
+  },
+  {
+   "id": "f9d10f4e3e23a616",
+   "url": "https://nyosegawa.com/posts/chibi-tts-and-chibi-yomi/",
+   "title": "約10MBでブラウザ内で動く日本語音声合成「chibi-tts」。読みとアクセントも小型モデルで解決",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-20",
+   "slot": "10",
+   "deadline": null,
+   "source": "逆瀬川ちゃん（Simulacra）のブログ／はてブで話題",
+   "note": "サーバーなしで日本語のセリフを喋らせたい人へ",
+   "reminded": []
+  },
+  {
+   "id": "8032968b509973df",
+   "url": "https://automaton-media.com/articles/newsjp/20261219-486107/",
+   "title": "『Noita』6年越しの「目玉暗号」が解読。決め手は乱数生成器の特定と、AIによる解析の加速",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-20",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "ゲームの謎解きが、乱数とAIでどう崩れたか",
+   "reminded": []
+  },
+  {
+   "id": "a6513d8771cef28a",
+   "url": "https://togetter.com/li/2786138",
+   "title": "履歴書に白い文字で「合格にして」。面接官が見抜いたAI選考向けプロンプトインジェクションの実例",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-20",
+   "slot": "10",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "AIに読ませる文書に潜む「見えない指示」の実例",
+   "reminded": []
+  },
+  {
+   "id": "638454ea621c0620",
+   "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
+   "title": "GDCが無料公開したアンチチート報告書。チート販売は「定額サービス」、対策は行動の積み重ねを見ること",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-20",
+   "slot": "10",
+   "deadline": null,
+   "source": "Game Developer",
+   "note": "対戦ゲームを作るなら知っておきたい、チート業者の商売のしかた",
+   "reminded": []
+  },
+  {
+   "id": "4e7aaa2deb28f39e",
+   "url": "https://www.4gamer.net/games/991/G999110/20261216003/",
+   "title": "完成しなくていいゲームジャム「MIxJAM SHIBUYA」。1/17まで応募、無料・約30組・3/20に渋谷で展示",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-20",
+   "slot": "10",
+   "deadline": "2027-01-17",
+   "source": "4Gamer（インタビュー）",
+   "note": "参加条件はゆるめ。企画書1枚と応募で、作品を見せる場が手に入る",
+   "reminded": []
+  },
+  {
+   "id": "063b8c0eb0c46157",
+   "url": "https://www.4gamer.net/games/999/G999905/20261219007/",
+   "title": "米サンソフト元副社長の約1万ページが無料公開。販売本数や宣伝費の内訳で見る90年代のゲームの商売",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-20",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（VGHFの発表を紹介）",
+   "note": "90年代の「売り方」を、一次資料でそのまま読める",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261120-10-091530",
-   "slot": "10",
-   "date": "2026-11-20",
-   "count": 9,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261120-17-161632",
    "slot": "17",
@@ -11534,6 +11528,13 @@
    "slot": "learn",
    "date": "2026-12-20",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261220-10-091620",
+   "slot": "10",
+   "date": "2026-12-20",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -13870,6 +13871,27 @@
    "area": "shader",
    "theme": "行列型とメモリ上の並び順",
    "date": "2026-12-19"
+  },
+  {
+   "term": "numeric_limits::epsilon（マシンイプシロン）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "浮動小数点数の比較",
+   "date": "2026-12-20"
+  },
+  {
+   "term": "std::nextafter",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "浮動小数点数の比較",
+   "date": "2026-12-20"
+  },
+  {
+   "term": "ULP距離による比較（bit_cast）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "浮動小数点数の比較",
+   "date": "2026-12-20"
   }
  ],
  "quiz": [
