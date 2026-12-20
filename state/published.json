@@ -1,19 +1,6 @@
 {
  "items": [
   {
-   "id": "fa4b0c2c0bf75dc1",
-   "url": "https://zenn.dev/kent_code/articles/5892898be90cac",
-   "title": "AIの長い回答で「分かったつもり」になるのを防ぐ。CLAUDE.mdに足す8つのルール",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-16",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（kent_code さん）",
-   "note": "試すならこうする：CLAUDE.mdに「結論3行・詳細はノートへ」を足す",
-   "reminded": []
-  },
-  {
    "id": "e63d75ce75129abd",
    "url": "https://zenn.dev/happy_elements/articles/201519107f93de",
    "title": "サブエージェントを増やす前に。AnthropicがすすめるSkills中心の設計と移行4ステップ",
@@ -10484,16 +10471,22 @@
    "source": "Zenn（ポート株式会社）",
    "note": "AIに任せる所と人が決める所の線引きが、実例で分かる",
    "reminded": []
+  },
+  {
+   "id": "0ba4bfc8e02b4f93",
+   "url": "https://www.gamespark.jp/article/2026/12/19/176328.html",
+   "title": "『Shipping Store Simulator 2037』開発者に聞く：スマホ流の「長い一日」はPCに合わなかった。テンポを作り直した話",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Game*Spark",
+   "note": "企画に活かせる視点：作る前の「PCならこう遊ぶはず」を、プレイテストで確かめ直す",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261121-learn-063627",
-   "slot": "learn",
-   "date": "2026-11-21",
-   "count": 13,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261121-10-091510",
    "slot": "10",
@@ -11535,6 +11528,13 @@
    "slot": "22",
    "date": "2026-12-20",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261221-learn-063755",
+   "slot": "learn",
+   "date": "2026-12-21",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -17653,6 +17653,90 @@
    "track": "planner",
    "level": "基礎",
    "q": "シューティングのステージで、プレイヤーが進んだ先の何もない空間に敵の増援が目の前で突然現れるため、プレイテストで「ずるい」「興ざめだ」という声が出た。レベルデザインの対処として最も"
+  },
+  {
+   "id": "75d6331e8b96",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み、C++11 以降）"
+  },
+  {
+   "id": "8d1fbb45b93c",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "レンダーターゲット用のテクスチャを CreateCommittedResource で作るとき、pOptimizedClearValue に黒（0, 0, 0, 1）を指定した。実"
+  },
+  {
+   "id": "5b00d97539bf",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の HLSL コードで、a と b の値の組み合わせとして正しいのは？"
+  },
+  {
+   "id": "16384b72d30c",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "敵の「ターゲット」を Enemy* target; というポインタで持つ構造体を、セーブデータとしてバイナリのままファイルに書き出した。次回起動してロードしたところ、ターゲットが正"
+  },
+  {
+   "id": "604546c73f02",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "イベントバスに、HUD クラスが this を使うラムダを登録している。ステージ切り替えで HUD が破棄されたが、イベントバスは生き続けており、次に敵が倒れたときに、破棄済みの "
+  },
+  {
+   "id": "c4e6b7adee44",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "y 軸が上向きの 2D 座標系で、A = (0, 0) から B = (4, 0) へ向かう線分に対して、点 P = (1, 2) が進行方向（A → B）の左右どちらにあるかを、"
+  },
+  {
+   "id": "110ba5b778e6",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "カメラを目標へ追従させるために、毎フレーム pos = lerp(pos, target, 0.1f) を実行している。60 fps の機種より 30 fps の機種のほうが、追従"
+  },
+  {
+   "id": "ca56a3ac3334",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "最適化の成果が fps で報告された。A：30 fps → 40 fps、B：100 fps → 120 fps。1 フレームあたりの処理時間が減った量（ミリ秒）が大きいのはどちら"
+  },
+  {
+   "id": "ece6f62fae70",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "テクスチャのキャッシュを std::unordered_map<int, Texture*> で持ち、毎フレーム、多数の id について、次のコードで存在確認をしている（見つからな"
+  },
+  {
+   "id": "de8c3e600d92",
+   "topic": "design",
+   "track": "planner",
+   "level": "発展",
+   "q": "自己決定理論（SDT）をビデオゲームに応用した研究（ライアン、リグビー、プジビルスキーらによる PENS など）が、ゲームの楽しさや継続意欲を支える基本的な心理的欲求として挙げてい"
+  },
+  {
+   "id": "9062ed32b17c",
+   "topic": "level",
+   "track": "planner",
+   "level": "発展",
+   "q": "ボス部屋へ向かう通路に、巨大な爪痕が残る壁、散らばった武具、怯えて逃げていく NPC を置いた。プレイヤーはまだボスの姿を見ていない。この配置（環境による予告）のねらいとして最も適"
+  },
+  {
+   "id": "def56c2e71a6",
+   "topic": "biz",
+   "track": "planner",
+   "level": "基礎",
+   "q": "運営型（ライブサービス）ゲームの収益モデルでよく使われる用語「IAP」と「IAA」の説明として、正しい組み合わせは？"
   }
  ],
  "themes": [
@@ -17807,16 +17891,20 @@
   {
    "date": "2026-12-20",
    "title": "数が合わない"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "いちばん長い夜"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 197,
-  "mechanic": 197,
-  "theme": 197,
-  "constraint": 197,
-  "feeling": 195,
-  "prompt": 195
+  "genre": 202,
+  "mechanic": 202,
+  "theme": 202,
+  "constraint": 202,
+  "feeling": 200,
+  "prompt": 200
  },
  "last_daily_mail": "2026-12-20",
  "specials": [
