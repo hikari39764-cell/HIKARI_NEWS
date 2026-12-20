@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "77ad4b5e0c1f8f09",
-   "url": "https://note.com/at_sushi_at/n/n2e6ea3453e37",
-   "title": "AIが「十分に賢い」と感じる時代に、ソフトウェアエンジニアは何をするか——現役開発者の率直な整理",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-15",
-   "slot": "22",
-   "deadline": null,
-   "source": "note（Mori Atsushi）／はてブで話題",
-   "note": "「AIが十分賢い」時代の仕事の残り方を、現役開発者が率直に整理",
-   "reminded": []
-  },
-  {
-   "id": "7e5c3e9977e00e23",
-   "url": "https://togetter.com/li/2770106",
-   "title": "「スライドは全部AI」と答えた学生、HTMLで資料もエディタも作る時代の使い方",
-   "category": "community",
-   "importance": 2,
-   "date": "2026-11-15",
-   "slot": "22",
-   "deadline": null,
-   "source": "X で話題（Togetter）",
-   "note": "作品発表のスライドを、AIとHTMLで素早く作って直す使い方のヒント",
-   "reminded": []
-  },
-  {
-   "id": "4ad9da288cf7c8ec",
-   "url": "https://www.4gamer.net/games/902/G090227/20261115002/",
-   "title": "「レインボーシックス シージ」の作り方：メタ分析から生まれるオペレーターと、ライブ運営の判断",
-   "category": "planner",
-   "importance": 3,
-   "date": "2026-11-16",
-   "slot": "learn",
-   "deadline": null,
-   "source": "4Gamer.net",
-   "note": "企画に活かせる視点：役割の空き枠から新要素を考える",
-   "reminded": []
-  },
-  {
-   "id": "48c48cb9fcbee1f5",
-   "url": "https://zenn.dev/ubie_dev/articles/45501469c9c044",
-   "title": "Ubieの社内エージェント基盤、安全のカギは「資格情報をサンドボックスに置かない」設計",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-16",
-   "slot": "10",
-   "deadline": null,
-   "source": "Zenn（Ubie）",
-   "note": "AIに仕事を任せる時の「安全な設計」を、実在の社内基盤で学べる",
-   "reminded": []
-  },
-  {
-   "id": "a88bddb17214a029",
-   "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-   "title": "プロンプトインジェクションに強い「LLMON」、命令とデータをトークンで区別する新しい書き方",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-16",
-   "slot": "10",
-   "deadline": null,
-   "source": "Hugging Face Blog（IBM Granite）",
-   "note": "AI NPCや社内ツールを作るなら知っておきたい、インジェクション対策の新しい発想",
-   "reminded": []
-  },
-  {
-   "id": "679187892d1c9134",
-   "url": "https://qiita.com/kentasatomi/items/06ccfbf7f6a2a24883ff",
-   "title": "Claude Codeに「同じ調査を繰り返させない」ためのメモの残し方、確認済みと仮説を分ける",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-16",
-   "slot": "10",
-   "deadline": null,
-   "source": "Qiita",
-   "note": "AIに同じ失敗や調べ直しをさせない、メモの「書き方」が分かる",
-   "reminded": []
-  },
-  {
-   "id": "1f1ac57335862937",
-   "url": "https://www.itmedia.co.jp/business/articles/2611/16/news031.html",
-   "title": "メルカリ、画面づくりが「2日→数十分」に。でも200画面超の確認が追いつかない",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-16",
-   "slot": "10",
-   "deadline": null,
-   "source": "ITmedia ビジネスオンライン",
-   "note": "「作るのは速くなった、確認が追いつかない」という現場のリアルな悩み",
-   "reminded": []
-  },
-  {
-   "id": "de1b04aef2180495",
-   "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
-   "title": "「AIが書いたコードは全てオープンソースにすべき」、1000票超のHN議論の論点を整理",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-16",
-   "slot": "10",
-   "deadline": null,
-   "source": "jakub.jankiewicz.org（Hacker News 1000pt超）",
-   "note": "AIで書いたコードを作品に入れる前に知りたい、権利の論点が分かる",
-   "reminded": []
-  },
-  {
    "id": "14107f4ef4f33055",
    "url": "https://automaton-media.com/articles/reportjp/hogwarts-legacy-dlss5-20261115-479361/",
    "title": "『ホグワーツ・レガシー』で見る「DLSS 5」、AIが光と素材感を後から描き直す",
@@ -10484,16 +10380,113 @@
    "source": "4Gamer（VGHFの発表を紹介）",
    "note": "90年代の「売り方」を、一次資料でそのまま読める",
    "reminded": []
+  },
+  {
+   "id": "4e3bf81b87f08139",
+   "url": "https://gpuopen.com/learn/af-ntc-anisotropic-filtering-research",
+   "title": "ニューラルテクスチャ圧縮に「異方性フィルタリング」を足す。AMDの研究AF-NTC",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-20",
+   "slot": "17",
+   "deadline": null,
+   "source": "GPUOpen（AMD Research）",
+   "note": "「圧縮して小さく」の裏で何が失われるかを、数字で学べる",
+   "reminded": []
+  },
+  {
+   "id": "28a99cd54a2f9557",
+   "url": "https://wcandillon.dev/articles/webgpu-for-two-computers",
+   "title": "TypeScript 1本でCPUとGPUをまたぐ。WebGPU実験「Ombre」の発想",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-20",
+   "slot": "17",
+   "deadline": null,
+   "source": "William Candillon（個人ブログ）",
+   "note": "「CPUとGPUの境目」をどう設計するかの発想が学べる",
+   "reminded": []
+  },
+  {
+   "id": "327f7b792b3365fa",
+   "url": "https://devblogs.microsoft.com/directx/directx-compute-graph-compiler26-and-plans-ahead/",
+   "title": "DirectXが機械学習用の「計算グラフコンパイラ」を準備。公開プレビューは2027年初頭",
+   "category": "tech",
+   "importance": 2,
+   "date": "2026-12-20",
+   "slot": "17",
+   "deadline": null,
+   "source": "DirectX Developer Blog（Microsoft）",
+   "note": "ゲームの機械学習がDirectXでどう標準化されるか、先に知れる",
+   "reminded": []
+  },
+  {
+   "id": "7545de0189c89b22",
+   "url": "https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku",
+   "title": "1枚のイラストをAIでパーツ分解してLive2D化。45回の生成・約7.6ドルの検証記録",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-20",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（アクセンチュア有志）",
+   "note": "試すなら「分解しやすい絵を描かせる4条件」から始める",
+   "reminded": []
+  },
+  {
+   "id": "0165caa7f29811f4",
+   "url": "https://unity.com/blog/elm-park-labs-vr-training",
+   "title": "AIに作らせたUnityエディタ拡張で、専門家が台本を直接直せる体制へ。VR研修の事例",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-20",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Blog（Elm Park Labsのゲスト記事）",
+   "note": "試すなら「差分を見てから適用」の安全装置まで真似する",
+   "reminded": []
+  },
+  {
+   "id": "f8e678751f92fce2",
+   "url": "https://qiita.com/ryosuke_ohori/items/e014a36a627553748e95",
+   "title": "AIの「担当振り分け」をAPIに任せる？ Jevの実測で見えた、しきい値の決め方と落とし穴",
+   "category": "ai_howto",
+   "importance": 2,
+   "date": "2026-12-20",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@ryosuke_ohori）",
+   "note": "任せる前に「正解表」を作る。しきい値の決め方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "fa32377094e218bf",
+   "url": "https://gfx.hatenablog.com/entry/2026/12/19/224758",
+   "title": "AIが書いたコンパイラをどう信じる？ Wado作者が挙げる「検算」の3つの手",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-20",
+   "slot": "17",
+   "deadline": null,
+   "source": "はてなブログ（Islands in the byte stream）",
+   "note": "AIコードを読み切れない時の「答え合わせ」の作り方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "9d1c69d76b89e282",
+   "url": "https://iquilezles.org/articles/distfunctions/",
+   "title": "シェーダーで形を作る辞書。Inigo Quilezの『Distance Functions』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-20",
+   "slot": "17",
+   "deadline": null,
+   "source": "Inigo Quilez（iquilezles.org）",
+   "note": "球1つから始めて、smooth unionで一気に「つながる」快感を",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261120-17-161632",
-   "slot": "17",
-   "date": "2026-11-20",
-   "count": 5,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261120-special-181520",
    "slot": "special",
@@ -11533,6 +11526,13 @@
   {
    "branch": "claude/inbox-20261220-10-091620",
    "slot": "10",
+   "date": "2026-12-20",
+   "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261220-17-161529",
+   "slot": "17",
    "date": "2026-12-20",
    "count": 8,
    "status": "ok"
@@ -13891,6 +13891,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "浮動小数点数の比較",
+   "date": "2026-12-20"
+  },
+  {
+   "term": "ステンシルバッファ",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "ステンシルバッファ",
+   "date": "2026-12-20"
+  },
+  {
+   "term": "ステンシル操作とStencilRef",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "ステンシルバッファ",
+   "date": "2026-12-20"
+  },
+  {
+   "term": "ステンシルのビットマスク（ReadMask / WriteMask）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "ステンシルバッファ",
    "date": "2026-12-20"
   }
  ],
