@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "e63d75ce75129abd",
-   "url": "https://zenn.dev/happy_elements/articles/201519107f93de",
-   "title": "サブエージェントを増やす前に。AnthropicがすすめるSkills中心の設計と移行4ステップ",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-16",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（Happy Elements）",
-   "note": "試すならこうする：10件の評価例を先に書いてから構成を変える",
-   "reminded": []
-  },
-  {
-   "id": "5ffef5d111cd3076",
-   "url": "https://levtech.jp/media/detail_972/",
-   "title": "AIへの指示の99%を声で。タイピングより3倍速いと感じる音声入力の始め方",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-16",
-   "slot": "17",
-   "deadline": null,
-   "source": "レバテックLAB",
-   "note": "試すならこうする：企画の考えを30秒、声でAIに話してみる",
-   "reminded": []
-  },
-  {
-   "id": "96bc4425067118e4",
-   "url": "https://zenn.dev/taka26taka/articles/76bceac9cae8aa",
-   "title": "AIで作ったサイトを1年後に自分でレビュー。見つかったのは設計より「作業の残骸」",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-16",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（たかさん）",
-   "note": "試すならこうする：公開前に「全件出る？規約は？READMEは本当？」を確認",
-   "reminded": []
-  },
-  {
-   "id": "b05c5bb63c1f42af",
-   "url": "https://saint11.art/blog/pixel-art-tutorials/",
-   "title": "ドット絵の定番教材「Pixel Art Tutorials」。512×512のGIFで学ぶアニメ・エフェクト・色",
-   "category": "classic",
-   "importance": 4,
-   "date": "2026-11-16",
-   "slot": "17",
-   "deadline": null,
-   "source": "Saint11（Pedro Medeiros）",
-   "note": "なぜ今でも価値があるか：絵が苦手でも、1枚のGIFで「動き」の作り方が分かる",
-   "reminded": []
-  },
-  {
-   "id": "d05073970d18b720",
-   "url": "https://automaton-media.com/articles/newsjp/20261116-479523/",
-   "title": "たった97KBの海底3Dデモ「Abyssal Garden」、素材ゼロで全部その場で生成",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-16",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON（Reddit・GitHubで話題）",
-   "note": "素材ゼロでここまで作れる。生成のコツとAIへの指示の型が学べる",
-   "reminded": []
-  },
-  {
-   "id": "f3276276077c790c",
-   "url": "https://automaton-media.com/articles/newsjp/20261116-479415/",
-   "title": "自作ゲームのレビュー用キーが「鍵屋」に流出、開発者が自腹で買って流出元を特定",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-16",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON（元はReddit r/IndieDev）",
-   "note": "発売前に知っておきたい、レビュー用キーの配り方と守り方",
-   "reminded": []
-  },
-  {
-   "id": "aecd9ef3b1a4636c",
-   "url": "https://automaton-media.com/articles/newsjp/20261116-479456/",
-   "title": "チャット通知のエスケープ漏れで攻撃、放置ゲーム『CivIdle』XSS事件から学ぶ守り方",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-16",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "小さなゲームでも狙われる。入力表示で確認したいポイントが分かる",
-   "reminded": []
-  },
-  {
-   "id": "0edb8d66fe907dd7",
-   "url": "https://automaton-media.com/articles/newsjp/20261116-479500/",
-   "title": "Steam売上の約70%は「コンソールでも出ている4.1%」の作品、約8万4000本の調査",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-16",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON（Venn Studios調査）",
-   "note": "調査の限界まで読むと、数字の使い方が学べる",
-   "reminded": []
-  },
-  {
    "id": "06e664dbcfce0777",
    "url": "https://togetter.com/li/2771173",
    "title": "「バランスが壊れた瞬間は最高に面白い、でもその後は急につまらない」Xの議論",
@@ -10484,16 +10380,113 @@
    "source": "Game*Spark",
    "note": "企画に活かせる視点：作る前の「PCならこう遊ぶはず」を、プレイテストで確かめ直す",
    "reminded": []
+  },
+  {
+   "id": "a0e914825c36ed11",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "title": "Geminiの他人のチャットタイトルが丸見えに。「公開」設定ミスで起きた通知の漏えい",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "10",
+   "deadline": null,
+   "source": "paul.koeck.dev（Paul Koeck氏のブログ）／Hacker News",
+   "note": "「IDで絞っているつもり」が破れた実例。自作のオンライン機能の点検に",
+   "reminded": []
+  },
+  {
+   "id": "7bbd39d1de256f50",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "title": "AIモデルは「1タスクあたりの費用」で選ぶ。ClaudeのAPI料金を見直す人が増えた理由",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "10",
+   "deadline": null,
+   "source": "Lukas Schwab氏のブログ／Hacker News（954pt）",
+   "note": "単価でなく「1タスクの費用」で比べる発想と、そのグラフの読み方が学べる",
+   "reminded": []
+  },
+  {
+   "id": "d7e1ba763c15f50e",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "title": "ChatGPTが答えの中にその場でUIを作る仕組み。Markdown・HTML・カードの弱点をどう越えたか",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "10",
+   "deadline": null,
+   "source": "OpenAI公式ブログ",
+   "note": "AIにUIを書かせるとき、何を標準で決めておくと速く安定するかが分かる",
+   "reminded": []
+  },
+  {
+   "id": "2bce7c1a02278a90",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "title": "Qwen4用の1つのLoRAで、コーディングAIのトークンを約2割削減。精度はほぼ維持",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-21",
+   "slot": "10",
+   "deadline": null,
+   "source": "Hugging Face Blog",
+   "note": "トークン削減と精度のトレードオフを、数字で冷静に見せてくれる好例",
+   "reminded": []
+  },
+  {
+   "id": "33aa8cbb37136db4",
+   "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+   "title": "Anthropic、次期ClaudeでLLMの事前学習研究をブロックへ。「AI版の制限」に広がる賛否",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-21",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia NEWS（Anthropic公式発表の報道）",
+   "note": "使っているAIの「できること」が変わる話。条件変更への備え方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "fb58469794d7dac2",
+   "url": "https://www.4gamer.net/games/036/G003691/20261218023/",
+   "title": "ゲームは作りやすく、売りにくく、職は減る。2026年のゲーム産業に見える3つの矛盾",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（Access Accepted 第883回）",
+   "note": "2026年の業界を数字で俯瞰。企画と進路を考える前に読んでおきたい",
+   "reminded": []
+  },
+  {
+   "id": "b6a1b3d1dde71b5a",
+   "url": "https://www.gamebusiness.jp/article/2026/12/18/29217.html",
+   "title": "表現に問題がなくても規制される。海外展開で見られる「機能」と未成年データの規制",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-21",
+   "slot": "10",
+   "deadline": null,
+   "source": "GameBusiness.jp（GTMF 2026講演・PR記事）",
+   "note": "「内容が穏やかなら大丈夫」が通じない。企画段階で機能を点検しておく視点",
+   "reminded": []
+  },
+  {
+   "id": "cd176c1322a80800",
+   "url": "https://www.gamebusiness.jp/article/2026/12/19/29243.html",
+   "title": "『バイオショック』クリエイターがAIにやらせること、やらせないこと。描画なしで1時間に20〜50回遊ばせてバグ探し",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-21",
+   "slot": "10",
+   "deadline": null,
+   "source": "GameBusiness.jp（IGNのインタビューを報道）",
+   "note": "AIに任せるのは「バグ探し」、任せないのは「面白さ」。線引きの実例",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261121-10-091510",
-   "slot": "10",
-   "date": "2026-11-21",
-   "count": 7,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261121-17-161636",
    "slot": "17",
@@ -11535,6 +11528,13 @@
    "slot": "learn",
    "date": "2026-12-21",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261221-10-091552",
+   "slot": "10",
+   "date": "2026-12-21",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -13934,6 +13934,27 @@
    "area": "shader",
    "theme": "レイトレーシングシェーダー（DXR）の基本",
    "date": "2026-12-20"
+  },
+  {
+   "term": "関数ローカル static（初回到達時に初期化）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "静的記憶域期間（static・constinit・thread_local）",
+   "date": "2026-12-21"
+  },
+  {
+   "term": "constinit（C++20）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "静的記憶域期間（static・constinit・thread_local）",
+   "date": "2026-12-21"
+  },
+  {
+   "term": "thread_local とのコンビネーション",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "静的記憶域期間（static・constinit・thread_local）",
+   "date": "2026-12-21"
   }
  ],
  "quiz": [
