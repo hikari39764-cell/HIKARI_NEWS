@@ -1,19 +1,6 @@
 {
  "items": [
   {
-   "id": "11e5932aa7f56450",
-   "url": "https://zenn.dev/linkedge/articles/claude-code-instead-of-reading-code",
-   "title": "テストが一度も動いていなかった。AI任せ開発で「検証の記録」を読む理由",
-   "category": "ai_howto",
-   "importance": 5,
-   "date": "2026-11-17",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "試すならこうする：まず合格の記録を疑い、わざとテストを壊して確かめる",
-   "reminded": []
-  },
-  {
    "id": "80afdda7c683ee44",
    "url": "https://zenn.dev/polyco/articles/e05cb28c569801",
    "title": "AIが書いた大量のテストは本当に効くか。ミューテーションテストで確かめた記録",
@@ -10464,16 +10451,22 @@
    "source": "Global Game Jam Japan（IGDA日本）",
    "note": "対象：学生を含む誰でも／会場登録＋公式サイト登録／開催1/29〜",
    "reminded": []
+  },
+  {
+   "id": "b97e65b7c1732c35",
+   "url": "https://80.lv/articles/how-deep-rock-galactic-survivor-s-levels-were-designed-around-mining/",
+   "title": "『Deep Rock Galactic: Survivor』のステージ設計：「掘る」を軸に、ランダム生成へルールを重ねる",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-22",
+   "slot": "learn",
+   "deadline": null,
+   "source": "80.lv（Funday Games ディレクターへのインタビュー）",
+   "note": "「核になる動詞」からステージとルールを決める考え方が分かる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261122-learn-063520",
-   "slot": "learn",
-   "date": "2026-11-22",
-   "count": 13,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261122-10-091547",
    "slot": "10",
@@ -11515,6 +11508,13 @@
    "slot": "22",
    "date": "2026-12-21",
    "count": 10,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261222-learn-063722",
+   "slot": "learn",
+   "date": "2026-12-22",
+   "count": 12,
    "status": "ok"
   }
  ],
@@ -17780,6 +17780,83 @@
    "track": "planner",
    "level": "基礎",
    "q": "運営型（ライブサービス）ゲームの収益モデルでよく使われる用語「IAP」と「IAA」の説明として、正しい組み合わせは？"
+  },
+  {
+   "id": "724cbbc5bbb3",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み、C++11 以降）"
+  },
+  {
+   "id": "5930d409ccb8",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み、C++11 以降）"
+  },
+  {
+   "id": "da1905534142",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "ID3D12GraphicsCommandList::ExecuteBundle でバンドルを実行するとき、呼び出し元（caller）として正しいのは？"
+  },
+  {
+   "id": "902eae430559",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "ID3D12Fence::SetEventOnCompletion(Value, hEvent) の第 2 引数 hEvent に NULL（null ハンドル）を渡して呼び出した"
+  },
+  {
+   "id": "ac477def1b07",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次の HLSL コードで、float3(a, b, c) の値はどれ？"
+  },
+  {
+   "id": "a15411701551",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "ゲームループが「シミュレーションは固定の 1/60 秒ずつ進め、余った時間は accumulator に持ち越す」方式で、画面は 144Hz で描画している。描画フレームごとに更新"
+  },
+  {
+   "id": "d17c4b5e0dcb",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "2D の三角形 A = (0, 0)、B = (4, 0)、C = (0, 4) があり、点 P = (1, 1) を P = u·A + v·B + w·C（u + v + w "
+  },
+  {
+   "id": "fc02586db7be",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "1024×1024 ピクセル、1 ピクセル 4 バイト（RGBA8）のテクスチャは、ミップマップなしだと約 4 MiB である。これに 1×1 まで続く完全なミップマップチェーンを"
+  },
+  {
+   "id": "baf8aa588306",
+   "topic": "ux",
+   "track": "planner",
+   "level": "基礎",
+   "q": "プレイヤーが長いステージを遊び終えたあとの「楽しかった」という全体の印象は、全体の平均よりも、最も感情が動いた場面と、終わりの場面の印象に強く左右されやすい。この心理学の知見を何と"
+  },
+  {
+   "id": "4aae91d347e4",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "基礎",
+   "q": "物語の「葛藤（コンフリクト）」の分類で、「主人公は仲間を救いたい。しかし救えば、長年守ってきた誓いを破ることになる」のように、主人公の心の中で相反する望みや価値観がぶつかる葛藤は？"
+  },
+  {
+   "id": "c804d3627b16",
+   "topic": "biz",
+   "track": "planner",
+   "level": "基礎",
+   "q": "ゲーム開発（特にインディーや運営型）でいう「MVP（Minimum Viable Product）」の説明として最も適切なのは？"
   }
  ],
  "themes": [
@@ -17938,16 +18015,20 @@
   {
    "date": "2026-12-21",
    "title": "いちばん長い夜"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "片方だけの手袋"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 202,
-  "mechanic": 202,
-  "theme": 202,
-  "constraint": 202,
-  "feeling": 200,
-  "prompt": 200
+  "genre": 207,
+  "mechanic": 207,
+  "theme": 207,
+  "constraint": 207,
+  "feeling": 205,
+  "prompt": 205
  },
  "last_daily_mail": "2026-12-21",
  "specials": [
