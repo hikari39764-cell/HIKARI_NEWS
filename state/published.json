@@ -1,139 +1,6 @@
 {
  "items": [
   {
-   "id": "06e664dbcfce0777",
-   "url": "https://togetter.com/li/2771173",
-   "title": "「バランスが壊れた瞬間は最高に面白い、でもその後は急につまらない」Xの議論",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-16",
-   "slot": "22",
-   "deadline": null,
-   "source": "X で話題（Togetter）",
-   "note": "プレイヤーの本音から、バランス設計とリプレイ性のヒントを探れる",
-   "reminded": []
-  },
-  {
-   "id": "544263fb5289801e",
-   "url": "https://scrapbox.io/keroxp/Zed%E3%81%AE%E3%82%B3%E3%83%B3%E3%83%88%E3%83%AA%E3%83%93%E3%83%A5%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%E3%81%8CAI%E6%BF%80%E3%81%8A%E3%81%93%E3%81%AA%E4%BB%B6",
-   "title": "コードエディタZedのAI規則が話題。「LLMは歓迎、でも責任は人間が持つ」とは",
-   "category": "community",
-   "importance": 2,
-   "date": "2026-11-16",
-   "slot": "22",
-   "deadline": null,
-   "source": "はてブで話題（keroxp氏のScrapbox）",
-   "note": "OSSにPRを送る前に知っておきたい、AI時代の作法",
-   "reminded": []
-  },
-  {
-   "id": "1ba904f428e903d6",
-   "url": "https://compe.japandesign.ne.jp/cygames-saga-cc-2026/",
-   "title": "サイゲームス クリエイティブコンテスト2026、大賞100万円・ゲーム部門は11/24必着",
-   "category": "chance",
-   "importance": 5,
-   "date": "2026-11-16",
-   "slot": "22",
-   "deadline": "2026-11-24",
-   "source": "JDN コンペ情報（主催：Cygames）",
-   "note": "参加条件：学生（個人・グループ可）。発表済みの作品でも応募できる",
-   "reminded": [
-    7,
-    3,
-    0
-   ]
-  },
-  {
-   "id": "65bf1d150b061fca",
-   "url": "https://compe.japandesign.ne.jp/capcom-games-cgc-2026/",
-   "title": "CAPCOM GAMES COMPETITION、社内エンジンRE ENGINEで作る学生コンペ。最優秀賞500万円",
-   "category": "chance",
-   "importance": 5,
-   "date": "2026-11-16",
-   "slot": "22",
-   "deadline": "2026-11-30",
-   "source": "JDN コンペ情報（主催：カプコン）",
-   "note": "参加条件：日本の学生（18歳以上・最大20名のチーム可）。企画書で応募",
-   "reminded": [
-    7,
-    3,
-    0
-   ]
-  },
-  {
-   "id": "80a76fe8f21f4441",
-   "url": "https://compe.japandesign.ne.jp/ibaraki-esports-game-creaters-2026/",
-   "title": "茨城×eスポーツのゲームコンテスト、全国の学生が参加可能。審査員にCC2松山洋氏",
-   "category": "chance",
-   "importance": 4,
-   "date": "2026-11-16",
-   "slot": "22",
-   "deadline": "2026-11-30",
-   "source": "JDN コンペ情報（主催：iBAe）",
-   "note": "参加条件：全国の学生（個人または2〜4名）。未発売のオリジナル作品に限る",
-   "reminded": [
-    7,
-    3,
-    0
-   ]
-  },
-  {
-   "id": "0194c99cfe26bb6d",
-   "url": "https://itch.io/jam/tiny-loop-jam-2026",
-   "title": "Tiny Loop Jam 2026、11/20開幕の10日間オンラインジャム。エンジン不問・初心者歓迎",
-   "category": "chance",
-   "importance": 3,
-   "date": "2026-11-16",
-   "slot": "22",
-   "deadline": "2026-11-29",
-   "source": "itch.io（Drozd Studios）",
-   "note": "参加条件：誰でも参加可。個人・チーム・エンジン不問、期間中の新作に限る",
-   "reminded": [
-    7,
-    3,
-    0
-   ]
-  },
-  {
-   "id": "d0c8264697c6b11f",
-   "url": "https://dengekionline.com/article/202610/88205",
-   "title": "SQUARE ENIX GAME CONTEST 2026、12/15受付開始・締切2027/3/15。賞金総額10億円",
-   "category": "chance",
-   "importance": 3,
-   "date": "2026-11-16",
-   "slot": "22",
-   "deadline": "2027-03-15",
-   "source": "電撃オンライン（公式：gc2026.jp.square-enix.com）",
-   "note": "参加条件：日本在住で未発売のオリジナル作品。学生かどうかの条件は公式ページに記載なし",
-   "reminded": []
-  },
-  {
-   "id": "c31d0d34a17ff92a",
-   "url": "https://unity.com/the-unity-cli-1.0-is-here",
-   "title": "Unity CLI 1.0 が正式版に：エディターの操作をターミナルとAIエージェントに開放",
-   "category": "programmer",
-   "importance": 3,
-   "date": "2026-11-17",
-   "slot": "learn",
-   "deadline": null,
-   "source": "Unity 公式ブログ",
-   "note": "ビルドや検査を1コマンドにする手がかりに。まず projects audit を試してみよう。",
-   "reminded": []
-  },
-  {
-   "id": "8532ae6a2cb546eb",
-   "url": "https://80.lv/articles/full-circle-building-terminal-escape-from-tarkov-s-final-location/",
-   "title": "『タルコフ』最終マップ「Terminal」の作り方：港の広さを、ストップウォッチと照明で整える",
-   "category": "planner",
-   "importance": 3,
-   "date": "2026-11-17",
-   "slot": "learn",
-   "deadline": null,
-   "source": "80 Level（Battlestate Games へのインタビュー）",
-   "note": "ステージを「歩く時間」で設計するという考え方。自作マップにも今日から使える。",
-   "reminded": []
-  },
-  {
    "id": "12f565e5c9f8cc1f",
    "url": "https://www.cs.cmu.edu/learn/",
    "title": "CMUがCS講義をYouTubeで無料公開、AIエージェントや機械学習システムの授業も",
@@ -10484,16 +10351,126 @@
    "source": "GameBusiness.jp（IGNのインタビューを報道）",
    "note": "AIに任せるのは「バグ探し」、任せないのは「面白さ」。線引きの実例",
    "reminded": []
+  },
+  {
+   "id": "72b5974450833b90",
+   "url": "https://github.com/NVIDIA-RTX/Whitepapers/tree/main/blogs_demos/forest_blog",
+   "title": "6000万本の木が揺れる森をパストレーシングで。NVIDIAが公開したLODと加速構造の工夫",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "17",
+   "deadline": null,
+   "source": "NVIDIA RTX Whitepapers（GitHub） / Graphics Programming weekly",
+   "note": "ここから学べること：大量の動く物を重くせず描く、LODと更新の設計",
+   "reminded": []
+  },
+  {
+   "id": "d36c72c010c42566",
+   "url": "https://qiita.com/Sakutaro111/items/e7137e238d90ec8134b7",
+   "title": "Unity 6.7の新AO「GTAO」をiPhoneで実測。Lowは軽く、Highは+25ms",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@Sakutaro111）",
+   "note": "ここから学べること：描画設定は「ミリ秒」で比べる。実機測定の手本",
+   "reminded": []
+  },
+  {
+   "id": "55134af3595f3ce0",
+   "url": "https://amini-allight.org/post/introducing-gvrl-and-watch-out-for-gl_rayflagsterminateonfirsthitext",
+   "title": "「最初のヒット」は「一番近いヒット」ではない。レイトレの終了フラグが影を消した話",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-21",
+   "slot": "17",
+   "deadline": null,
+   "source": "amini-allight.org（個人ブログ） / Graphics Programming weekly経由",
+   "note": "ここから学べること：サンプルのフラグをコピーする前に確かめる習慣",
+   "reminded": []
+  },
+  {
+   "id": "2d08f6c8326c003a",
+   "url": "https://cgworld.jp/regular/202612-ueui-05.html",
+   "title": "UEのタイトル画面ボタンを量産する。1つのウィジェットを、文字と幅だけ変えて3回使う",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-21",
+   "slot": "17",
+   "deadline": null,
+   "source": "CGWORLD（Planet Design Studio連載）",
+   "note": "ここから学べること：部品を1つ作って、違いだけを外から渡すUMGの基本",
+   "reminded": []
+  },
+  {
+   "id": "dd1da07f7551dc56",
+   "url": "https://qiita.com/mr_ryonk/items/e56fc83f63945052b1d4",
+   "title": "Unityエディタは2つだけ開いて、AIエージェントを並列で走らせる。ワークツリー運用の設計",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-21",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@mr_ryonk）",
+   "note": "試すならこうする：まず別フォルダにブランチを切り、AIに任せて本体で確認",
+   "reminded": []
+  },
+  {
+   "id": "badfc814deb14e8e",
+   "url": "https://qiita.com/KK0307/items/da3eb1d3f5668fd700ba",
+   "title": "並行作業で迷子にならない。進捗を「ファイル」に置き、Claude Codeのmodで横に表示する",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@KK0307）",
+   "note": "試すならこうする：STATUS.mdの表を作り、区切りでAIに更新させる",
+   "reminded": []
+  },
+  {
+   "id": "634ada0b978f8380",
+   "url": "https://tech.speee.jp/entry/think-requirements-before-ai-builds",
+   "title": "AIで速く作れる時代こそ、先に「何が大事か」を決める。「即時」を3つの時間に分けた実例",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-21",
+   "slot": "17",
+   "deadline": null,
+   "source": "Speee DEVELOPER BLOG",
+   "note": "試すならこうする：要望を「誰が・いつまでに・どの程度」の数字に分解する",
+   "reminded": []
+  },
+  {
+   "id": "f7a6f947beaf4a71",
+   "url": "https://levtech.jp/media/detail_991/",
+   "title": "AIで学び方はどう変わる？ 1000記事の学習記録を書いた人が語る「選び方」と「学び方」",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-21",
+   "slot": "17",
+   "deadline": null,
+   "source": "レバテックLAB（LayerX 柴﨑優季氏）",
+   "note": "試すならこうする：公式ドキュメントをAIに渡し、30分の課題に直してもらう",
+   "reminded": []
+  },
+  {
+   "id": "b2057efd78f268ce",
+   "url": "https://gameprogrammingpatterns.com/dirty-flag.html",
+   "title": "計算を「必要になるまで」先送りする。『Game Programming Patterns』のDirty Flagの章",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "17",
+   "deadline": null,
+   "source": "Game Programming Patterns（Robert Nystrom）",
+   "note": "なぜ今でも価値があるか：「無駄な再計算」を見つける目が身につく",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261121-17-161636",
-   "slot": "17",
-   "date": "2026-11-21",
-   "count": 9,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261121-special-181626",
    "slot": "special",
@@ -11535,6 +11512,13 @@
    "slot": "10",
    "date": "2026-12-21",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261221-17-161845",
+   "slot": "17",
+   "date": "2026-12-21",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -13954,6 +13938,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "静的記憶域期間（static・constinit・thread_local）",
+   "date": "2026-12-21"
+  },
+  {
+   "term": "SV_ViewID（ビューインデックス）",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "ビューインスタンシング（1回の描画で複数のビューへ）",
+   "date": "2026-12-21"
+  },
+  {
+   "term": "D3D12_VIEW_INSTANCING_DESC",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "ビューインスタンシング（1回の描画で複数のビューへ）",
+   "date": "2026-12-21"
+  },
+  {
+   "term": "ビューインスタンシングのTierとビューマスク",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "ビューインスタンシング（1回の描画で複数のビューへ）",
    "date": "2026-12-21"
   }
  ],
