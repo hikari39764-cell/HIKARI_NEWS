@@ -1,140 +1,6 @@
 {
  "items": [
   {
-   "id": "12f565e5c9f8cc1f",
-   "url": "https://www.cs.cmu.edu/learn/",
-   "title": "CMUがCS講義をYouTubeで無料公開、AIエージェントや機械学習システムの授業も",
-   "category": "ai",
-   "importance": 5,
-   "date": "2026-11-17",
-   "slot": "10",
-   "deadline": null,
-   "source": "CMU Learn（Hacker Newsで話題）",
-   "note": "大学の本物の授業が無料で見られる。まず設計の講義を1本だけ試そう",
-   "reminded": []
-  },
-  {
-   "id": "87e107f986a09b97",
-   "url": "https://www.itmedia.co.jp/news/article/2611/16/2000003244/",
-   "title": "攻撃者が「AIエージェントに脆弱性探しから攻撃まで任せる」段階へ。Claude Codeの設定ファイルも標的に",
-   "category": "ai",
-   "importance": 5,
-   "date": "2026-11-17",
-   "slot": "10",
-   "deadline": null,
-   "source": "ITmedia NEWS（Google GTIGレポートの紹介）",
-   "note": "設定ファイルを開くだけで感染する手口。就活の課題リポジトリでも要注意",
-   "reminded": []
-  },
-  {
-   "id": "853b24ff0d6ecd3f",
-   "url": "https://huggingface.co/blog/openrouter",
-   "title": "Hugging FaceがOpenRouterと統合。1つのAPIで80社超のオープンモデルを価格・速度で選べる",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-17",
-   "slot": "10",
-   "deadline": null,
-   "source": "Hugging Face Blog",
-   "note": "モデルを1行で切り替えて比べられる。AI機能を作る前の試し打ちに",
-   "reminded": []
-  },
-  {
-   "id": "950ac38f23f2d5a7",
-   "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-   "title": "LLMは「語順」をどう知るのか。GPT-2のRoPEまで、位置埋め込みを手を動かして理解する",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-17",
-   "slot": "10",
-   "deadline": null,
-   "source": "Sebastian Raschka（Hacker Newsで話題）",
-   "note": "コンテキスト長の話が、仕組みから分かる。写経用のコード付き",
-   "reminded": []
-  },
-  {
-   "id": "cf37760d59c1c366",
-   "url": "https://www.gamedeveloper.com/business/unity-to-support-indies-with-cash-and-dedicated-support-through-new-fellowship-program",
-   "title": "Unityが開発中のインディーに5万ドルを無償提供、「Unity Fellowship」の募集開始",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-17",
-   "slot": "10",
-   "deadline": null,
-   "source": "Game Developer",
-   "note": "返済なしの5万ドル。1年以内に出す予定のUnity作品がある人は要チェック",
-   "reminded": []
-  },
-  {
-   "id": "e662e1aa8e96f660",
-   "url": "https://automaton-media.com/articles/newsjp/20261116-479460/",
-   "title": "『MONOMOON』Steam好評率98%。戦闘なし、「月の光」だけで謎を解く作りが評価",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-17",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "道具は「月の光」ひとつだけ。少ない要素で遊びを広げる設計の見本",
-   "reminded": []
-  },
-  {
-   "id": "72bb45f462c4cba6",
-   "url": "https://www.famitsu.com/article/202611/94116",
-   "title": "流行語「オーラ・ファーミング」を小さな商業作品に。ブラジル発『Keep Farming Aura』が420円で登場",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-17",
-   "slot": "10",
-   "deadline": null,
-   "source": "ファミ通.com",
-   "note": "流行語から試作、420円で発売まで。小さく出す判断の参考に",
-   "reminded": []
-  },
-  {
-   "id": "0154c8deadbd58bb",
-   "url": "https://www.gamebusiness.jp/article/2026/11/04/28541.html",
-   "title": "Indie Developers Conference 2026は11/28、学生は1,500円。メディア編集者が語る「話題になるインディー」",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-17",
-   "slot": "10",
-   "deadline": "2026-11-28",
-   "source": "GameBusiness.jp",
-   "note": "学生券1,500円。メディア編集者が「話題になる条件」を語る貴重な場",
-   "reminded": [
-    7,
-    3,
-    0
-   ]
-  },
-  {
-   "id": "fc35e8978fc69343",
-   "url": "https://ben3d.ca/blog/building-the-aaa-lighting-pipeline-in-threejs",
-   "title": "Three.jsにAAA級ライティングを。足りない部品と実測値を段階別に整理",
-   "category": "tech",
-   "importance": 5,
-   "date": "2026-11-17",
-   "slot": "17",
-   "deadline": null,
-   "source": "Ben Houston（個人ブログ）",
-   "note": "AAAの描画工程を一覧で見られる。数字つきなので比べやすい",
-   "reminded": []
-  },
-  {
-   "id": "ce3d3d2ce86e2e37",
-   "url": "https://cgworld.jp/article/2610-dinosaur.html",
-   "title": "3DGSで実在の展示室を映像に。恐竜博物館シアターの制作手順とつまずき",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-17",
-   "slot": "17",
-   "deadline": null,
-   "source": "CGWORLD",
-   "note": "3DGSが苦手な場所と、その補い方が具体的に分かる",
-   "reminded": []
-  },
-  {
    "id": "11e5932aa7f56450",
    "url": "https://zenn.dev/linkedge/articles/claude-code-instead-of-reading-code",
    "title": "テストが一度も動いていなかった。AI任せ開発で「検証の記録」を読む理由",
@@ -10468,16 +10334,139 @@
    "source": "Game Programming Patterns（Robert Nystrom）",
    "note": "なぜ今でも価値があるか：「無駄な再計算」を見つける目が身につく",
    "reminded": []
+  },
+  {
+   "id": "3071066fac8a8b46",
+   "url": "https://zenn.dev/soundtricker/articles/09fa974fee2cb5",
+   "title": "Antigravityで半年25本。世界観を「スキル」に書き、役割別のAIに検品させた知見",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（Google Developer Expert Advent Calendar）",
+   "note": "世界観をAIに守らせる実例。自分の企画にそのまま使える",
+   "reminded": []
+  },
+  {
+   "id": "eba0a78fa93c85b7",
+   "url": "https://togetter.com/li/2787251",
+   "title": "「ゲームが苦手」はスティック2本の時点で難しい。非ゲーマーの目で見る操作設計",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "自作を非ゲーマーに遊んでもらう前に読みたい、操作の壁の実例",
+   "reminded": []
+  },
+  {
+   "id": "9ed61784a23aba80",
+   "url": "https://automaton-media.com/articles/newsjp/20261221-486236/",
+   "title": "無名を装って200万本。『Megabonk』作者が明かした「開発ログ動画」と体験版の積み上げ",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-21",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（Dani氏の動画を紹介）",
+   "note": "完成前から見せ続けて当てた手順。真似できる所と難しい所が分かる",
+   "reminded": []
+  },
+  {
+   "id": "db1bc911c11e35ef",
+   "url": "https://automaton-media.com/articles/newsjp/20261221-486271/",
+   "title": "Steamの2026年新作は3万4千本超え。前年比65%増の背景と、作り手への意味",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-21",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（SteamDB集計）",
+   "note": "発売時の競争が一気に厳しくなった数字。計画の前提になる",
+   "reminded": []
+  },
+  {
+   "id": "ff3d8e19e647a06c",
+   "url": "https://www.4gamer.net/games/991/G999101/20261221020/",
+   "title": "任天堂が出願した「ファイルごとに小さなAIを作る」可逆圧縮。仕組みと分かっていること",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-21",
+   "slot": "22",
+   "deadline": null,
+   "source": "4Gamer.net（米国特許出願の紹介）",
+   "note": "容量とロードの工夫を、圧縮の基本から考えるきっかけに",
+   "reminded": []
+  },
+  {
+   "id": "fbd342478d327470",
+   "url": "https://togetter.com/li/2787062",
+   "title": "火薬のない世界で、前線の砦の倉庫に何を置く？ Xの設定談義が見せた「備蓄は世界観」",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-21",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "設定に理由を持たせる発想が分かる。企画職志望の練習にも",
+   "reminded": []
+  },
+  {
+   "id": "f1f853b676a8dfee",
+   "url": "https://www.jp.square-enix.com/recruit/fresh/recruitment/",
+   "title": "スクウェア・エニックス、2028年度新卒のエントリー開始。職種別の提出物は企画書・プログラミングテスト・作品",
+   "category": "chance",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "22",
+   "deadline": null,
+   "source": "スクウェア・エニックス 新卒採用サイト",
+   "note": "対象：28卒・全開発職／併願不可／マイページ登録後に職種別締切を確認",
+   "reminded": []
+  },
+  {
+   "id": "bf2b58e9e761a498",
+   "url": "https://www.cc2.co.jp/recruit/?page_id=12225",
+   "title": "サイバーコネクトツーの冬季インターン2027。企画書やゲーム作品を現場の人に講評してもらえる（1/15締切）",
+   "category": "chance",
+   "importance": 4,
+   "date": "2026-12-21",
+   "slot": "22",
+   "deadline": "2027-01-15",
+   "source": "サイバーコネクトツー 採用情報",
+   "note": "対象：プランナー・アーティスト志望／企画書か作品／フォームで応募。1/15",
+   "reminded": []
+  },
+  {
+   "id": "cead262683cd1991",
+   "url": "https://zenn.dev/tanukiring/articles/80e320929ca19a",
+   "title": "現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ",
+   "category": "chance",
+   "importance": 5,
+   "date": "2026-12-21",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（たぬきりん堂）",
+   "note": "対象：プログラマー志望の学生／直し方のチェックリストつき",
+   "reminded": []
+  },
+  {
+   "id": "881697ca9df433fc",
+   "url": "https://ggj.igda.jp/site-list/",
+   "title": "Global Game Jam 2027、日本は10会場。1月29日夜から、ゲームを1本作って作品に加える",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-21",
+   "slot": "22",
+   "deadline": "2027-01-29",
+   "source": "Global Game Jam Japan（IGDA日本）",
+   "note": "対象：学生を含む誰でも／会場登録＋公式サイト登録／開催1/29〜",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261121-22-211536",
-   "slot": "22",
-   "date": "2026-11-21",
-   "count": 6,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261122-learn-063520",
    "slot": "learn",
@@ -11519,6 +11508,13 @@
    "slot": "special",
    "date": "2026-12-21",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261221-22-211752",
+   "slot": "22",
+   "date": "2026-12-21",
+   "count": 10,
    "status": "ok"
   }
  ],
@@ -13959,6 +13955,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "ビューインスタンシング（1回の描画で複数のビューへ）",
+   "date": "2026-12-21"
+  },
+  {
+   "term": "in / out / inout（引数の入出力修飾子）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "HLSLの関数とHLSL 2021の言語機能",
+   "date": "2026-12-21"
+  },
+  {
+   "term": "テンプレート関数（HLSL 2021）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "HLSLの関数とHLSL 2021の言語機能",
+   "date": "2026-12-21"
+  },
+  {
+   "term": "演算子オーバーロード（HLSL 2021）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "HLSLの関数とHLSL 2021の言語機能",
    "date": "2026-12-21"
   }
  ],
@@ -17932,7 +17949,7 @@
   "feeling": 200,
   "prompt": 200
  },
- "last_daily_mail": "2026-12-20",
+ "last_daily_mail": "2026-12-21",
  "specials": [
   {
    "date": "2026-11-16",
