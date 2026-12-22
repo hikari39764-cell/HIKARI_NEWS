@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "fbe7054166e3d04a",
-   "url": "https://automaton-media.com/articles/newsjp/20261117-479632/",
-   "title": "『勇者パーティはぜんめつしました。』が約1週間で5万本、「激重感情」が刺さった理由",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-18",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "ヒットの数字と、真似しやすい「失敗を資源にする」設計がセットで読める",
-   "reminded": []
-  },
-  {
-   "id": "ceedf6c82ae3a86e",
-   "url": "https://automaton-media.com/articles/newsjp/20261117-479594/",
-   "title": "『Slay the Spire 2』大型更新v0.111.1、調整の中身から学ぶバランスの考え方",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-18",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "調整の「理由」まで見えるので、自作ゲームの調整メモの参考になる",
-   "reminded": []
-  },
-  {
-   "id": "0fbd479e146e7e28",
-   "url": "https://www.gamedeveloper.com/production/europe-s-game-worker-unions-publish-a-manifesto-warning-against-unchecked-ai-usage",
-   "title": "欧州のゲーム労働組合が「生成AI」マニフェストを公表、業界の利用率は40%",
-   "category": "industry",
-   "importance": 2,
-   "date": "2026-11-18",
-   "slot": "10",
-   "deadline": null,
-   "source": "Game Developer",
-   "note": "AI時代の就職・制作に向けて、現場の声と数字を知っておく",
-   "reminded": []
-  },
-  {
-   "id": "b4d51910297915b3",
-   "url": "https://github.com/NVIDIA-RTX/Whitepapers/tree/main/pt_performance_whitepaper",
-   "title": "リアルタイムパストレーシングの「予算の組み方」をNVIDIAが整理",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-18",
-   "slot": "17",
-   "deadline": null,
-   "source": "NVIDIA-RTX / GitHub（Graphics Programming weekly経由）",
-   "note": "学べること：レイ数を「信号ごと」に予算化する発想",
-   "reminded": []
-  },
-  {
-   "id": "ac6c8eee690e7e57",
-   "url": "https://oddpotatodev.itch.io/godot-cheap-ground-fog",
-   "title": "『時のオカリナ』風の地面霧をGodotで。CC0で配布される軽量シェーダー",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-18",
-   "slot": "17",
-   "deadline": null,
-   "source": "itch.io（OrdinaryCicada）／80 Level",
-   "note": "学べること：軽い「霧っぽさ」の作り方と使い方",
-   "reminded": []
-  },
-  {
-   "id": "95bd7b59d4114444",
-   "url": "https://unity.com/blog/unite-tokyo-2026-keynote-recap",
-   "title": "Unite Tokyo 2026：Unity 7の「ECS for All」と描画まわりの新要素",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-18",
-   "slot": "17",
-   "deadline": null,
-   "source": "Unity Blog",
-   "note": "学べること：Unity 7が目指すECSと描画の方向性",
-   "reminded": []
-  },
-  {
    "id": "843fbf4e1540613e",
    "url": "https://80.lv/articles/creating-real-time-desert-temple-environment-in-unreal-engine-5/",
    "title": "UE5で砂漠の神殿を作る：RGBマスクとRVTで「汚れ」を載せる実践メイキング",
@@ -10465,16 +10387,87 @@
    "source": "Game Programming Patterns（Robert Nystrom）",
    "note": "何年たってもキャラ制御の基本。boolが増えてきたら読み直したい",
    "reminded": []
+  },
+  {
+   "id": "9c2ea58eb38af23e",
+   "url": "https://frvr.com/blog/news/destiny-designer-warns-its-very-dangerous-to-base-design-decisions-on-hardcore-communities-are-feedback-is-inherently-biased/",
+   "title": "「熱心なファンの声」だけで作るのは危険。元Destinyデザイナーが語る、声を上げない大多数",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-22",
+   "slot": "22",
+   "deadline": null,
+   "source": "FRVR Blog（FRVR Podcast／Max Nichols氏）",
+   "note": "感想をくれる人は「声の大きい少数」かも。試遊会の見方が変わる",
+   "reminded": []
+  },
+  {
+   "id": "14d8789492249937",
+   "url": "https://togetter.com/li/2787765",
+   "title": "ゲームの「専門用語が多い」は欠点か？ Xの議論で見えた、システム用語と世界観用語の線引き",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-22",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "企画書の用語を「必須」と「雰囲気」に仕分ける発想が手に入る",
+   "reminded": []
+  },
+  {
+   "id": "2befd25ecb058ace",
+   "url": "https://qiita.com/Cashew/items/78c6a75efd2ff3e61bf4",
+   "title": "賞が取れないハッカソンの悩みへ。技術以外の「申込前の情報収集」と「発表の回数」の考え方",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-22",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（Cashew氏）",
+   "note": "ジャムやコンテストの「作る前の準備」と「見せ方」のチェックリストに",
+   "reminded": []
+  },
+  {
+   "id": "9a60a8ed56345264",
+   "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
+   "title": "止まって見えないロード表示の作り方。進捗バーを7通りの動かし方で比べた記録",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-22",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（LITALICO Advent Calendar 2026）",
+   "note": "ロード画面の「固まって見える」を数式で防ぐ。試せる比較つき",
+   "reminded": []
+  },
+  {
+   "id": "e14445e4a076e642",
+   "url": "https://levtech.jp/media/detail_1001/",
+   "title": "桃鉄で学ぶ「負けているときの振る舞い」。不機嫌を出さず、運と判断を切り分ける",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-22",
+   "slot": "22",
+   "deadline": null,
+   "source": "レバテックLAB（しんざき氏）",
+   "note": "負けている人が楽しめる設計とは？ 自作ゲームに足せる視点",
+   "reminded": []
+  },
+  {
+   "id": "6679be5c27289eae",
+   "url": "https://togetter.com/li/2787735",
+   "title": "卒論が「AI判定」で書き直しに。Xで広がった、判定ツールへの疑問と学生ができる備え",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-22",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "判定ツールは万能ではない。作った過程を残す大切さが分かる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261122-22-211506",
-   "slot": "22",
-   "date": "2026-11-22",
-   "count": 4,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261123-learn-063554",
    "slot": "learn",
@@ -11516,6 +11509,13 @@
    "slot": "special",
    "date": "2026-12-22",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261222-22-211358",
+   "slot": "22",
+   "date": "2026-12-22",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -14019,6 +14019,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "グループ共有メモリ（groupshared）",
+   "date": "2026-12-22"
+  },
+  {
+   "term": "#define と #include",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "プリプロセッサとシェーダーバリアント",
+   "date": "2026-12-22"
+  },
+  {
+   "term": "条件付きコンパイル（#if / #ifdef / defined）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "プリプロセッサとシェーダーバリアント",
+   "date": "2026-12-22"
+  },
+  {
+   "term": "コンパイル時マクロの受け渡しとシェーダーバリアント",
+   "level": "応用",
+   "area": "shader",
+   "theme": "プリプロセッサとシェーダーバリアント",
    "date": "2026-12-22"
   }
  ],
@@ -18073,7 +18094,7 @@
   "feeling": 205,
   "prompt": 205
  },
- "last_daily_mail": "2026-12-21",
+ "last_daily_mail": "2026-12-22",
  "specials": [
   {
    "date": "2026-11-16",
