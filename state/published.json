@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "77362856f3acd36d",
-   "url": "https://www.4gamer.net/games/865/G086556/20261117004/",
-   "title": "「Time Takers」プレイテスト報告：『残り時間』が体力・通貨・経験値を兼ねるサバイバルシューターの設計",
-   "category": "planner",
-   "importance": 3,
-   "date": "2026-11-18",
-   "slot": "learn",
-   "deadline": null,
-   "source": "4Gamer.net",
-   "note": "1つの数値に役割を集める設計を、具体的な数字で学べる",
-   "reminded": []
-  },
-  {
-   "id": "069078b2b4e3b49a",
-   "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
-   "title": "コードの9割をAIが書くClaude Codeチームの「検証」の仕組み",
-   "category": "ai",
-   "importance": 5,
-   "date": "2026-11-18",
-   "slot": "10",
-   "deadline": null,
-   "source": "Claude Dev Blog（Addy Osmani）",
-   "note": "AIに任せるほど必要になる「検証の設計」が、実例つきで分かる",
-   "reminded": []
-  },
-  {
-   "id": "c60558e98558e0e7",
-   "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/",
-   "title": "コーディングエージェントを「外のサンドボックス」で動かす実験",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-18",
-   "slot": "10",
-   "deadline": null,
-   "source": "Simon Willison's Weblog",
-   "note": "AIに実行を任せる前に知りたい、安全な隔離の考え方",
-   "reminded": []
-  },
-  {
-   "id": "23791fed6fa0ce2c",
-   "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
-   "title": "MicrosoftのコーディングAI「MAI Code 2」、Copilotで利用可能に",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-18",
-   "slot": "10",
-   "deadline": null,
-   "source": "Microsoft AI",
-   "note": "性能だけでなくコストで選ぶ時代の、比較の見方が学べる",
-   "reminded": []
-  },
-  {
-   "id": "5cbc55e1b429d883",
-   "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
-   "title": "GPT-6.2 AstraとSolの料金と評判、Simon Willisonの試用メモ",
-   "category": "ai",
-   "importance": 2,
-   "date": "2026-11-18",
-   "slot": "10",
-   "deadline": null,
-   "source": "Simon Willison's Weblog",
-   "note": "新モデルを「料金×自分の課題」で見極めるための材料",
-   "reminded": []
-  },
-  {
-   "id": "52c207184675bffa",
-   "url": "https://automaton-media.com/articles/newsjp/20261117-479683/",
-   "title": "『Minecraft』統合版にリソースパック経由の脆弱性、発覚から2日で修正版",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-18",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "MODやUGCを受け入れる作品を作るなら知っておきたい、実例からの教訓",
-   "reminded": []
-  },
-  {
    "id": "fbe7054166e3d04a",
    "url": "https://automaton-media.com/articles/newsjp/20261117-479632/",
    "title": "『勇者パーティはぜんめつしました。』が約1週間で5万本、「激重感情」が刺さった理由",
@@ -10465,16 +10387,87 @@
    "source": "AUTOMATON",
    "note": "体験版→早期アクセス→正式版。反応を見ながら育てる手順がそのまま学べる",
    "reminded": []
+  },
+  {
+   "id": "cd9b15c5cb00b0bc",
+   "url": "https://80.lv/articles/shaping-an-atmospheric-medieval-castle-village-in-the-mountains-using-a-mid-poly-workflow/",
+   "title": "UE5のNaniteで山間の城下町を作る。ハイポリのベイクを省く「ミッドポリ」の手順",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-22",
+   "slot": "17",
+   "deadline": null,
+   "source": "80.lv（Xinrun Liuインタビュー）",
+   "note": "背景を1人で量産するコツ。素材1枚＋マスクで差を出す",
+   "reminded": []
+  },
+  {
+   "id": "64cc311d5cfdfab4",
+   "url": "https://qiita.com/nisei275/items/37638a7763c1325ee51e",
+   "title": "Rust製エンジンBevyで最小のオンライン対戦。UDPで「入力を送り、位置を配る」",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-22",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@nisei275）",
+   "note": "オンライン対戦の最小形。穴も書いてあるので、次に何を学ぶか分かる",
+   "reminded": []
+  },
+  {
+   "id": "ba47718365f8790a",
+   "url": "https://qiita.com/over_/items/6bd29478efe91356ec42",
+   "title": "テストケース作成をClaude Codeの「スキル」に任せ、1機能あたり約2人日を短縮。ゲームQAの実例",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-22",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@over_）",
+   "note": "試すなら、まず自分のテスト観点表を1枚作ってAIに読ませる",
+   "reminded": []
+  },
+  {
+   "id": "bd784c1e7df14209",
+   "url": "https://tech.speee.jp/entry/ai-delegate-human-own",
+   "title": "AIに任せていい所、人が決める所。「要件・入出力・テストケース」の3つは手放さない",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-22",
+   "slot": "17",
+   "deadline": null,
+   "source": "Speee DEVELOPER BLOG",
+   "note": "AIに頼む前に、要件・入出力・テストを3行ずつ書く習慣が付く",
+   "reminded": []
+  },
+  {
+   "id": "3697d70f1a97fe6b",
+   "url": "https://qiita.com/t-yszw/items/167d6d997cf6df95f60a",
+   "title": "AIレビューを「読む」から「理解を助けてもらう」へ。変更前後の図つきHTML資料を作らせる",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-22",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@t-yszw）",
+   "note": "チーム制作で試すなら、PRに「要修正／質問／参考」の3ラベルを付ける",
+   "reminded": []
+  },
+  {
+   "id": "83a677258e552ca0",
+   "url": "https://gameprogrammingpatterns.com/state.html",
+   "title": "キャラの状態をフラグで管理しない。『Game Programming Patterns』のStateの章",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-22",
+   "slot": "17",
+   "deadline": null,
+   "source": "Game Programming Patterns（Robert Nystrom）",
+   "note": "何年たってもキャラ制御の基本。boolが増えてきたら読み直したい",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261122-17-161807",
-   "slot": "17",
-   "date": "2026-11-22",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261122-special-181641",
    "slot": "special",
@@ -11516,6 +11509,13 @@
    "slot": "10",
    "date": "2026-12-22",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261222-17-161624",
+   "slot": "17",
+   "date": "2026-12-22",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -13998,6 +13998,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "優先度付きキューとヒープ",
+   "date": "2026-12-22"
+  },
+  {
+   "term": "groupshared（スレッドグループ共有メモリ）",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "グループ共有メモリ（groupshared）",
+   "date": "2026-12-22"
+  },
+  {
+   "term": "GroupMemoryBarrierWithGroupSync（グループ同期）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "グループ共有メモリ（groupshared）",
+   "date": "2026-12-22"
+  },
+  {
+   "term": "可変groupshared（Shader Model 6.10の上限撤廃）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "グループ共有メモリ（groupshared）",
    "date": "2026-12-22"
   }
  ],
