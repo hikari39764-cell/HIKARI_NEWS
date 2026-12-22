@@ -10469,13 +10469,6 @@
  ],
  "batches": [
   {
-   "branch": "claude/learn-20261123-learn-063554",
-   "slot": "learn",
-   "date": "2026-11-23",
-   "count": 13,
-   "status": "ok"
-  },
-  {
    "branch": "claude/inbox-20261123-10-091518",
    "slot": "10",
    "date": "2026-11-23",
@@ -11516,6 +11509,13 @@
    "slot": "22",
    "date": "2026-12-22",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261223-learn-063820",
+   "slot": "learn",
+   "date": "2026-12-23",
+   "count": 11,
    "status": "ok"
   }
  ],
@@ -17921,6 +17921,83 @@
    "track": "planner",
    "level": "基礎",
    "q": "ゲーム開発（特にインディーや運営型）でいう「MVP（Minimum Viable Product）」の説明として最も適切なのは？"
+  },
+  {
+   "id": "3837d6a77dee",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "25abec6658e4",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "c452df99c33d",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "D3D12_HEAP_TYPE_DEFAULT のヒープに作った頂点バッファに、CPU 側の配列データを初期データとして入れたい。DEFAULT ヒープは CPU からアクセスでき"
+  },
+  {
+   "id": "1b8dcf041170",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "マテリアルごとに専用のシェーダー可視ディスクリプタヒープ（CBV/SRV/UAV 用）を作り、描画のたびに SetDescriptorHeaps で切り替える設計にしたところ、GP"
+  },
+  {
+   "id": "6808992dead8",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次の HLSL コードで、a と b の値の組み合わせとして正しいのは？（行列の初期化子は、先頭の要素から行ごとに順に入る）"
+  },
+  {
+   "id": "202b7b4655f0",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "敵を「配列のインデックス」だけで参照しているゲームがある（例：ターゲット = 敵 ID 12）。敵 12 が倒れて配列のスロット 12 が別の新しい敵に再利用されると、古い ID "
+  },
+  {
+   "id": "feed68f89f31",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "リングバッファ（要素数 N = 5、添字は int）で、1 つ前の添字を prev = (idx - 1) % N; と求めている。idx = 0 のとき、prev の値は？（C+"
+  },
+  {
+   "id": "1faeaa88875f",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "GPU のコンピュートシェーダーで可視オブジェクトを数え、その結果を CPU 側の処理に使っている。同じフレーム内で Readback バッファへコピーし、フェンスで GPU の完"
+  },
+  {
+   "id": "443974e3f16a",
+   "topic": "design",
+   "track": "planner",
+   "level": "発展",
+   "q": "運営型ゲームで、公式フォーラムや SNS の要望をもとにバランス調整を続けていたら、全体の継続率が下がってきた。声を上げているのは熱心な上級者が中心で、早い段階でやめた人は何も言っ"
+  },
+  {
+   "id": "8e71585997c1",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "発展",
+   "q": "家を出る弟に、姉が無表情でお弁当を渡し、「別に、余りものだから」とだけ言う。直前の場面で、姉が前夜遅くまで台所に立っていた様子が描かれている。このように、台詞の裏にある言葉にされな"
+  },
+  {
+   "id": "2a6db6e8c49e",
+   "topic": "biz",
+   "track": "planner",
+   "level": "基礎",
+   "q": "日本の家庭用ゲームの年齢別レーティング制度「CERO」の区分と対象年齢の組み合わせとして、正しいのは？"
   }
  ],
  "themes": [
@@ -18083,16 +18160,20 @@
   {
    "date": "2026-12-22",
    "title": "片方だけの手袋"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "ことばが通じない"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 207,
-  "mechanic": 207,
-  "theme": 207,
-  "constraint": 207,
-  "feeling": 205,
-  "prompt": 205
+  "genre": 212,
+  "mechanic": 212,
+  "theme": 212,
+  "constraint": 212,
+  "feeling": 210,
+  "prompt": 210
  },
  "last_daily_mail": "2026-12-22",
  "specials": [
