@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "80afdda7c683ee44",
-   "url": "https://zenn.dev/polyco/articles/e05cb28c569801",
-   "title": "AIが書いた大量のテストは本当に効くか。ミューテーションテストで確かめた記録",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-17",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "試すならこうする：計算関数の条件を1つ壊し、テストが落ちるか見る",
-   "reminded": []
-  },
-  {
-   "id": "83a677258e552ca0",
-   "url": "https://gameprogrammingpatterns.com/state.html",
-   "title": "『Game Programming Patterns』のStateの章。フラグだらけの操作を状態機械で整理する",
-   "category": "classic",
-   "importance": 4,
-   "date": "2026-11-17",
-   "slot": "17",
-   "deadline": null,
-   "source": "Game Programming Patterns（Robert Nystrom）",
-   "note": "今も通じる理由：フラグ地獄から抜ける最初の一手が学べる",
-   "reminded": []
-  },
-  {
-   "id": "c7699742f845181e",
-   "url": "https://togetter.com/li/2771593",
-   "title": "初代「ペルソナ」はなぜ「鬼」と呼ばれる？ セーブ間隔と離脱手段から学ぶ設計",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-17",
-   "slot": "22",
-   "deadline": null,
-   "source": "X で話題（Togetter）",
-   "note": "昔の「不便」を数えると、失敗のコストの設計が見えてくる",
-   "reminded": []
-  },
-  {
-   "id": "beaefc3fd892d789",
-   "url": "https://news.denfaminicogamer.jp/interview/261113b",
-   "title": "堀井雄二×橋野桂の対談から学ぶ、RPGの物語を「面」で作る発想",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-17",
-   "slot": "22",
-   "deadline": null,
-   "source": "電ファミニコゲーマー（はてブで話題）",
-   "note": "セリフと配置で世界を作る、2人のクリエイターの具体的な手順",
-   "reminded": []
-  },
-  {
-   "id": "efbf08a51ff9a9c5",
-   "url": "https://zenn.dev/turing_motors/articles/cea9e3c85611b2",
-   "title": "カメラ・座標系の基本を可視化で学ぶ。自動運転の記事が3D描画にも通じる理由",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-17",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn（Turing Tech Blog）",
-   "note": "座標系の「向きの約束」を知ると、3Dのずれ探しが速くなる",
-   "reminded": []
-  },
-  {
-   "id": "18937ba2a9b0f158",
-   "url": "https://zenn.dev/ara_ta3/articles/thinking-about-engineers-five-years-from-now",
-   "title": "「5年後のエンジニアは何に責任を持つのか」。AIに任せるほど、学び方の設計が要る",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-17",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "AIに任せる時代の「自分で説明できる力」の育て方がわかる",
-   "reminded": []
-  },
-  {
-   "id": "ce81382197ac758a",
-   "url": "https://qiita.com/shin270080/items/78bb82c2307742e3d5e2",
-   "title": "Unity 7を待つべき？ 個人開発をUnity 6.3 LTSで始めるときの設計ポイント5つ",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-17",
-   "slot": "22",
-   "deadline": null,
-   "source": "Qiita",
-   "note": "Unityで小さく作り切るための、明日から試せる設計の型",
-   "reminded": []
-  },
-  {
-   "id": "96c4902788cd3f95",
-   "url": "https://devblogs.microsoft.com/directx/machine-learning-compilers-challenges-hardware/",
-   "title": "Microsoftが語る「MLコンパイラが難しい理由」：理論性能の5〜10%しか出ないとき、何が起きているのか",
-   "category": "programmer",
-   "importance": 3,
-   "date": "2026-11-18",
-   "slot": "learn",
-   "deadline": null,
-   "source": "DirectX Developer Blog（Microsoft）",
-   "note": "GPUが理論性能の数%しか出ない理由を、メモリとコンパイラの視点から学べる",
-   "reminded": []
-  },
-  {
    "id": "77362856f3acd36d",
    "url": "https://www.4gamer.net/games/865/G086556/20261117004/",
    "title": "「Time Takers」プレイテスト報告：『残り時間』が体力・通貨・経験値を兼ねるサバイバルシューターの設計",
@@ -5955,7 +5851,8 @@
    "source": "株式会社Colorful Palette（採用ページ）",
    "note": "対象：卒年不問のプランナー志望／書類→面接→課題選考／オンライン不可",
    "reminded": [
-    7
+    7,
+    3
    ]
   },
   {
@@ -10464,16 +10361,113 @@
    "source": "80.lv（Funday Games ディレクターへのインタビュー）",
    "note": "「核になる動詞」からステージとルールを決める考え方が分かる",
    "reminded": []
+  },
+  {
+   "id": "f63c4d8b71c53fa6",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "title": "OpenAIが2週間でゲーム2本を試作。AIに3D素材とUE5の破壊物理まで任せた記録",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-22",
+   "slot": "10",
+   "deadline": null,
+   "source": "OpenAI",
+   "note": "AIにどこまで任せ、人はどこを直すのか。2週間2本の中身が分かる",
+   "reminded": []
+  },
+  {
+   "id": "945597f48594e545",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "title": "Claude Opus 5.6とSonnet 5.6が登場。価格据え置きで、Sonnetは無料プランの標準に",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-22",
+   "slot": "10",
+   "deadline": null,
+   "source": "Anthropic",
+   "note": "料金・無料枠・思考オンの変更点を、使い分けの目線で押さえる",
+   "reminded": []
+  },
+  {
+   "id": "515dc3851df48177",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "title": "AIエージェント用「スキル」に偽物が約9,100件。人気ランキングを乗っ取る攻撃",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-22",
+   "slot": "10",
+   "deadline": null,
+   "source": "JFrog Security Research",
+   "note": "人気だから安全、は通用しない。スキルを入れる前の3つの確認",
+   "reminded": []
+  },
+  {
+   "id": "a223bb564640b989",
+   "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+   "title": "JetBrainsが新IDE「Focus」を発表。基本無料で、AIエージェントを標準搭載",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-22",
+   "slot": "10",
+   "deadline": null,
+   "source": "Publickey",
+   "note": "来年の開発環境の選択肢が増える。無料の範囲と時期を先に押さえる",
+   "reminded": []
+  },
+  {
+   "id": "f4ac9bd1297d9492",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
+   "title": "AIで職を離れる人、残って役割が変わる人、燃え尽きる人。開発者の3つの選択",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-22",
+   "slot": "10",
+   "deadline": null,
+   "source": "@IT（Deep Insider）",
+   "note": "進路に迷ったら。AI時代の「楽しさ」と「意味」を整理する3つの視点",
+   "reminded": []
+  },
+  {
+   "id": "3724042aee2108d2",
+   "url": "https://www.4gamer.net/games/052/G105282/20261221049/",
+   "title": "NPCの群衆に紛れる『OUTLIER』が10万本突破。「だるまさんがころんだ」モードも追加",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-22",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer",
+   "note": "核のルールを1つだけ変えて駆け引きを増やす。足し方の手本になる",
+   "reminded": []
+  },
+  {
+   "id": "df45e1258b43851e",
+   "url": "https://automaton-media.com/articles/newsjp/20261221-486255/",
+   "title": "アルファ版から約2年半。『OPERATOR』が同接約6000人で過去最高、ベータへ移行",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-22",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "2年半かけて伸びた理由。1つのこだわりを更新で深め続ける強さ",
+   "reminded": []
+  },
+  {
+   "id": "964a175aaa75f01d",
+   "url": "https://automaton-media.com/articles/newsjp/20261221-486348/",
+   "title": "『Beatblock』が正式リリース。約1年の早期アクセスで好評率97%、譜面を作って共有できる",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-22",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "体験版→早期アクセス→正式版。反応を見ながら育てる手順がそのまま学べる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261122-10-091547",
-   "slot": "10",
-   "date": "2026-11-22",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261122-17-161807",
    "slot": "17",
@@ -11515,6 +11509,13 @@
    "slot": "learn",
    "date": "2026-12-22",
    "count": 12,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261222-10-091552",
+   "slot": "10",
+   "date": "2026-12-22",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -13977,6 +13978,27 @@
    "area": "shader",
    "theme": "HLSLの関数とHLSL 2021の言語機能",
    "date": "2026-12-21"
+  },
+  {
+   "term": "std::priority_queue",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "優先度付きキューとヒープ",
+   "date": "2026-12-22"
+  },
+  {
+   "term": "push_heap / pop_heap",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "優先度付きキューとヒープ",
+   "date": "2026-12-22"
+  },
+  {
+   "term": "pop_heap と back() で move-only 要素を取り出す",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "優先度付きキューとヒープ",
+   "date": "2026-12-22"
   }
  ],
  "quiz": [
