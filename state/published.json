@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "2a46e6db1011d889",
-   "url": "https://zenn.dev/hiromoo/articles/reading-less-preparing-more",
-   "title": "「コードを真面目に読まなくなった」。AIに任せる時に先に決めておく4つの前提",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-18",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn（はてなブックマークでも話題）",
-   "note": "AIに任せる前に何を決めるか。頼み方の型がそのまま使える",
-   "reminded": []
-  },
-  {
-   "id": "dc2d110ac16cdf9c",
-   "url": "https://zenn.dev/mizchi/articles/odin-introduction-guide",
-   "title": "Zenn上位に入ったOdin言語入門。アロケータやSoAなど、エンジン開発者向けの機能を整理",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-18",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn（トレンド入り）",
-   "note": "アロケータとSoAを実コードで見て、エンジン開発の基礎を学べる",
-   "reminded": []
-  },
-  {
-   "id": "9f5bd94492c8fe42",
-   "url": "https://80.lv/articles/behind-the-incredible-new-tech-and-systems-rockstar-built-to-make-gta-6-feel-alive/",
-   "title": "『GTA 6』を「生きた街」にする仕掛け：連動するアニメ・音・天候・警察",
-   "category": "programmer",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "learn",
-   "deadline": null,
-   "source": "80 Level（Rockstar 開発陣の発言をまとめた記事）",
-   "note": "機能そのものより「機能同士の連動」が設計の肝。自作ゲームにも持ち帰れる視点。",
-   "reminded": []
-  },
-  {
-   "id": "3486df46b6529689",
-   "url": "https://unity.com/blog/how-to-playtest-your-first-video-game",
-   "title": "初めてのプレイテスト入門：質問は2つ、テスターは3〜5人、見守るだけで直す",
-   "category": "planner",
-   "importance": 4,
-   "date": "2026-11-19",
-   "slot": "learn",
-   "deadline": null,
-   "source": "Unity 公式ブログ",
-   "note": "企画に活かせる視点：直す前に「3 人が同じ所で詰まったか」を確かめる。",
-   "reminded": []
-  },
-  {
-   "id": "b8930a9a56df63fc",
-   "url": "https://newsletter.posthog.com/p/decision-models",
-   "title": "「何でもLLM」をやめる。PostHogが使う『判断モデル』で呼び出しを98.7%減らした話",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-19",
-   "slot": "10",
-   "deadline": null,
-   "source": "PostHog Newsletter（Hacker Newsで話題）",
-   "note": "LLMに投げる前に「二択で足りないか」を疑う。コストを桁違いに下げる設計の実例",
-   "reminded": []
-  },
-  {
-   "id": "af1852b4c46dc30e",
-   "url": "https://huggingface.co/blog/moe-expert-streaming",
-   "title": "1800億パラメータのMoEを32GBのMacで動かす。「必要な専門家だけSSDから読む」仕組み",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-19",
-   "slot": "10",
-   "deadline": null,
-   "source": "Hugging Face Blog",
-   "note": "大型モデルが小さなPCで動く理由が、ゲームのストリーミングと同じ発想で分かる",
-   "reminded": []
-  },
-  {
-   "id": "abe03c170f0b92ca",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-   "title": "Google「Genie 4」が使える状態に。遊びながら文章で世界を書き換えられるワールドモデル",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "10",
-   "deadline": null,
-   "source": "Google公式ブログ",
-   "note": "遊びながら世界を書き換えられる新しい作り方。企画の試作にどこまで使えるかが見える",
-   "reminded": []
-  },
-  {
-   "id": "b2c084a412751371",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-   "title": "Google「Gemini 4 Neon」登場。中位モデルが『安く速い司令塔』になる設計",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "10",
-   "deadline": null,
-   "source": "Google公式ブログ",
-   "note": "上位・中位・小型の使い分けと、料金表の読み方が分かる",
-   "reminded": []
-  },
-  {
    "id": "70cc8a0a1d314807",
    "url": "https://www.radixark.com/blog/daisyrose-27b",
    "title": "1,200問のRLで27Bモデルのターミナル操作が5.6%→12.0%に。ズルで解けるタスクを直す工夫",
@@ -10465,16 +10361,113 @@
    "source": "ファミ通.com",
    "note": "一言で伝わる企画の作り方。体験版で骨組みを観察できる",
    "reminded": []
+  },
+  {
+   "id": "950b4aa2351290d5",
+   "url": "https://google.github.io/GNM/body/index.html",
+   "title": "Googleが3D人体モデル「GNM Body」を公開。骨格・体格・表情を数値で動かせる",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-23",
+   "slot": "17",
+   "deadline": null,
+   "source": "Google GNM 公式ドキュメント",
+   "note": "人体を数値で作る仕組みが、無料のデモで触って分かる",
+   "reminded": []
+  },
+  {
+   "id": "e7b9bb265359223b",
+   "url": "https://unity.com/blog/what-is-a-roguelike-game",
+   "title": "ローグライクの作り方を5ステップで。「ローグライク」と「ローグライト」の違いも整理",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Blog",
+   "note": "最初の1本の企画を、5項目・1ページに落とし込める",
+   "reminded": []
+  },
+  {
+   "id": "a5cb5e940bbc2d0c",
+   "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
+   "title": "DX12でGPU上のニューラル推論が正式対応に。Nanite物体をレイトレに載せる『Gears』の工夫も",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "17",
+   "deadline": null,
+   "source": "NVIDIA Technical Blog",
+   "note": "シェーダーでニューラルネットを動かす時代の入り口が分かる",
+   "reminded": []
+  },
+  {
+   "id": "11d800b866380db4",
+   "url": "https://80.lv/articles/you-can-do-everything-right-and-your-indie-game-can-still-fail/",
+   "title": "「全部正しくやっても失敗する」インディー販売の現実。ウィッシュリスト14万で3年後レビュー約700本",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "17",
+   "deadline": null,
+   "source": "80 Level（Michal Napora氏の寄稿）",
+   "note": "売れなかった理由を、数字で冷静に見る視点が身につく",
+   "reminded": []
+  },
+  {
+   "id": "8898e8e5e219a987",
+   "url": "https://qiita.com/t0hara/items/0aa155c9add2c6bf0a36",
+   "title": "Claude Codeへの「訂正」をCLAUDE.mdに育てる。セッション記録から暗黙知を拾う仕組み",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "同じ説明を繰り返す前に、訂正を1行のルールに変えてみる",
+   "reminded": []
+  },
+  {
+   "id": "7ee6d406ea168b7a",
+   "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+   "title": "13年もののRailsをCodexでGoへ。約2.5時間で本番稼働させた「確かめ方」の記録",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn",
+   "note": "AIの成果物を信じていい根拠の作り方が、具体的に分かる",
+   "reminded": []
+  },
+  {
+   "id": "f89728ee6697cfe3",
+   "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261223",
+   "title": "テストの「実行→分類→修正→再実行」をAIに回させる。食べログQAの半年間の記録",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "17",
+   "deadline": null,
+   "source": "Tabelog Tech Blog",
+   "note": "AIに任せる範囲と、人が止める場所の決め方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "2bab92e0c3778ab5",
+   "url": "https://howtomarketagame.com/2023/09/28/the-missing-middle-in-game-development/",
+   "title": "最初の1本は小さく作る。Chris Zukowskiが説く「中くらいのゲーム」の考え方（The Missing Middle）",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-23",
+   "slot": "17",
+   "deadline": null,
+   "source": "How To Market A Game（Chris Zukowski）",
+   "note": "最初の1本の大きさを決める前に、一度は読んでおきたい",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261123-17-161703",
-   "slot": "17",
-   "date": "2026-11-23",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261123-special-181509",
    "slot": "special",
@@ -11514,6 +11507,13 @@
   {
    "branch": "claude/inbox-20261223-10-091527",
    "slot": "10",
+   "date": "2026-12-23",
+   "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261223-17-161603",
+   "slot": "17",
    "date": "2026-12-23",
    "count": 8,
    "status": "ok"
@@ -14061,6 +14061,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "値の入れ替えと置き換え",
+   "date": "2026-12-23"
+  },
+  {
+   "term": "コピーキュー（コピー専用コマンドキュー）",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "コピーキューとマルチエンジン",
+   "date": "2026-12-23"
+  },
+  {
+   "term": "キュー間のフェンス同期（Signal / Wait）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "コピーキューとマルチエンジン",
+   "date": "2026-12-23"
+  },
+  {
+   "term": "複数キューのリソース状態ルール（COMMONへの減衰）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "コピーキューとマルチエンジン",
    "date": "2026-12-23"
   }
  ],
