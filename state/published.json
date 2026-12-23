@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "70cc8a0a1d314807",
-   "url": "https://www.radixark.com/blog/daisyrose-27b",
-   "title": "1,200問のRLで27Bモデルのターミナル操作が5.6%→12.0%に。ズルで解けるタスクを直す工夫",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "10",
-   "deadline": null,
-   "source": "RadixArk（Hacker Newsで話題）",
-   "note": "AIの調整で大事なのは数より「ズルできない問題」。評価の作り方の実例",
-   "reminded": []
-  },
-  {
-   "id": "324c1d550dc1a754",
-   "url": "https://automaton-media.com/articles/newsjp/20261118-479841/",
-   "title": "『Phasmophobia』が11/24に大型アプデ。早期アクセス中にUnity 6へ移行",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-19",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "人気作がなぜ今Unity 6へ移るのか。エンジン更新の判断を考える材料",
-   "reminded": []
-  },
-  {
-   "id": "47daa7918bf186e0",
-   "url": "https://www.4gamer.net/games/059/G105953/20261118046/",
-   "title": "バックパック配置で自動戦闘する『Dungeonbound』がSteamで配信。融合は10万通り超",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "10",
-   "deadline": null,
-   "source": "4Gamer.net",
-   "note": "操作ではなく「配置」で勝負する設計。小さな作品の核の作り方が分かる",
-   "reminded": []
-  },
-  {
-   "id": "7d7623ce3655a94e",
-   "url": "https://automaton-media.com/articles/newsjp/20261118-479848/",
-   "title": "プログラムにゲームを遊ばせる『Videogame Automation Engineer』、2027年3月4日発売",
-   "category": "industry",
-   "importance": 2,
-   "date": "2026-11-19",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "ゲームを「入力→判断→操作」に分解して見る目が養える、新しい企画の例",
-   "reminded": []
-  },
-  {
-   "id": "fd7de6910c91f0e5",
-   "url": "https://www.4gamer.net/games/991/G999110/20261118023/",
-   "title": "韓国「G-STAR 2026」が11/19開幕。インディー枠とUnity AI Game Jamも併設",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "10",
-   "deadline": null,
-   "source": "4Gamer.net（GAMEVUの記事を翻訳）",
-   "note": "アジア最大級の展示会。インディーの動向と物語の講演を、配信でも追える",
-   "reminded": []
-  },
-  {
    "id": "c8676ae607661c38",
    "url": "https://www.jacktollenaar.top/articles/split-rc.html",
    "title": "3Dラジアンスカスケードを疎なプローブで軽くする。Split RCの設計メモ",
@@ -10465,16 +10400,74 @@
    "source": "How To Market A Game（Chris Zukowski）",
    "note": "最初の1本の大きさを決める前に、一度は読んでおきたい",
    "reminded": []
+  },
+  {
+   "id": "7b84f4fb2018f3b9",
+   "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+   "title": "『Baldur's Gate II』はなぜ巨大化し、なぜ削られたか。1年半の開発とクランチの顛末",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-23",
+   "slot": "22",
+   "deadline": null,
+   "source": "The Digital Antiquarian（Hacker Newsで話題）",
+   "note": "「全部入り」を目指した続編が、なぜ削られて名作になったか。スコープ管理の教科書",
+   "reminded": []
+  },
+  {
+   "id": "c0b0a2bec2e76199",
+   "url": "https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9",
+   "title": "「技術者倫理のないバイブコーダー」論。公開前に確認したい6項目をQiitaで整理",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（@Michinosuke／はてブでも話題）",
+   "note": "作品を公開する前に何を確かめる？ AI時代の個人開発者が踏みやすい落とし穴",
+   "reminded": []
+  },
+  {
+   "id": "14c62eb155a87023",
+   "url": "https://qiita.com/Rocky_X/items/6509e522d216505ab54a",
+   "title": "ClaudeとBlender MCPで3Dキャラ作成。ほぼ1行の指示で、フクロウが5分弱で完成",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（@Rocky_X）",
+   "note": "絵が苦手でも3Dに触れられる？ 生成コードを読めば、Blenderの仕組みも見えてくる",
+   "reminded": []
+  },
+  {
+   "id": "9a3a9583fcb06993",
+   "url": "https://www.nintendo.com/jp/topics/article/b9883556-911d-4859-b695-3bbcad7d6aed",
+   "title": "ZUNとトビー・フォックスの対談第2回。ストーリーが先か、音楽が先か、戦闘曲をどう合わせるか",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "22",
+   "deadline": null,
+   "source": "任天堂「Hello! インディー」（はてブで話題）",
+   "note": "音楽と物語、どちらを先に作る？ 個人制作の第一人者2人が見ている「合わせ方」",
+   "reminded": []
+  },
+  {
+   "id": "fa506345b10d5b58",
+   "url": "https://automaton-media.com/articles/newsjp/20261223-486607/",
+   "title": "Notchが「AI拒絶」から一転。バイブコーディングで作ったゲームジャム作品『santasfactory』",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-23",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "人の手で作る所とAIに任せる所の線引き。ゲームジャムで試せる分担のヒント",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261123-22-211643",
-   "slot": "22",
-   "date": "2026-11-23",
-   "count": 11,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261124-learn-063430",
    "slot": "learn",
@@ -11516,6 +11509,13 @@
    "slot": "special",
    "date": "2026-12-23",
    "count": 4,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261223-22-211501",
+   "slot": "22",
+   "date": "2026-12-23",
+   "count": 5,
    "status": "ok"
   }
  ],
@@ -14082,6 +14082,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "コピーキューとマルチエンジン",
+   "date": "2026-12-23"
+  },
+  {
+   "term": "クアッドとヘルパーレーン",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "クアッド（2×2ピクセル）とヘルパーレーン",
+   "date": "2026-12-23"
+  },
+  {
+   "term": "QuadReadAcrossX / QuadReadAcrossY",
+   "level": "発展",
+   "area": "shader",
+   "theme": "クアッド（2×2ピクセル）とヘルパーレーン",
+   "date": "2026-12-23"
+  },
+  {
+   "term": "QuadReadLaneAt とコンピュートシェーダーでのクアッド（SM 6.6）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "クアッド（2×2ピクセル）とヘルパーレーン",
    "date": "2026-12-23"
   }
  ],
@@ -18217,7 +18238,7 @@
   "feeling": 210,
   "prompt": 210
  },
- "last_daily_mail": "2026-12-22",
+ "last_daily_mail": "2026-12-23",
  "specials": [
   {
    "date": "2026-11-16",
