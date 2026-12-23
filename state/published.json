@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "843fbf4e1540613e",
-   "url": "https://80.lv/articles/creating-real-time-desert-temple-environment-in-unreal-engine-5/",
-   "title": "UE5で砂漠の神殿を作る：RGBマスクとRVTで「汚れ」を載せる実践メイキング",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-18",
-   "slot": "17",
-   "deadline": null,
-   "source": "80 Level（Marc Castells氏インタビュー）",
-   "note": "学べること：素材と汚れを効率よく載せる制作の流れ",
-   "reminded": []
-  },
-  {
-   "id": "8a2018352f18168b",
-   "url": "https://zenn.dev/enterprise_ai/articles/1b1f34af88fb8f",
-   "title": "AIに任せる度合いを変えて270回実測。「承認」は何を止められて、何を止められないか",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-18",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "試すならこうする：メモに「確認済み／仮説」を分けて書く",
-   "reminded": []
-  },
-  {
-   "id": "2f1cd0b092d36ae5",
-   "url": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2156976.html",
-   "title": "「東京駅を空撮して」の一言からBlender CGと動画へ。AIに3Dツールを操作させた実録",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-18",
-   "slot": "17",
-   "deadline": null,
-   "source": "PC Watch（西川和久の不定期コラム）",
-   "note": "試すならこうする：範囲を絞って静止画1枚から",
-   "reminded": []
-  },
-  {
-   "id": "807f63d9fa7a4341",
-   "url": "https://lostgarden.com/2012/04/30/loops-and-arcs/",
-   "title": "ゲームを「繰り返す輪」と「一度きりの弧」に分けて考える。Lost Gardenの『Loops and Arcs』",
-   "category": "classic",
-   "importance": 5,
-   "date": "2026-11-18",
-   "slot": "17",
-   "deadline": null,
-   "source": "Lost Garden（Daniel Cook）",
-   "note": "今も効く理由：自分の企画を一瞬で分解できる物差し",
-   "reminded": []
-  },
-  {
-   "id": "83ac0c7b381e46a3",
-   "url": "https://automaton-media.com/articles/newsjp/20261118-479880/",
-   "title": "YouTube200万再生でも初週474本。「バズる前にSteamページを」と語る個人開発者の振り返り",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-18",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON（開発者のReddit投稿を紹介）",
-   "note": "バズってから慌てない。発売前にやるべき準備が数字で分かる",
-   "reminded": []
-  },
-  {
-   "id": "ca29583db5f1742a",
-   "url": "https://automaton-media.com/articles/newsjp/20261118-479857/",
-   "title": "Steamで約2200万円、Epicでは約15万円。同じゲームで約150倍の差が出た理由",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-18",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON（Xでの開発者の発言を紹介）",
-   "note": "どのストアで出すか。手数料より先に見るべきものが分かる",
-   "reminded": []
-  },
-  {
-   "id": "398785dbcba0f2a4",
-   "url": "https://automaton-media.com/articles/newsjp/20261118-479914/",
-   "title": "AI推奨の4日間ジャムで、AI不使用の1本が人気トップに。見えてきた「人気順」の読み方",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-18",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON（開発者のXの投稿を紹介）",
-   "note": "AIの是非より、4日間で遊びの核を絞る発想が参考になる",
-   "reminded": []
-  },
-  {
-   "id": "6e090bb95c89cabb",
-   "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
-   "title": "AIでコードは3割増え、レビュー待ちは約5割増え。ハーバード大の研究が示す「詰まり先」",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-18",
-   "slot": "22",
-   "deadline": null,
-   "source": "ComplexDiscovery（Hacker Newsで話題）",
-   "note": "AIで書く量が増えた後、本当に詰まる場所が数字で分かる",
-   "reminded": []
-  },
-  {
    "id": "2a46e6db1011d889",
    "url": "https://zenn.dev/hiromoo/articles/reading-less-preparing-more",
    "title": "「コードを真面目に読まなくなった」。AIに任せる時に先に決めておく4つの前提",
@@ -10465,16 +10361,113 @@
    "source": "X で話題（Togetter）",
    "note": "判定ツールは万能ではない。作った過程を残す大切さが分かる",
    "reminded": []
+  },
+  {
+   "id": "95e397d80db3eb77",
+   "url": "https://zenn.dev/sdb_blog/articles/ai-politeness-persona",
+   "title": "丁寧に頼む？ 失礼に頼む？ Claudeの正答率が変わるか1500回の実験で検証",
+   "category": "ai",
+   "importance": 5,
+   "date": "2026-12-23",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn（SDB tech blog）",
+   "note": "「失礼に頼むと賢くなる説」を1500回で検証。結果は意外な形に",
+   "reminded": []
+  },
+  {
+   "id": "4b67371e018a0b7e",
+   "url": "https://qiita.com/KyoyaNishida/items/2456b6a79bdca11a61b1",
+   "title": "わざと暴走させた生成AIの課金に4分で気づく。New Relicでのコスト監視を試した記録",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-23",
+   "slot": "10",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "AIを組み込む作品を作るなら必読。課金の暴走を試して学べる",
+   "reminded": []
+  },
+  {
+   "id": "ae11dba532412ead",
+   "url": "https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/",
+   "title": "文章だけで3Dプリント用データまで作る「Claude 3D Builds」を実機で検証",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "10",
+   "deadline": null,
+   "source": "DevelopersIO（クラスメソッド）",
+   "note": "AIの見積もりを実物で検算。信じてよい所と疑う所が分かる",
+   "reminded": []
+  },
+  {
+   "id": "3cf9fd8fd7b4656b",
+   "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
+   "title": "調査・修正・担当者割り当てを役割別のbotに分ける。Ubieの脆弱性対応の自動化",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn（Ubie）",
+   "note": "AIに任せるほど効く、役割分担と権限の切り方",
+   "reminded": []
+  },
+  {
+   "id": "9abb0b39a263d1d6",
+   "url": "https://www.4gamer.net/games/999/G999905/20261222029/",
+   "title": "ゲームの売上金が銀行で受け取れない「デバンキング」。IGDA日本が12/31まで実態調査",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-23",
+   "slot": "10",
+   "deadline": "2026-12-31",
+   "source": "4Gamer.net",
+   "note": "売上が入金されない問題。個人で売る人は知っておきたい",
+   "reminded": []
+  },
+  {
+   "id": "b9633f02350c035d",
+   "url": "https://automaton-media.com/articles/newsjp/20261222-486453/",
+   "title": "「アクションゲームツクール G」Ver.2.2。Godot製で最大8人オンラインと物理演算に対応",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "物理もオンラインもノーコードで試せる。Godotの入口にもなる",
+   "reminded": []
+  },
+  {
+   "id": "0e5ebab0418dce34",
+   "url": "https://www.famitsu.com/article/202612/98265",
+   "title": "マウスで「スクラッチ」するDJ音ゲー『One More Mix』。4日でクラファン190万円、体験版も公開",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-23",
+   "slot": "10",
+   "deadline": null,
+   "source": "ファミ通.com",
+   "note": "操作の新しさと体験版。クラファンが伸びた理由を読み解ける",
+   "reminded": []
+  },
+  {
+   "id": "c86e8f89c2ee6a57",
+   "url": "https://www.famitsu.com/article/202612/98203",
+   "title": "自分の指がライフになるホラーローグライト『FFFF』。1月5日発売、体験版あり",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-23",
+   "slot": "10",
+   "deadline": null,
+   "source": "ファミ通.com",
+   "note": "一言で伝わる企画の作り方。体験版で骨組みを観察できる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261123-10-091518",
-   "slot": "10",
-   "date": "2026-11-23",
-   "count": 7,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261123-17-161703",
    "slot": "17",
@@ -11516,6 +11509,13 @@
    "slot": "learn",
    "date": "2026-12-23",
    "count": 11,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261223-10-091527",
+   "slot": "10",
+   "date": "2026-12-23",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -14041,6 +14041,27 @@
    "area": "shader",
    "theme": "プリプロセッサとシェーダーバリアント",
    "date": "2026-12-22"
+  },
+  {
+   "term": "std::swap（値の入れ替え）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "値の入れ替えと置き換え",
+   "date": "2026-12-23"
+  },
+  {
+   "term": "std::exchange（古い値を返して置き換える）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "値の入れ替えと置き換え",
+   "date": "2026-12-23"
+  },
+  {
+   "term": "ADLによる独自 swap と ranges::swap",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "値の入れ替えと置き換え",
+   "date": "2026-12-23"
   }
  ],
  "quiz": [
