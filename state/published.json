@@ -1,19 +1,6 @@
 {
  "items": [
   {
-   "id": "c8676ae607661c38",
-   "url": "https://www.jacktollenaar.top/articles/split-rc.html",
-   "title": "3Dラジアンスカスケードを疎なプローブで軽くする。Split RCの設計メモ",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-19",
-   "slot": "17",
-   "deadline": null,
-   "source": "Jack Tollenaar の個人ブログ（Graphics Programming weekly #463 掲載）",
-   "note": "疎なプローブでGIを軽くする発想が学べる",
-   "reminded": []
-  },
-  {
    "id": "bc54e0a74f603948",
    "url": "https://cgworld.jp/article/339-animecg-reborn01.html",
    "title": "『THE RIBBON HERO』の巨大怪獣はこう作る。着ぐるみ感を出すリグと、引き・寄りのアセット分け",
@@ -10465,16 +10452,22 @@
    "source": "AUTOMATON",
    "note": "人の手で作る所とAIに任せる所の線引き。ゲームジャムで試せる分担のヒント",
    "reminded": []
+  },
+  {
+   "id": "996af65163f1d1dd",
+   "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+   "title": "Steamが2027年2月の「Next Fest」を中止し、代わりの第三者イベントも不承認に：デモ公開を「イベント頼み」にしない企画の考え方",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Game Developer（Steamworksドキュメントと照合）",
+   "note": "企画に活かせる視点：公開計画は特定のイベントに頼らず、自分の作品を「狭いテーマ」で説明できるようにしておく",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261124-learn-063430",
-   "slot": "learn",
-   "date": "2026-11-24",
-   "count": 14,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261124-10-091612",
    "slot": "10",
@@ -11516,6 +11509,13 @@
    "slot": "22",
    "date": "2026-12-23",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261224-learn-063726",
+   "slot": "learn",
+   "date": "2026-12-24",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -18061,6 +18061,90 @@
    "track": "planner",
    "level": "基礎",
    "q": "日本の家庭用ゲームの年齢別レーティング制度「CERO」の区分と対象年齢の組み合わせとして、正しいのは？"
+  },
+  {
+   "id": "e5b3a07d9ff3",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "生ポインタを持つクラスのムーブコンストラクタを、次のように書いた（必要なヘッダーはインクルード済み、C++14 以降）。最後の行のあと、a.p と b.p の状態として正しいのは？"
+  },
+  {
+   "id": "fa7083835fe9",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次の HLSL コードを実行したあとの a、b、c の値の組み合わせとして正しいのは？"
+  },
+  {
+   "id": "58bf73c2ae07",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "DX12 で、D3D12_DESCRIPTOR_HEAP_TYPE_CBV_SRV_UAV のディスクリプタヒープを作った。先頭から数えて 5 つ先（添字 5）のディスクリプタに "
+  },
+  {
+   "id": "9dadd6cf8f1f",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "複数のメッシュを、1 本の大きな頂点バッファと 1 本の大きなインデックスバッファにまとめて持っている。メッシュ B の頂点は頂点バッファの 100 番目から、B のインデックスは"
+  },
+  {
+   "id": "8da5f27edc56",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "視錐台カリングで、球と 1 枚の平面を判定する。平面は単位法線 n と定数 d で n·p + d = 0 と表し、n·p + d > 0 の側を「視錐台の内側」とする。n = ("
+  },
+  {
+   "id": "2cb5f17d3dd4",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "原点 O から +x 方向の単位ベクトル D = (1, 0, 0) へレイを飛ばす。中心 (5, 1, 0)、半径 2 の球と最初に交わるまでの距離 t は？（小数第 2 位まで"
+  },
+  {
+   "id": "21ae1514fb91",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "画面上で 1 ピクセルにも満たないほど小さい三角形を大量に描くと、三角形の数のわりに GPU が遅くなりやすい。主な理由として正しいのは？"
+  },
+  {
+   "id": "4d85195e0516",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "アーキタイプ型の ECS（同じコンポーネント構成のエンティティを、同じチャンクにまとめて並べる方式）で、全エンティティを走査するシステムの途中に「HP が 0 のエンティティを破棄"
+  },
+  {
+   "id": "034cfa35598e",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み、C++11 以降）"
+  },
+  {
+   "id": "12b614014872",
+   "topic": "design",
+   "track": "planner",
+   "level": "応用",
+   "q": "ドロップ率 5% のレアアイテムがある。1 回ごとに独立して抽選される（前の結果は次に影響しない）とき、プレイヤーが 20 回挑戦して 1 個以上手に入る確率と、設計上言えることの"
+  },
+  {
+   "id": "8165284222ea",
+   "topic": "level",
+   "track": "planner",
+   "level": "発展",
+   "q": "レベルデザインの「ハブ＆スポーク型」（中央の拠点から複数のエリアへ道が伸び、エリアを攻略したら拠点へ戻る構造）の特徴として、もっとも適切なのは？"
+  },
+  {
+   "id": "21b300ea48cf",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "発展",
+   "q": "あるゲームの物語は「命の重さ」を訴えているが、遊びのほうは、敵を倒せば倒すほど経験値や報酬が増える設計になっている。遊び（メカニクス）と物語のメッセージが食い違い、没入を妨げるこの"
   }
  ],
  "themes": [
@@ -18227,16 +18311,20 @@
   {
    "date": "2026-12-23",
    "title": "ことばが通じない"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "ひとりぶんの席"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 212,
-  "mechanic": 212,
-  "theme": 212,
-  "constraint": 212,
-  "feeling": 210,
-  "prompt": 210
+  "genre": 217,
+  "mechanic": 217,
+  "theme": 217,
+  "constraint": 217,
+  "feeling": 215,
+  "prompt": 215
  },
  "last_daily_mail": "2026-12-23",
  "specials": [
