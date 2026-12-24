@@ -1,19 +1,6 @@
 {
  "items": [
   {
-   "id": "2b96ca2faed3b042",
-   "url": "https://80.lv/articles/this-spider-man-simulation-brings-back-memories-of-sticky-wall-crawler-toys/",
-   "title": "Houdiniで「壁に貼りつくスパイダーマン」を作る。Vellumのゼリー風シミュレーション手順",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-20",
-   "slot": "17",
-   "deadline": null,
-   "source": "80.lv（Duncan Tune さんのメイキング）",
-   "note": "重い物理はプロキシで回して、あとで高精細モデルへ戻す設計が学べる",
-   "reminded": []
-  },
-  {
    "id": "636176eba07637ff",
    "url": "https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962",
    "title": "約150行のPythonでAgent Harnessを自作する。「LLM＋ループ＋ツール＋安全策」の最小構成",
@@ -10461,16 +10448,22 @@
    "source": "コンテスト情報サイト「公募ガイド」掲載の募集要項",
    "note": "資格不問／ゲームソフト部門は1/6締切／プレイ映像と企画書をGigaFile便で提出",
    "reminded": []
+  },
+  {
+   "id": "002c2eb86e9cf37d",
+   "url": "https://www.4gamer.net/games/034/G103463/20261224030/",
+   "title": "『イントゥ・ザ・デッド：ダーケスト・デイズ』に見る「長く持たない拠点」の設計：物資は一度きり、安全地帯もいずれ手放す",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-25",
+   "slot": "learn",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "企画に活かせる視点：資源は減り、安全地帯は続かない。そこから生まれる判断",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261125-learn-063711",
-   "slot": "learn",
-   "date": "2026-11-25",
-   "count": 13,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261125-10-091531",
    "slot": "10",
@@ -11512,6 +11505,13 @@
    "slot": "22",
    "date": "2026-12-24",
    "count": 10,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261225-learn-063632",
+   "slot": "learn",
+   "date": "2026-12-25",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -18204,6 +18204,90 @@
    "track": "planner",
    "level": "発展",
    "q": "あるゲームの物語は「命の重さ」を訴えているが、遊びのほうは、敵を倒せば倒すほど経験値や報酬が増える設計になっている。遊び（メカニクス）と物語のメッセージが食い違い、没入を妨げるこの"
+  },
+  {
+   "id": "d7842c636053",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "48170f421b36",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "d93a7289e7ad",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "DirectX 12 で、ピクセルシェーダーが使うサンプラー 6 個を「静的サンプラー（static sampler）」としてルートシグネチャに定義した。正しい説明は？"
+  },
+  {
+   "id": "2c2a8c19f53e",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "幅 100 ピクセル、高さ 100 ピクセルの DXGI_FORMAT_R8G8B8A8_UNORM テクスチャのデータを、アップロードバッファ経由で CopyTextureReg"
+  },
+  {
+   "id": "1b13e577ba9c",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のピクセルシェーダーで、テクスチャの α が「ちょうど 0.5」のピクセルと「0.3」のピクセルは、それぞれどうなる？（浮動小数点の誤差は考えない）"
+  },
+  {
+   "id": "4e11cb323746",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "コンピュートシェーダーが [numthreads(4, 4, 2)] で宣言されている。SV_GroupThreadID が (x, y, z) = (1, 2, 1) のスレッド"
+  },
+  {
+   "id": "883eafa77d71",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "コンポーネントを隙間なく詰めた配列（dense array）で管理している。削除は「末尾の要素を空いたスロットへ移して、サイズを 1 減らす（swap-and-pop）」で行い、エ"
+  },
+  {
+   "id": "9ffbf1c03ba0",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "物理シミュレーションで、次のコードを 1 回だけ実行した。実行前は x = 100.0、v = 0.0、a = -10.0、dt = 0.1 である。実行後の x は？（浮動小数点"
+  },
+  {
+   "id": "183b38d50396",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "ログを 10 万行、ファイルへ出力するループで、std::endl を '\\n' に変えると速くなることが多い。その理由として正しいのは？（コードは std::cout << i "
+  },
+  {
+   "id": "54274a2922a5",
+   "topic": "level",
+   "track": "planner",
+   "level": "応用",
+   "q": "アクションゲームで、プレイヤーを敵 8 体が取り囲み、全員が好きなタイミングで攻撃してくる戦闘がある。テスターの多くが「何が当たったのか分からない」「理不尽」と感じた。敵の強さ（H"
+  },
+  {
+   "id": "8bab0c7534f3",
+   "topic": "ux",
+   "track": "planner",
+   "level": "応用",
+   "q": "アクションゲームの戦闘中に、「フレンドからの招待」「ミッション達成」「アイテムを拾った」といった通知が、画面の中央にポップアップで次々と出て、操作の邪魔になっていると指摘された。改"
+  },
+  {
+   "id": "a17ace880509",
+   "topic": "biz",
+   "track": "planner",
+   "level": "発展",
+   "q": "日本の運営型ゲームのガチャについて、消費者庁の考え方に沿った説明として正しいのは？"
   }
  ],
  "themes": [
@@ -18374,16 +18458,20 @@
   {
    "date": "2026-12-24",
    "title": "ひとりぶんの席"
+  },
+  {
+   "date": "2026-12-25",
+   "title": "二番目に大きい"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 217,
-  "mechanic": 217,
-  "theme": 217,
-  "constraint": 217,
-  "feeling": 215,
-  "prompt": 215
+  "genre": 222,
+  "mechanic": 222,
+  "theme": 222,
+  "constraint": 222,
+  "feeling": 220,
+  "prompt": 220
  },
  "last_daily_mail": "2026-12-24",
  "specials": [
