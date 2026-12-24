@@ -1,136 +1,6 @@
 {
  "items": [
   {
-   "id": "aa56e3299971790e",
-   "url": "https://www.gamedeveloper.com/marketing/why-greenlighting-dressmaker-wasn-t-an-easy-decision-to-make",
-   "title": "「Dressmaker」はなぜ作られたか：企画段階で「当たらない」と出ていたデータと、Free Lives の3つの検証",
-   "category": "planner",
-   "importance": 4,
-   "date": "2026-11-20",
-   "slot": "learn",
-   "deadline": null,
-   "source": "Game Developer",
-   "note": "「数字が悪いのに進めた」判断の理由から、企画の検証手順を学べる。",
-   "reminded": []
-  },
-  {
-   "id": "b00f82b6db94c2e5",
-   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-   "title": "Gemini APIの「Tool Retrieval」、大量のツールを必要な分だけ読み込ませる",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-20",
-   "slot": "10",
-   "deadline": null,
-   "source": "Google AI Blog",
-   "note": "ツールを増やしても入力が重くならない設計の入口",
-   "reminded": []
-  },
-  {
-   "id": "26341ed927c3a565",
-   "url": "https://qiita.com/Syoitu/items/5bb47c01a8513e52d1b5",
-   "title": "AIエージェントを増やすほど詰まるのは人間。「受付と作業を分ける」など5つの設計パターン",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-20",
-   "slot": "10",
-   "deadline": null,
-   "source": "Qiita",
-   "note": "エージェントを並べる前に読みたい、詰まりの正体と対策",
-   "reminded": []
-  },
-  {
-   "id": "d7587f720ded53d8",
-   "url": "https://zenn.dev/no215/articles/claude-code-one-turn-model-skill",
-   "title": "「1ターンだけ安いモデルに」は逆に高くつく。プロンプトキャッシュがモデルごとに別だから",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-20",
-   "slot": "10",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "安いモデルに切り替えたのに高くなる、その実測と理由",
-   "reminded": []
-  },
-  {
-   "id": "f9d038d9c238b0ad",
-   "url": "https://zenn.dev/port_inc/articles/ff974c7456f4db",
-   "title": "ローカルLLM入門：速度は「メモリ帯域÷モデルサイズ」で見積もれる",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-20",
-   "slot": "10",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "自分のPCで動くモデルを、計算で見積もれるようになる",
-   "reminded": []
-  },
-  {
-   "id": "122be7cf5dd94362",
-   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-   "title": "Claudeがブラックホール物理の未解決問題を2つ解いた。その進め方（複数コピーの二重検算・Lean検証）",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-20",
-   "slot": "10",
-   "deadline": null,
-   "source": "Anthropic Research",
-   "note": "AIに大きな作業を任せるとき、確かめ方まで含めて学べる",
-   "reminded": []
-  },
-  {
-   "id": "6cf1e4ee87d3e6d2",
-   "url": "https://www.famitsu.com/article/202611/94370",
-   "title": "『GTA6』開発陣が語る作り込み：住人の目線で街を設計し、無響室で環境音を録る",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-20",
-   "slot": "10",
-   "deadline": null,
-   "source": "ファミ通",
-   "note": "大作が「理由のある世界」をどう作るか、担当別に分かる",
-   "reminded": []
-  },
-  {
-   "id": "18b955fdca0cb5ff",
-   "url": "https://automaton-media.com/articles/newsjp/20261119-480033/",
-   "title": "『Milki Delivery』が好評率99%。3〜5時間の短編だから、遊びの核を絞れた",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-20",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "短編でヒットした作品から、遊びの核の絞り方を学べる",
-   "reminded": []
-  },
-  {
-   "id": "4a32645ecd169623",
-   "url": "https://automaton-media.com/articles/newsjp/20261119-480066/",
-   "title": "「頂上を目指す」を反転、落下がゴールの『崩落の国』。癖の強い操作感が賛否を分ける",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-20",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "定番の向きを反転させる企画と、操作感のリスクの両面が見える",
-   "reminded": []
-  },
-  {
-   "id": "e265fa0abd7ff07a",
-   "url": "https://www.famitsu.com/article/202611/93171",
-   "title": "『ペルソナ4 リバイバル』開発陣が語る「覚悟」：作業量はP3Rの約1.5倍、BGMは周回で変化",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-20",
-   "slot": "10",
-   "deadline": null,
-   "source": "ファミ通",
-   "note": "リメイクで「変えるもの・守るもの」をどう決めたかが分かる",
-   "reminded": []
-  },
-  {
    "id": "2b96ca2faed3b042",
    "url": "https://80.lv/articles/this-spider-man-simulation-brings-back-memories-of-sticky-wall-crawler-toys/",
    "title": "Houdiniで「壁に貼りつくスパイダーマン」を作る。Vellumのゼリー風シミュレーション手順",
@@ -10461,16 +10331,139 @@
    "source": "Red Blob Games（Amit Patel）",
    "note": "ヘクスマップを作るなら最初に読みたい一本。今も更新される定番",
    "reminded": []
+  },
+  {
+   "id": "95912c3296d91ca9",
+   "url": "https://automaton-media.com/articles/newsjp/20261224-486977/",
+   "title": "『Slay the Spire 2』に「絶対に勝てない」シード。GPUで数兆個を調べて見つかった",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（Redditの投稿を紹介）",
+   "note": "乱数ゲームで「運の下振れ」をどこまで許すか、考える材料になる",
+   "reminded": []
+  },
+  {
+   "id": "1a9af7bd24239d73",
+   "url": "https://automaton-media.com/articles/newsjp/20261224-486910/",
+   "title": "敵から逃げるのは楽しい？ 50人の実験で見えた「迫られるほど内心ノリノリ」",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（論文の紹介記事）",
+   "note": "追われる場面を作るなら読みたい。距離と体力の見せ方で体験が変わる",
+   "reminded": []
+  },
+  {
+   "id": "883cce0832b59cda",
+   "url": "https://zenn.dev/veryon_sakai/articles/f0ac7d454e000c",
+   "title": "AIにUnityエディタを触らせるMCPサーバー「UniCortex」。10か月使って見えた設計の判断",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn",
+   "note": "AIにエディタを任せる道具の作り方と、守りの線引きが分かる",
+   "reminded": []
+  },
+  {
+   "id": "085f226fd47bffb5",
+   "url": "https://zenn.dev/hello_5246/articles/badf0587d70ccc",
+   "title": "「可愛さは物理的な正しさと関係ない」。Unityちゃんのシェーダーで顔・目・髪を1処理ずつ作り込む",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-24",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn",
+   "note": "顔・目・髪の見せ方を1処理ずつ比べる。シェーダー好きの教材になる",
+   "reminded": []
+  },
+  {
+   "id": "3ab91445db387a9a",
+   "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
+   "title": "ChatGPTとCodexが効果音・環境音・BGMを生成。ゲームに「音」を足す新機能",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "22",
+   "deadline": null,
+   "source": "GIGAZINE（OpenAIの発表を紹介）",
+   "note": "仮の効果音をすぐ作る使い方と、制限・注意点が分かる",
+   "reminded": []
+  },
+  {
+   "id": "02f215e5fed677b6",
+   "url": "https://www.cyberagent.co.jp/careers/students/career_event/detail/id=34078",
+   "title": "サイバーエージェントのゲーム事業部が28卒向けイベント。若手プロデューサーが「企画の作り方」を語る（1/28）",
+   "category": "chance",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "22",
+   "deadline": "2027-01-28",
+   "source": "サイバーエージェント 採用サイト",
+   "note": "28卒・企画職志望／会場は抽選、1/25正午締切／マイページから予約",
+   "reminded": []
+  },
+  {
+   "id": "09c8abb3be1ff0e2",
+   "url": "https://www.cyberagent.co.jp/careers/students/event/detail/id=34043",
+   "title": "サイバーエージェントのプランナー長期インターン。入口は「ゲームプランナーキャンプ」の書類選考（1次は1/6）",
+   "category": "chance",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "22",
+   "deadline": "2027-01-06",
+   "source": "サイバーエージェント 採用サイト",
+   "note": "28卒・企画職志望／ゲーム制作経験は不問／マイページから書類選考に回答",
+   "reminded": []
+  },
+  {
+   "id": "b1af4ac86d32d58f",
+   "url": "https://www.gamefreak.co.jp/recruit/new/",
+   "title": "ゲームフリークの28卒プログラマ採用。作品か研究成果で選べる提出方法と、1/27のプログラマ合同説明会",
+   "category": "chance",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "22",
+   "deadline": "2027-01-11",
+   "source": "ゲームフリーク 採用サイト／就活サイト掲載",
+   "note": "28卒・プログラマ／一次締切1/11（就活サイト掲載）／作品か研究成果で応募",
+   "reminded": []
+  },
+  {
+   "id": "a6610ebc3350df63",
+   "url": "https://www.4gamer.net/games/991/G999101/20261211101/",
+   "title": "学生向けゲームジャム「BitSummit Game Jam NEXT 2027」。作品がBitSummit Highに展示される（1/31締切）",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "22",
+   "deadline": "2027-01-31",
+   "source": "4Gamer.net（BitSummit公式の募集概要）",
+   "note": "日本国内の学生／無料（交通費等は自己負担）／1/12の説明会に参加して応募",
+   "reminded": []
+  },
+  {
+   "id": "a6672973274ccb71",
+   "url": "https://koubo.jp/contest/370263",
+   "title": "福岡ゲームコンテスト「GFF AWARD 2027」。ゲームソフト部門は1/6締切、審査員にレベルファイブ・サイバーコネクトツーの社長",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "22",
+   "deadline": "2027-01-06",
+   "source": "コンテスト情報サイト「公募ガイド」掲載の募集要項",
+   "note": "資格不問／ゲームソフト部門は1/6締切／プレイ映像と企画書をGigaFile便で提出",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261124-22-211542",
-   "slot": "22",
-   "date": "2026-11-24",
-   "count": 5,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261125-learn-063711",
    "slot": "learn",
@@ -11512,6 +11505,13 @@
    "slot": "special",
    "date": "2026-12-24",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261224-22-211649",
+   "slot": "22",
+   "date": "2026-12-24",
+   "count": 10,
    "status": "ok"
   }
  ],
@@ -14141,6 +14141,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "GPUデバッグの目印（PIXで追いやすくする）",
+   "date": "2026-12-24"
+  },
+  {
+   "term": "[RootSignature] 属性",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "ルートシグネチャをHLSLで書く",
+   "date": "2026-12-24"
+  },
+  {
+   "term": "RootConstants",
+   "level": "発展",
+   "area": "shader",
+   "theme": "ルートシグネチャをHLSLで書く",
+   "date": "2026-12-24"
+  },
+  {
+   "term": "DescriptorTable と StaticSampler",
+   "level": "応用",
+   "area": "shader",
+   "theme": "ルートシグネチャをHLSLで書く",
    "date": "2026-12-24"
   }
  ],
@@ -18364,7 +18385,7 @@
   "feeling": 215,
   "prompt": 215
  },
- "last_daily_mail": "2026-12-23",
+ "last_daily_mail": "2026-12-24",
  "specials": [
   {
    "date": "2026-11-16",
