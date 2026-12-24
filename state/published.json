@@ -1,107 +1,6 @@
 {
  "items": [
   {
-   "id": "b707d873ae496f4d",
-   "url": "https://togetter.com/li/2771906",
-   "title": "SFCドンキーコングの理不尽なボーナス面は、なぜ「攻略本頼み」だったのか",
-   "category": "community",
-   "importance": 2,
-   "date": "2026-11-19",
-   "slot": "22",
-   "deadline": null,
-   "source": "X で話題（Togetter）",
-   "note": "「理不尽」と「発見の喜び」の境目はどこ？ヒント設計を考える入口",
-   "reminded": []
-  },
-  {
-   "id": "a6672973274ccb71",
-   "url": "https://koubo.jp/contest/370263",
-   "title": "福岡ゲームコンテスト「GFF AWARD 2027」ゲームソフト部門、締切は1/6",
-   "category": "chance",
-   "importance": 4,
-   "date": "2026-11-19",
-   "slot": "22",
-   "deadline": "2027-01-06",
-   "source": "公募ガイド（GFF AWARD 2027）",
-   "note": "参加条件：資格不問。プレイ動画＋企画書で応募、大賞30万円",
-   "reminded": []
-  },
-  {
-   "id": "21d2c2c114e89c1e",
-   "url": "https://hrmos.co/pages/aiming/jobs/2326549000500584448",
-   "title": "Aiming 28/29卒向けデザイナー冬季インターン、12/31締切、遠方者の交通・宿泊費は会社負担",
-   "category": "chance",
-   "importance": 4,
-   "date": "2026-11-19",
-   "slot": "22",
-   "deadline": "2026-12-31",
-   "source": "Aiming 採用ページ",
-   "note": "参加条件：28/29卒、ポートフォリオ必須（デッサン含む）、交通・宿泊費補助あり",
-   "reminded": [
-    7
-   ]
-  },
-  {
-   "id": "c05e736c521dbc39",
-   "url": "https://itch.io/jam/point",
-   "title": "itch.io「The Point」ジャム、12/1〜15開催。ブラウザで遊べるHTML5形式が条件",
-   "category": "chance",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "22",
-   "deadline": "2026-12-15",
-   "source": "itch.io（INTJT2）",
-   "note": "参加条件：誰でも・エンジン自由。HTML5版の提出が必須、AI使用は歓迎",
-   "reminded": [
-    7,
-    3,
-    0
-   ]
-  },
-  {
-   "id": "0abeaa08541b4644",
-   "url": "https://itch.io/jam/blend-jam-1",
-   "title": "BLEND JAM #1：「二つの組み合わせ」で作る12/3〜13のジャム。生成AIは使用禁止",
-   "category": "chance",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "22",
-   "deadline": "2026-12-13",
-   "source": "itch.io（discolexia）",
-   "note": "参加条件：ソロ〜8人、初心者歓迎。生成AIは全面禁止",
-   "reminded": [
-    7,
-    3,
-    0
-   ]
-  },
-  {
-   "id": "bf46b54cdf4f95f4",
-   "url": "https://www.pocketgamer.biz/events/global-game-jam-2027/",
-   "title": "Global Game Jam 2027は1/23〜25の週末。個人参加の登録は12月開始の見込み",
-   "category": "chance",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "22",
-   "deadline": null,
-   "source": "PocketGamer.biz（公式サイトは403で未確認）",
-   "note": "参加条件：会場ごとに異なる。登録は公式サイトで、12月ごろ開始の見込み",
-   "reminded": []
-  },
-  {
-   "id": "5b23b8e7c71f923a",
-   "url": "https://www.4gamer.net/games/484/G048495/20261119038/",
-   "title": "「紅の砂漠」の自社エンジン技術：200km²の世界を「距離ごとに描き分ける」設計",
-   "category": "programmer",
-   "importance": 4,
-   "date": "2026-11-20",
-   "slot": "learn",
-   "deadline": null,
-   "source": "4Gamer（G-CON 2026 講演レポート）",
-   "note": "遠景・植生・光を「距離」で使い分ける発想は、小さな作品でもそのまま試せる。",
-   "reminded": []
-  },
-  {
    "id": "aa56e3299971790e",
    "url": "https://www.gamedeveloper.com/marketing/why-greenlighting-dressmaker-wasn-t-an-easy-decision-to-make",
    "title": "「Dressmaker」はなぜ作られたか：企画段階で「当たらない」と出ていたデータと、Free Lives の3つの検証",
@@ -10471,16 +10370,100 @@
    "source": "AUTOMATON",
    "note": "好きなゲームを残したい気持ちと、権利・規約の線引き。ファン制作の前に",
    "reminded": []
+  },
+  {
+   "id": "1fa444b97e4ff9a6",
+   "url": "https://docswell.com/s/EpicGamesJapan/5N7YJW-UE_UFT2026_ActionGameAnimation",
+   "title": "アクションの「手触り」を作る調整集。UE Fest東京の移動・ヒット演出スライド",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unreal Fest Tokyo 2026（Docswell／Epic Games Japan）",
+   "note": "「ヒットスローは打撃と斬撃で変える」など、操作感の作り方が実装単位で学べる",
+   "reminded": []
+  },
+  {
+   "id": "260dfccd59d8c6be",
+   "url": "https://docswell.com/s/EpicGamesJapan/KE12XG-RuneFactory_UFTOKYO26",
+   "title": "1万個の配置物を軽く描く。『龍の国 ルーンファクトリー』の里山エディット",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unreal Fest Tokyo 2026（Docswell／Epic Games Japan）",
+   "note": "「アクタをやめてHISMへ」の判断と、タイル選択のbitflagが具体的に分かる",
+   "reminded": []
+  },
+  {
+   "id": "9dc36a19379df61c",
+   "url": "https://www.linkedin.com/pulse/wave-optics-glints-brdf-from-research-production-maximilian-tarpini-z6sme/",
+   "title": "金属のキラキラを実用速度に。波動光学グリントの研究コードを33分→46秒に",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "17",
+   "deadline": null,
+   "source": "Maximilian Tarpini（LinkedIn）／Graphics Programming weekly経由",
+   "note": "論文のコードを実用速度に変える手順が、数字つきで追える上級者向けの読み物",
+   "reminded": []
+  },
+  {
+   "id": "d390960cd10ab1b1",
+   "url": "https://developers.gnavi.co.jp/entry/ai-workflow-planning-to-implementation/",
+   "title": "AIで作る工程に「止める関門」を置く。ぐるなびが2人・1.5か月で間に合わせた仕組み",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "17",
+   "deadline": null,
+   "source": "ぐるなびをちょっと良くするエンジニアブログ",
+   "note": "試すなら「AIの確認はスクリプトに任せる」から。チーム制作の設計に使える",
+   "reminded": []
+  },
+  {
+   "id": "c8391272e4eb26c3",
+   "url": "https://iret.media/214814",
+   "title": "「AIに質問するだけの人」にならない。KDDIアイレットの新卒AI研修資料",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "17",
+   "deadline": null,
+   "source": "KDDIアイレット 公式ブログ",
+   "note": "AIを使いながら実力をつける聞き方がわかる。就活でも話せる考え方",
+   "reminded": []
+  },
+  {
+   "id": "3be5552093e2a744",
+   "url": "https://discussions.unity.com/t/tips-and-tricks-for-using-claude-code-codex-with-the-unity-cli/1740182",
+   "title": "UnityでClaude CodeやCodexを使うコツ。指示ファイルの書き方と、よくある落とし穴",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unity Discussions（Unity公式フォーラム）",
+   "note": "試すなら「10行のCLAUDE.md」から。Unityならではの壊れ方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "44cb7d42a34f729f",
+   "url": "https://www.redblobgames.com/grids/hexagons/",
+   "title": "六角形グリッドの決定版。Red Blob Gamesの『Hexagonal Grids』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "17",
+   "deadline": null,
+   "source": "Red Blob Games（Amit Patel）",
+   "note": "ヘクスマップを作るなら最初に読みたい一本。今も更新される定番",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261124-17-161630",
-   "slot": "17",
-   "date": "2026-11-24",
-   "count": 5,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261124-special-181634",
    "slot": "special",
@@ -11522,6 +11505,13 @@
    "slot": "10",
    "date": "2026-12-24",
    "count": 9,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261224-17-161651",
+   "slot": "17",
+   "date": "2026-12-24",
+   "count": 7,
    "status": "ok"
   }
  ],
@@ -14130,6 +14120,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "例外とnoexcept",
+   "date": "2026-12-24"
+  },
+  {
+   "term": "オブジェクトの名前付け（SetName）",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "GPUデバッグの目印（PIXで追いやすくする）",
+   "date": "2026-12-24"
+  },
+  {
+   "term": "PIXイベント（PIXBeginEvent / PIXEndEvent / PIXSetMarker）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "GPUデバッグの目印（PIXで追いやすくする）",
+   "date": "2026-12-24"
+  },
+  {
+   "term": "プログラムからのGPUキャプチャ（PIXGpuCaptureNextFrames）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "GPUデバッグの目印（PIXで追いやすくする）",
    "date": "2026-12-24"
   }
  ],
