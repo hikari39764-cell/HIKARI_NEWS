@@ -1,123 +1,6 @@
 {
  "items": [
   {
-   "id": "bc54e0a74f603948",
-   "url": "https://cgworld.jp/article/339-animecg-reborn01.html",
-   "title": "『THE RIBBON HERO』の巨大怪獣はこう作る。着ぐるみ感を出すリグと、引き・寄りのアセット分け",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "17",
-   "deadline": null,
-   "source": "CGWORLD.jp",
-   "note": "引き・寄りの分け方とリグ設計の考え方が学べる",
-   "reminded": []
-  },
-  {
-   "id": "99f84165cccaa165",
-   "url": "https://zenn.dev/applibot_tech/articles/6b8ec8d196634b",
-   "title": "AIに全部読ませない。Unityゲームの仕様チェックを、プログラムとAIで分担する設計",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-19",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（アプリボット）",
-   "note": "AIに任せる範囲の切り分け方が学べる",
-   "reminded": []
-  },
-  {
-   "id": "9a8e4edb4f2c2d3b",
-   "url": "https://zenn.dev/xtm_blog/articles/20261116-fd1702b0ba06cd",
-   "title": "AIエージェントの担当をどこで分けるか。「自分で評価できる範囲」で区切る分担実験",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（クロステック・マネジメント）",
-   "note": "エージェントへの任せ方を、失敗例つきで学べる",
-   "reminded": []
-  },
-  {
-   "id": "b60814c79d7c5271",
-   "url": "https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/",
-   "title": "curlをAIでRustに全面書き換えた2プロジェクト。作者本人が見た「コピーが追いつけないもの」",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "17",
-   "deadline": null,
-   "source": "Daniel Stenberg のブログ（daniel.haxx.se）",
-   "note": "AIに移植を任せる条件と、保守の価値が分かる",
-   "reminded": []
-  },
-  {
-   "id": "44cb7d42a34f729f",
-   "url": "https://www.redblobgames.com/grids/hexagons/",
-   "title": "六角形グリッドの定番解説「Hexagonal Grids」。座標の選び方で計算が一気に楽になる",
-   "category": "classic",
-   "importance": 4,
-   "date": "2026-11-19",
-   "slot": "17",
-   "deadline": null,
-   "source": "Red Blob Games（Amit Patel）",
-   "note": "座標の選び方で計算が簡単になる、今も更新される定番",
-   "reminded": []
-  },
-  {
-   "id": "00431a5453565976",
-   "url": "https://zenn.dev/oshikaidesu/articles/8bce9bc005b3e7",
-   "title": "新モデルが合うとは限らない：Opus 5.5から4.6へ戻した開発者の理由",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-19",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn（おしかいです）",
-   "note": "「最新モデル＝最適」とは限らない。AI開発で見るべき相性の話",
-   "reminded": []
-  },
-  {
-   "id": "b3dd90b1c04b3d11",
-   "url": "https://togetter.com/li/2772043",
-   "title": "FGOに10年「オート周回」がない理由は？ 面倒さとあえて手動の設計論争",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "22",
-   "deadline": null,
-   "source": "X で話題（Togetter）",
-   "note": "繰り返し作業は省くべきか残すべきか。ゲーム設計の分かれ道が見える議論",
-   "reminded": []
-  },
-  {
-   "id": "f00d83341f65cba8",
-   "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
-   "title": "AIでリバースエンジニアリング：Ghidra連携と「仮説をCSVに残す」手順",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "22",
-   "deadline": null,
-   "source": "Slow Chronicle / Hacker News",
-   "note": "AIに任せても迷走させない。「仮説を記録する」調査の型が学べる",
-   "reminded": []
-  },
-  {
-   "id": "052f7252d5b54df7",
-   "url": "https://zenn.dev/tokium_dev/articles/paper-mindmap-before-ai",
-   "title": "AIと話す前に「紙のマインドマップ」を描く：新卒エンジニアの話が逸れない工夫",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-19",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn（TOKIUM Product Team）",
-   "note": "AIに流されないための「先に紙で考える」習慣。学生にそのまま使える",
-   "reminded": []
-  },
-  {
    "id": "b707d873ae496f4d",
    "url": "https://togetter.com/li/2771906",
    "title": "SFCドンキーコングの理不尽なボーナス面は、なぜ「攻略本頼み」だったのか",
@@ -154,7 +37,9 @@
    "deadline": "2026-12-31",
    "source": "Aiming 採用ページ",
    "note": "参加条件：28/29卒、ポートフォリオ必須（デッサン含む）、交通・宿泊費補助あり",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "c05e736c521dbc39",
@@ -1392,7 +1277,9 @@
    "deadline": "2026-12-31",
    "source": "Aiming 採用ページ（HRMOS）",
    "note": "参加条件：28/29卒、Unityでのゲーム制作経験。遠方者は交通費・宿泊を会社負担",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "55806a21516233bb",
@@ -10243,7 +10130,9 @@
    "deadline": "2026-12-31",
    "source": "4Gamer.net",
    "note": "売上が入金されない問題。個人で売る人は知っておきたい",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "b9633f02350c035d",
@@ -10465,16 +10354,126 @@
    "source": "Game Developer（Steamworksドキュメントと照合）",
    "note": "企画に活かせる視点：公開計画は特定のイベントに頼らず、自分の作品を「狭いテーマ」で説明できるようにしておく",
    "reminded": []
+  },
+  {
+   "id": "f7e931069fca9b4b",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+   "title": "細田守監督「AIの企画が面白くないのは、自分の動機とつながらないから」",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia ビジネス",
+   "note": "AIで企画を量産しても面白くならない理由が、作り手の動機にあるという話",
+   "reminded": []
+  },
+  {
+   "id": "47c8b3394061b9a3",
+   "url": "https://openai.com/index/animating-worlds",
+   "title": "OpenAI「GPT-Ada」が3Dツールを操作してアニメを作る。キャラ・カメラ・照明を後から個別に直せる",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "10",
+   "deadline": null,
+   "source": "OpenAI",
+   "note": "AIが作った3Dシーンを、人が部品ごとに直せる。ゲーム制作にも通じる使い方",
+   "reminded": []
+  },
+  {
+   "id": "05b4320b4b5f3f7d",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "title": "AIエージェントの行動を実行前に見張る。Google DeepMindの「監視役」は大半をルールで判断する",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "10",
+   "deadline": null,
+   "source": "Google DeepMind",
+   "note": "エージェントに作業を任せる前に知りたい、実行前チェックと承認の設計",
+   "reminded": []
+  },
+  {
+   "id": "e73662f8cc697910",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "title": "Kimi K3.2 Flash登場。100万トークン文脈で入力0.3ドル・出力1.2ドル（100万トークンあたり）",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "10",
+   "deadline": null,
+   "source": "Moonshot AI（Kimi）公式ドキュメント",
+   "note": "安く大量に回すモデルの選び方と、公式が書いた使いこなしの注意点",
+   "reminded": []
+  },
+  {
+   "id": "a1a890e0b687450f",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "title": "スマホで最大4.5倍速。Liquid AIの小型モデルを速くする「ドラフター」",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "10",
+   "deadline": null,
+   "source": "Hugging Face（Liquid AI）",
+   "note": "端末内のAIを速くする方法。NPCの会話生成などに使うなら押さえたい",
+   "reminded": []
+  },
+  {
+   "id": "38797e05fe0c5219",
+   "url": "https://www.famitsu.com/article/202612/98089",
+   "title": "『Project G.G.』開発中断。プラチナゲームズ稲葉氏が語る「試行錯誤の手戻り」の限界",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-24",
+   "slot": "10",
+   "deadline": null,
+   "source": "ファミ通.com",
+   "note": "大型企画が止まった理由は「試行錯誤」と規模のズレ。個人制作にも通じる話",
+   "reminded": []
+  },
+  {
+   "id": "2d819c316834f96c",
+   "url": "https://www.famitsu.com/article/202612/98309",
+   "title": "物理で決まる馬上槍試合『Break a Lance』。当たった瞬間のスローとリプレイが見せ場",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "10",
+   "deadline": null,
+   "source": "ファミ通.com",
+   "note": "一瞬の勝負を、スローとリプレイで見せ場にする設計の参考に",
+   "reminded": []
+  },
+  {
+   "id": "0f073651afac1bb9",
+   "url": "https://automaton-media.com/articles/newsjp/20261223-486641/",
+   "title": "『黄泉に落ちても麻雀』第4弾アップデート。オンライン対戦は「ランキングなし」、Workshop対応でMODも",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "あえてランキングを入れない判断と、MOD対応で長く遊ばせる工夫",
+   "reminded": []
+  },
+  {
+   "id": "d4555752fa1a9886",
+   "url": "https://automaton-media.com/articles/newsjp/20261223-486633/",
+   "title": "『New World』非公式サーバー計画が権利元の要請で終了。コミュニティは完全新作として再始動",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-24",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "好きなゲームを残したい気持ちと、権利・規約の線引き。ファン制作の前に",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261124-10-091612",
-   "slot": "10",
-   "date": "2026-11-24",
-   "count": 5,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261124-17-161630",
    "slot": "17",
@@ -11516,6 +11515,13 @@
    "slot": "learn",
    "date": "2026-12-24",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261224-10-091538",
+   "slot": "10",
+   "date": "2026-12-24",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -14104,6 +14110,27 @@
    "area": "shader",
    "theme": "クアッド（2×2ピクセル）とヘルパーレーン",
    "date": "2026-12-23"
+  },
+  {
+   "term": "例外（try / throw / catch）とスタックアンワインディング",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "例外とnoexcept",
+   "date": "2026-12-24"
+  },
+  {
+   "term": "noexcept 指定子",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "例外とnoexcept",
+   "date": "2026-12-24"
+  },
+  {
+   "term": "条件付き noexcept（noexcept(noexcept(式))）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "例外とnoexcept",
+   "date": "2026-12-24"
   }
  ],
  "quiz": [
