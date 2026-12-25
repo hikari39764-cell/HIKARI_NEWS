@@ -1,19 +1,6 @@
 {
  "items": [
   {
-   "id": "6899e55b962c93ac",
-   "url": "https://arxiv.org/abs/2611.12650",
-   "title": "ニューラルテクスチャ圧縮に異方性フィルタリングを足す研究。容量1/4で画質を保つ",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-21",
-   "slot": "17",
-   "deadline": null,
-   "source": "arXiv（Shin Fujieda・Takahiro Harada）",
-   "note": "学べること：テクスチャ圧縮で「フィルタ」が画質を左右する理由",
-   "reminded": []
-  },
-  {
    "id": "55508d0c5f93d51d",
    "url": "https://cgworld.jp/article/report-sapporogamecamp-2026.html",
    "title": "札幌のゲームジャム、学生とプロが2日で20本。全チームがUnityを選んだ理由",
@@ -10462,16 +10449,22 @@
    "source": "Qiita（@tsumura_design）",
    "note": "AIで作ったものを公開する前に読みたい。「分からないことが分からない」を避ける実例",
    "reminded": []
+  },
+  {
+   "id": "6361784275bab5c8",
+   "url": "https://www.4gamer.net/games/041/G104119/20261222011/",
+   "title": "『呪術廻戦 RUMBLE: SURVIVATON』に学ぶ「直接攻撃できない対戦」：ポイントで“ルール”を送りつけるサバイバー系",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-26",
+   "slot": "learn",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "「攻撃」ではなく「ルール追加」で絡ませる対戦設計は、企画の引き出しになる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261126-learn-063615",
-   "slot": "learn",
-   "date": "2026-11-26",
-   "count": 14,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261126-10-091538",
    "slot": "10",
@@ -11513,6 +11506,13 @@
    "slot": "22",
    "date": "2026-12-25",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261226-learn-063632",
+   "slot": "learn",
+   "date": "2026-12-26",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -18352,6 +18352,90 @@
    "track": "planner",
    "level": "発展",
    "q": "日本の運営型ゲームのガチャについて、消費者庁の考え方に沿った説明として正しいのは？"
+  },
+  {
+   "id": "6181ed274364",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードを実行したときの動作として正しいのは？（C++11 以降、必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "dbb5d5c3590f",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "Linux などの POSIX 環境で、次のコードを実行したときの出力は？（C++17 以降、必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "1e5c9fb6aef8",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "1 ウェーブが 32 レーンの GPU（Shader Model 6.0 以降）で、次のコンピュートシェーダーを実行した。あるウェーブでは全 32 レーンがアクティブで、Flags"
+  },
+  {
+   "id": "e3b2dd1b32f7",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "Dear ImGui のような「即時モード（immediate mode）GUI」の説明として、正しいのは？"
+  },
+  {
+   "id": "da81a340ec2c",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "ゲームの経過時間を std::chrono::system_clock::now() の差で測り、毎フレームの deltaTime を求めている。プレイ中にユーザーが OS の時刻"
+  },
+  {
+   "id": "af34514903e1",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "プレイヤーの位置との差が dx, dy（float）の敵がいる。「距離が 5 以内か」を、sqrt を呼ばずに判定したい。正しい書き方は？"
+  },
+  {
+   "id": "ffef427f29a1",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の構造体（64 バイト）を 100 万個並べた配列を、毎フレーム下のループで更新している。このループが触るのは pos と vel だけで、color と misc は別の処理で"
+  },
+  {
+   "id": "79f59bf873a4",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "DirectX 12 でデバッグレイヤーを有効にしたい。ID3D12Debug::EnableDebugLayer の呼び出しとして、正しいのは？"
+  },
+  {
+   "id": "3c4f983d3bf4",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "1 つの ID3D12Heap の同じ位置に、レンダーターゲット用のテクスチャ A と B を placed resource として重ねて作り（エイリアシング）、メモリを使い回し"
+  },
+  {
+   "id": "40514c717421",
+   "topic": "design",
+   "track": "planner",
+   "level": "応用",
+   "q": "対戦ゲームのマッチメイキングで、Elo 方式のレーティングを使っている。レーティング 1600 のプレイヤーが、1500 のプレイヤーと対戦する。Elo の式（400 点差で期待値"
+  },
+  {
+   "id": "8201a10212e7",
+   "topic": "biz",
+   "track": "planner",
+   "level": "応用",
+   "q": "「箱ガチャ」では、箱の中に 100 個のカプセルが入っていて、当たり（最高レア）は 1 個だけ。引いたカプセルは箱に戻さない。当たりを引くまでに必要な回数について、正しいのは？"
+  },
+  {
+   "id": "d0f978056e71",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "応用",
+   "q": "分岐のあるゲームで、選択肢を増やすたびに書くシーンが倍々に増えて、制作が破綻しかけている。「ストーリーレット（storylet）」方式の説明として、正しいのは？"
   }
  ],
  "themes": [
@@ -18526,16 +18610,20 @@
   {
    "date": "2026-12-25",
    "title": "二番目に大きい"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "ここだけ時間がゆっくり"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 222,
-  "mechanic": 222,
-  "theme": 222,
-  "constraint": 222,
-  "feeling": 220,
-  "prompt": 220
+  "genre": 227,
+  "mechanic": 227,
+  "theme": 227,
+  "constraint": 227,
+  "feeling": 225,
+  "prompt": 225
  },
  "last_daily_mail": "2026-12-25",
  "specials": [
