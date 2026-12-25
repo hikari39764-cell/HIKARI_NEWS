@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "f5c1d8753c2b4792",
-   "url": "https://em-online.bearblog.dev/i-can-tell-you-wrote-this-yourself/",
-   "title": "「自分で書いたと分かる」。AI利用を事実上求められる学生が考えた、思考を外注しないこと",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-20",
-   "slot": "22",
-   "deadline": null,
-   "source": "Hacker News / em-online（bearblog）",
-   "note": "AI時代の学び方への一つの意見。作品説明にどう活かせるか考えたい",
-   "reminded": []
-  },
-  {
-   "id": "31c83777ac17cd74",
-   "url": "https://zenn.dev/andoshin11/articles/ba68b39ef9a8ce",
-   "title": "月6,000セッションのAIエージェントを回す開発者が、減らした「3つの負担」",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-20",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn / andoshin11",
-   "note": "AIを増やすほど詰まるのは人間。小さく真似できる指示の足し方が分かる",
-   "reminded": []
-  },
-  {
-   "id": "1649e614cf2fe5dc",
-   "url": "https://www.gamesindustry.biz/how-the-eus-digital-fairness-act-will-impact-game-design-and-why-it-hits-european-indies-particularly-hard",
-   "title": "EU「デジタル公平性法」草案がゲームデザインに与える影響：ゲーム内通貨の実通貨表示とペイ・トゥ・ウィン規制",
-   "category": "planner",
-   "importance": 4,
-   "date": "2026-11-21",
-   "slot": "learn",
-   "deadline": null,
-   "source": "GamesIndustry.biz（Andreas Lober 氏の寄稿）",
-   "note": "企画に活かせる視点：課金設計は「面白さ」と同じ重さで、法規制も入力条件になる。",
-   "reminded": []
-  },
-  {
-   "id": "14b67dddb8073b5b",
-   "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
-   "title": "EpicがUnrealを「AIが触りやすい作り」に変える：UE5.9とUE6の方向性",
-   "category": "ai",
-   "importance": 5,
-   "date": "2026-11-21",
-   "slot": "10",
-   "deadline": null,
-   "source": "IEEE Spectrum",
-   "note": "Unrealを学ぶ人は必読。UE6でBlueprintsが消える方針とAI時代のエンジン設計",
-   "reminded": []
-  },
-  {
-   "id": "a0ebc9ee452b9f3e",
-   "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
-   "title": "Thinking Machines「Inkling 2 Mini」公開：メモリ約20GBで動くオープンウェイトの開発向けモデル",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-21",
-   "slot": "10",
-   "deadline": null,
-   "source": "Thinking Machines Lab",
-   "note": "32GBのMacで動く開発向けモデル。ローカルAIを試す入口に",
-   "reminded": []
-  },
-  {
-   "id": "6687f7be62c34e4a",
-   "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-   "title": "OpenAIの「Performance Factory」：AIが原因調査と修正案を出し、人は判断だけに集中する運用",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-21",
-   "slot": "10",
-   "deadline": null,
-   "source": "OpenAI",
-   "note": "AIに任せる範囲と人が決める範囲の線引きが、数字つきで分かる",
-   "reminded": []
-  },
-  {
    "id": "211fbe8009a45ecd",
    "url": "https://huggingface.co/blog/harness-adapters-at-scale",
    "title": "モデルを「自分のハーネス」に合わせて鍛える：Hugging Faceの harness adapters",
@@ -10462,16 +10384,87 @@
    "source": "AUTOMATON",
    "note": "どのジャンルが急に混んだ？ 企画の前にタグの本数を見る習慣が付く",
    "reminded": []
+  },
+  {
+   "id": "7ea8f72cd8448ae1",
+   "url": "https://80.lv/articles/unreal-engine-5-9-is-here-with-ai-tools-browser-builds-new-license",
+   "title": "Unreal Engine 5.9が公開。ブラウザ出力、Nanite改善、新ライセンス",
+   "category": "tech",
+   "importance": 2,
+   "date": "2026-12-25",
+   "slot": "17",
+   "deadline": null,
+   "source": "80 Level",
+   "note": "UE5.9の新機能と、見落としやすいライセンス変更をまとめて把握",
+   "reminded": []
+  },
+  {
+   "id": "710c575fa88fd3e9",
+   "url": "https://dev.epicgames.com/documentation/unreal-engine/unreal-mcp-in-unreal-editor",
+   "title": "UE5.9のエディターをAIに操作させる。「Unreal MCP」の始め方と注意点",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-25",
+   "slot": "17",
+   "deadline": null,
+   "source": "Epic Games 公式ドキュメント",
+   "note": "試すなら「選択中のアクターは？」と聞いて、接続確認から",
+   "reminded": []
+  },
+  {
+   "id": "323978221e36a639",
+   "url": "https://qiita.com/shahin0809/items/662f4ddafac261257a78",
+   "title": "AIの「スキル」を自動テストする。Copilot Evalsで見えた、採点の落とし穴",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-25",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "自作プロンプトを「3場面」でテストする考え方が、すぐ真似できる",
+   "reminded": []
+  },
+  {
+   "id": "874fd2a098869a6a",
+   "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+   "title": "「面白い」の基準をAIに聞き出させる。暗黙知を言語化するヒアリング術",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-25",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（松尾研究所）",
+   "note": "自分の「好き」の基準を、AIの質問で言葉にする方法",
+   "reminded": []
+  },
+  {
+   "id": "7f0bac28e6f441a2",
+   "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
+   "title": "AIエージェントの並列作業は「窓口を1体」に。Chief of Staff方式の作り方と失敗",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-25",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（MOSH）",
+   "note": "AIを並べて疲れたら。まず「log.md」を作るところから試せる",
+   "reminded": []
+  },
+  {
+   "id": "f0efecf85778cfb7",
+   "url": "https://www.gamedeveloper.com/design/formal-abstract-design-tools",
+   "title": "ゲームデザインに「共通の言葉」を。Doug Churchの『Formal Abstract Design Tools』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-25",
+   "slot": "17",
+   "deadline": null,
+   "source": "Game Developer（Doug Church, 1999）",
+   "note": "「何となく楽しくない」を3つの視点で言い換える、設計の基本の型",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261125-17-161601",
-   "slot": "17",
-   "date": "2026-11-25",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261125-special-181518",
    "slot": "special",
@@ -11513,6 +11506,13 @@
    "slot": "10",
    "date": "2026-12-25",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261225-17-161814",
+   "slot": "17",
+   "date": "2026-12-25",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -14184,6 +14184,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "ファイルシステムの扱い（std::filesystem）",
+   "date": "2026-12-25"
+  },
+  {
+   "term": "構造化バッファ（StructuredBuffer / UAV）",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "UAVカウンターとAppend／Consume",
+   "date": "2026-12-25"
+  },
+  {
+   "term": "UAVカウンター（Append / Consume）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "UAVカウンターとAppend／Consume",
+   "date": "2026-12-25"
+  },
+  {
+   "term": "カウンターのリセットと読み出し",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "UAVカウンターとAppend／Consume",
    "date": "2026-12-25"
   }
  ],
