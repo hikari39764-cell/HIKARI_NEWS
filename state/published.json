@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "636176eba07637ff",
-   "url": "https://qiita.com/yamamoto_a_genee/items/76562c5c80032ad9e962",
-   "title": "約150行のPythonでAgent Harnessを自作する。「LLM＋ループ＋ツール＋安全策」の最小構成",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-20",
-   "slot": "17",
-   "deadline": null,
-   "source": "Qiita（@yamamoto_a_genee）",
-   "note": "試すなら：写経して、自分の制作フォルダだけを作業場所にして動かす",
-   "reminded": []
-  },
-  {
-   "id": "1d700f30df705a57",
-   "url": "https://zenn.dev/daiaoki/articles/webterm-ai-era-testing",
-   "title": "AIがコードの大半を書く時代の自動テスト。「核を切り出す」「テストを自動生成する」「変更に関係するテストだけ回す」",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-20",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（Dai）",
-   "note": "試すなら：乱数を外から渡す関数にして、ダメージ計算のテストを1本書く",
-   "reminded": []
-  },
-  {
-   "id": "9df8ff5b321f18bb",
-   "url": "https://zenn.dev/nttdata_tech/articles/9562962cc181a1",
-   "title": "AIエージェントに「規約・記録・記憶」を持たせる個人用ハーネス。薄い入口とhooksで運用する",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-20",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（NTT DATA TECH／吉本 和真）",
-   "note": "試すなら：規約を1枚の正本にして、CLAUDE.mdからそこを指す",
-   "reminded": []
-  },
-  {
-   "id": "a76dc3b403954728",
-   "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
-   "title": "経路探索の定番入門「Introduction to the A* Algorithm」。BFSからA*まで1本でつながる",
-   "category": "classic",
-   "importance": 4,
-   "date": "2026-11-20",
-   "slot": "17",
-   "deadline": null,
-   "source": "Red Blob Games",
-   "note": "なぜ今でも価値がある？ 図を動かしながらA*が「優先度の差」だと腑に落ちる",
-   "reminded": []
-  },
-  {
-   "id": "c75ca7b542ecf217",
-   "url": "https://automaton-media.com/articles/newsjp/20261120-480176/",
-   "title": "Steamで「AI使用の開示」作品が売れにくい？ 約3.1万本の分析が示した本当の差",
-   "category": "community",
-   "importance": 5,
-   "date": "2026-11-20",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON（元調査：Game Oracle）",
-   "note": "「AIだから売れない」を鵜呑みにしない。準備期間の差という見方が学べる",
-   "reminded": []
-  },
-  {
-   "id": "8ee49facf07a6eb7",
-   "url": "https://automaton-media.com/articles/newsjp/20261120-480178/",
-   "title": "フリーBGMサイトが一転、音ゲーでの利用を解禁。条件は「クレジット表記」",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-20",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "素材の規約は変わる。使った素材の管理表を作る理由が分かる",
-   "reminded": []
-  },
-  {
-   "id": "df816dbefe836a0d",
-   "url": "https://qiita.com/yangon/items/0f4a8fce9954e472e70d",
-   "title": "画像・音ファイルゼロの3Dホラー。テクスチャも効果音もコードで生成する作り方",
-   "category": "community",
-   "importance": 5,
-   "date": "2026-11-20",
-   "slot": "22",
-   "deadline": null,
-   "source": "Qiita / yangon",
-   "note": "画像ゼロでも質感は出せる。ライトを12個で回す負荷対策も真似できる",
-   "reminded": []
-  },
-  {
-   "id": "d869d2eb49b490f5",
-   "url": "https://zenn.dev/daichi_gamedev/articles/unity-vs-unrealengine",
-   "title": "Unity と Unreal Engine 5 の選び方。両方使う人が整理した「向き不向き」一覧",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-20",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn / daichi_gamedev",
-   "note": "エンジン選びの判断軸が一枚の表で分かる。古いデータには注意",
-   "reminded": []
-  },
-  {
    "id": "f5c1d8753c2b4792",
    "url": "https://em-online.bearblog.dev/i-can-tell-you-wrote-this-yourself/",
    "title": "「自分で書いたと分かる」。AI利用を事実上求められる学生が考えた、思考を外注しないこと",
@@ -5053,7 +4949,8 @@
    "note": "対象：卒年不問のプランナー志望／書類→面接→課題選考／オンライン不可",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -10461,16 +10358,113 @@
    "source": "4Gamer.net",
    "note": "企画に活かせる視点：資源は減り、安全地帯は続かない。そこから生まれる判断",
    "reminded": []
+  },
+  {
+   "id": "a9af9ae6594c0b33",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "title": "ノートPCで動くオープンモデルは、最先端に約11か月遅れで追いつく",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-25",
+   "slot": "10",
+   "deadline": null,
+   "source": "Epoch AI（報道：GIGAZINE）",
+   "note": "自分のPCで動くAIは、いつ最先端に追いつく？ 得意・不得意も数字で分かる",
+   "reminded": []
+  },
+  {
+   "id": "a51d75c91eeb5f15",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting",
+   "title": "Claude 5.6のJSON出力は「必ず守る」ではなくなった。失敗時の止まり方と対処",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-25",
+   "slot": "10",
+   "deadline": null,
+   "source": "Claude API ドキュメント（報道：Notebookcheck）",
+   "note": "AIのJSONを使うなら必読。失敗しても課金される落とし穴と、公式の再送手順",
+   "reminded": []
+  },
+  {
+   "id": "11af01232ac10b2f",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "title": "AIエージェントが詩を書き、結婚式まで挙げた。OpenAIが公開した原因分析",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-25",
+   "slot": "10",
+   "deadline": null,
+   "source": "OpenAI（報道：ITmedia NEWS）",
+   "note": "エージェントに長く任せると何が起きる？ 原因の分析と「止め方」の教訓",
+   "reminded": []
+  },
+  {
+   "id": "b37816112f406033",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "title": "Codexが「MIDIでの作曲」を断る。ゲーム音楽の制作フローへの影響とHNの反応",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-25",
+   "slot": "10",
+   "deadline": null,
+   "source": "GitHub openai/codex Issue（Hacker News）",
+   "note": "AIツールの仕様変更で制作が止まる例。編集できる形で保存する備えを考える",
+   "reminded": []
+  },
+  {
+   "id": "03eabd6341ae5852",
+   "url": "https://www.4gamer.net/games/991/G999101/20261224006/",
+   "title": "韓国のゲーム利用率は48.2％で4年連続の下落。302ページの調査から見える作り手へのヒント",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-25",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（元調査：KOCCA）",
+   "note": "なぜ遊ぶ人が減る？ 「10〜20分」と「観て分かる」が、企画に効く理由",
+   "reminded": []
+  },
+  {
+   "id": "4672bcbb2b1b4116",
+   "url": "https://www.famitsu.com/article/202612/73803",
+   "title": "他人の選択が自分の物語を変える。『Tides of Tomorrow』開発者が語る、非同期オンラインの設計",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-25",
+   "slot": "10",
+   "deadline": null,
+   "source": "ファミ通.com",
+   "note": "資源を絞って選択の重みを戻した調整。非同期オンラインの設計の実例",
+   "reminded": []
+  },
+  {
+   "id": "87ef19111adf2fff",
+   "url": "https://www.famitsu.com/article/202612/96083",
+   "title": "拾う操作は「手で」、釣りは単純に。『プチプラネット』に見る、疲れないスローライフの作り方",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-25",
+   "slot": "10",
+   "deadline": null,
+   "source": "ファミ通.com",
+   "note": "操作を単純にし、音に無音を入れる。「引く」設計の判断が具体的に分かる",
+   "reminded": []
+  },
+  {
+   "id": "8c7648e406733e27",
+   "url": "https://automaton-media.com/articles/newsjp/20261224-486881/",
+   "title": "Steamの新作の約10本に1本が「インクリメンタル」。ジャンル別の伸びと、作り手への意味",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-25",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "どのジャンルが急に混んだ？ 企画の前にタグの本数を見る習慣が付く",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261125-10-091531",
-   "slot": "10",
-   "date": "2026-11-25",
-   "count": 7,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261125-17-161601",
    "slot": "17",
@@ -11512,6 +11506,13 @@
    "slot": "learn",
    "date": "2026-12-25",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261225-10-091555",
+   "slot": "10",
+   "date": "2026-12-25",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -14163,6 +14164,27 @@
    "area": "shader",
    "theme": "ルートシグネチャをHLSLで書く",
    "date": "2026-12-24"
+  },
+  {
+   "term": "std::filesystem::path と / 演算子",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "ファイルシステムの扱い（std::filesystem）",
+   "date": "2026-12-25"
+  },
+  {
+   "term": "recursive_directory_iterator",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "ファイルシステムの扱い（std::filesystem）",
+   "date": "2026-12-25"
+  },
+  {
+   "term": "last_write_time と error_code 版による更新検知",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "ファイルシステムの扱い（std::filesystem）",
+   "date": "2026-12-25"
   }
  ],
  "quiz": [
