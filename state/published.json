@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "211fbe8009a45ecd",
-   "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-   "title": "モデルを「自分のハーネス」に合わせて鍛える：Hugging Faceの harness adapters",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-21",
-   "slot": "10",
-   "deadline": null,
-   "source": "Hugging Face Blog",
-   "note": "AIの出来はモデルだけで決まらない。実行環境側を鍛えると伸びる実測値",
-   "reminded": []
-  },
-  {
-   "id": "9b5bbb78de8ac8ed",
-   "url": "https://www.gamebusiness.jp/article/2026/11/12/28644.html",
-   "title": "協力型ADV『Big Walk』の開発者が「AI利用0.1%未満」を自ら公表。ポリシー未策定を「失敗」と認めた理由",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-21",
-   "slot": "10",
-   "deadline": null,
-   "source": "GameBusiness.jp",
-   "note": "AIをどこに使ったか記録・開示する大切さが分かる、インディーの実例",
-   "reminded": []
-  },
-  {
-   "id": "a8afbba08cf7894f",
-   "url": "https://www.famitsu.com/article/202611/94667",
-   "title": "『OUTLIER』：NPC最大160体に紛れる「かくれんぼ」。全員の敬礼のズレで正体がバレる設計",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-21",
-   "slot": "10",
-   "deadline": null,
-   "source": "ファミ通.com",
-   "note": "大量NPCを遊びの判定基準に使う発想。小さなプロトタイプで試せる",
-   "reminded": []
-  },
-  {
-   "id": "c0c2c4aa17925caa",
-   "url": "https://automaton-media.com/articles/newsjp/20261120-480132/",
-   "title": "UbisoftがAI特化の子会社「Motherbrain」を設立。同じ日に166人のレイオフも発表",
-   "category": "industry",
-   "importance": 2,
-   "date": "2026-11-21",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "大手がAIに投資する一方で人員整理も。企業研究の読み方の参考に",
-   "reminded": []
-  },
-  {
-   "id": "295f14098a6ed36a",
-   "url": "https://unity.com/blog/video-game-controls-phone-or-computer",
-   "title": "スマホとPCの操作設計は「ボタン」より先に「動詞」を決める",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-21",
-   "slot": "17",
-   "deadline": null,
-   "source": "Unity Blog",
-   "note": "学べること：ボタン配置の前に決める「動詞」と、実機での誤入力の記録法",
-   "reminded": []
-  },
-  {
-   "id": "ff5b80372f63e1bf",
-   "url": "https://80.lv/articles/building-detailed-caribbean-inspired-city-environment-in-unreal-engine-5/",
-   "title": "UE5で路地のシーンを作る流れ。モジュール式の壁と頂点ペイントで2か月",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-21",
-   "slot": "17",
-   "deadline": null,
-   "source": "80 Level（Santiago Forero）",
-   "note": "学べること：モジュール設計と頂点ペイントで、少ない素材から街並みを作る流れ",
-   "reminded": []
-  },
-  {
    "id": "6899e55b962c93ac",
    "url": "https://arxiv.org/abs/2611.12650",
    "title": "ニューラルテクスチャ圧縮に異方性フィルタリングを足す研究。容量1/4で画質を保つ",
@@ -10462,16 +10384,87 @@
    "source": "Game Developer（Doug Church, 1999）",
    "note": "「何となく楽しくない」を3つの視点で言い換える、設計の基本の型",
    "reminded": []
+  },
+  {
+   "id": "fc964edb2b417543",
+   "url": "https://automaton-media.com/articles/newsjp/20261225-487043/",
+   "title": "「10体と戦えている」ように見える理由。アクションゲームの“見えない順番待ち”",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-25",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（Xの開発者の投稿を紹介）",
+   "note": "囲まれても戦える理由は「攻撃していい敵を絞っている」から。明日からの敵AIに使える",
+   "reminded": []
+  },
+  {
+   "id": "1eb7512eccc7afe7",
+   "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+   "title": "卓上ホッケーにAI実況をつけた個人開発。カメラ1台で「パックを追う」までの工夫",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-25",
+   "slot": "22",
+   "deadline": null,
+   "source": "Hacker News（simedw.com）",
+   "note": "「制約を利用する」「台詞にクールダウンを付ける」の2点は、自作ゲームにもすぐ使える",
+   "reminded": []
+  },
+  {
+   "id": "d7e0467025cc9bee",
+   "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+   "title": "ヘッダファイルは古くない？ 「インターフェースを別ファイルに書く」習慣を擁護するエッセイ",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-25",
+   "slot": "22",
+   "deadline": null,
+   "source": "Hacker News（Josh Haberman）",
+   "note": "C/C++を学ぶ人向け。「ヘッダは何のためにある？」に、コンパイル以外の答えが持てる",
+   "reminded": []
+  },
+  {
+   "id": "3a749033c1492ca8",
+   "url": "https://kotokata.makery.co.jp/modeling",
+   "title": "3Dモデリング用語を約88語で整理。はてブで注目の「コトカタ」は、ゲーム制作の入口に使える",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-25",
+   "slot": "22",
+   "deadline": null,
+   "source": "コトカタ（はてなブックマーク）",
+   "note": "3Dの用語で迷ったときの辞書として使える。AI製なので、公式資料との見比べも忘れずに",
+   "reminded": []
+  },
+  {
+   "id": "922294a868fcc8cc",
+   "url": "https://qiita.com/akimasanishida/items/939e53a56625661ce052",
+   "title": "ClaudeにBlenderでクリスマスの3D絵を作らせる。「要件確認→粗配置→検品フック」の手順",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-25",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（@akimasanishida）",
+   "note": "AIに3Dを任せる前に「何を決め、何を自動検査するか」。筆者自身の限界の話も正直",
+   "reminded": []
+  },
+  {
+   "id": "7206aebf0134be01",
+   "url": "https://qiita.com/tsumura_design/items/7b1fb987b635a3ded002",
+   "title": "AIで作ったアプリをエンジニアに見せたら総ダメ出し。直せなかった理由は「前提知識」",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-25",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（@tsumura_design）",
+   "note": "AIで作ったものを公開する前に読みたい。「分からないことが分からない」を避ける実例",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261125-22-211515",
-   "slot": "22",
-   "date": "2026-11-25",
-   "count": 6,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261126-learn-063615",
    "slot": "learn",
@@ -11511,6 +11504,13 @@
   {
    "branch": "claude/special-20261225-special-181818",
    "slot": "special",
+   "date": "2026-12-25",
+   "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261225-22-211459",
+   "slot": "22",
    "date": "2026-12-25",
    "count": 6,
    "status": "ok"
@@ -14205,6 +14205,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "UAVカウンターとAppend／Consume",
+   "date": "2026-12-25"
+  },
+  {
+   "term": "SV_VertexID（頂点番号）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "頂点とプリミティブを見分けるシステム値",
+   "date": "2026-12-25"
+  },
+  {
+   "term": "SV_PrimitiveID（三角形の番号）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "頂点とプリミティブを見分けるシステム値",
+   "date": "2026-12-25"
+  },
+  {
+   "term": "SV_Barycentrics（重心座標）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "頂点とプリミティブを見分けるシステム値",
    "date": "2026-12-25"
   }
  ],
@@ -18516,7 +18537,7 @@
   "feeling": 220,
   "prompt": 220
  },
- "last_daily_mail": "2026-12-24",
+ "last_daily_mail": "2026-12-25",
  "specials": [
   {
    "date": "2026-11-16",
