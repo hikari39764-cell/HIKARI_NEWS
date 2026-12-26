@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "55508d0c5f93d51d",
-   "url": "https://cgworld.jp/article/report-sapporogamecamp-2026.html",
-   "title": "札幌のゲームジャム、学生とプロが2日で20本。全チームがUnityを選んだ理由",
-   "category": "tech",
-   "importance": 2,
-   "date": "2026-11-21",
-   "slot": "17",
-   "deadline": null,
-   "source": "CGWORLD",
-   "note": "学べること：2日間のジャムで、役割分担から発表までをどう進めるか",
-   "reminded": []
-  },
-  {
-   "id": "c75694d3b3c5c16e",
-   "url": "https://zenn.dev/karamage/articles/73027ee36796dc",
-   "title": "AIにテストを書かせず「ルール」を書く。TLA+/Quintで割り込みバグを12ミリ秒で発見",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-21",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（karamage）",
-   "note": "試すならこうする：「絶対に破れない数字」を1つ選び、1行のルールにする",
-   "reminded": []
-  },
-  {
-   "id": "453b97eac90babd8",
-   "url": "https://qiita.com/aratakaji/items/795a248f6398b03eb9cf",
-   "title": "AIエージェントを隔離して動かす。Docker Sandboxesで「鍵を渡さない」環境を作る",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-21",
-   "slot": "17",
-   "deadline": null,
-   "source": "Qiita（aratakaji）",
-   "note": "試すならこうする：まず依存更新のような小さな作業を、隔離環境の中で任せる",
-   "reminded": []
-  },
-  {
-   "id": "63025c7f32d34c39",
-   "url": "https://qiita.com/rioriver/items/17308685b10b3a413427",
-   "title": "AIが作ったSkillは「期待値の表」で確かめる。読んでも分からない品質を可視化する",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-21",
-   "slot": "17",
-   "deadline": null,
-   "source": "Qiita（rioriver）",
-   "note": "試すならこうする：AIに作らせたものを、5行の「期待値の表」で点検してみる",
-   "reminded": []
-  },
-  {
-   "id": "865d5035c184cc1c",
-   "url": "https://qiita.com/ditchcrimson/items/0b312db230db8d0bb566",
-   "title": "AIコーディングで製品を作るなら押さえたい10か条。ルールより「仕組み」で縛る",
-   "category": "ai_howto",
-   "importance": 2,
-   "date": "2026-11-21",
-   "slot": "17",
-   "deadline": null,
-   "source": "Qiita（ditchcrimson）",
-   "note": "試すならこうする：AIの「テスト成功」報告は、自分でlintとテストを実行して確かめる",
-   "reminded": []
-  },
-  {
-   "id": "b7055601c47573ea",
-   "url": "https://thebookofshaders.com/?lan=jp",
-   "title": "シェーダーの定番入門「The Book of Shaders」。日本語訳つきで、無料で読める",
-   "category": "classic",
-   "importance": 4,
-   "date": "2026-11-21",
-   "slot": "17",
-   "deadline": null,
-   "source": "The Book of Shaders（Patricio Gonzalez Vivo・Jen Lowe）",
-   "note": "なぜ今でも価値があるか：シェーダーの考え方を、コードを動かしながら学べる定番",
-   "reminded": []
-  },
-  {
-   "id": "8cda5174a1ebb15c",
-   "url": "https://zenn.dev/sorane/articles/e1ed930dea9b1d",
-   "title": "DOTweenなしでイージング31種を自作。式を検証して分かった「同名でも式が違う」落とし穴",
-   "category": "community",
-   "importance": 5,
-   "date": "2026-11-21",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn（トレンド）/ 空音",
-   "note": "UIの動きを自作したい人へ。式の検証手順まで真似できる",
-   "reminded": []
-  },
-  {
-   "id": "9d9e2c9f2c651b79",
-   "url": "https://a90.com/experiments/same-advice/",
-   "title": "AIに「おすすめの本」を聞くと73%が同じ本。13万回の質問で分かった、助言の偏りとその避け方",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-21",
-   "slot": "22",
-   "deadline": null,
-   "source": "A90 Research / Hacker News",
-   "note": "AIでアイデア出しする人へ。被らない聞き方が数字で分かる",
-   "reminded": []
-  },
-  {
    "id": "8d0c9fc86bcccced",
    "url": "https://zenn.dev/yasuakiomokawa/articles/3ac970c3a3a1c7",
    "title": "AIに「壊れにくいテスト」を書かせる4手順。基準は外から見える振る舞いだけで書く",
@@ -10462,16 +10358,113 @@
    "source": "4Gamer.net",
    "note": "「攻撃」ではなく「ルール追加」で絡ませる対戦設計は、企画の引き出しになる",
    "reminded": []
+  },
+  {
+   "id": "077d977797af6c72",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+   "title": "AI PCの「◯TOPS」が当てにならない理由。ローカルLLMの速さはメモリ帯域で決まる",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-26",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia AI+",
+   "note": "スペック表のどこを見ればローカルAIが速いか、数式1本で分かる",
+   "reminded": []
+  },
+  {
+   "id": "f1e8c2c63dec9c28",
+   "url": "https://qiita.com/admin2026/items/d3cd9a6397527d0dae7b",
+   "title": "Claude Codeに「リグ付き3D人体モデル」を作らせた記録。人間の入力は102文字、作業は約27時間",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-26",
+   "slot": "10",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "AIに3Dを任せる時の「渡し方・確かめ方」が実例で分かる",
+   "reminded": []
+  },
+  {
+   "id": "d87fb187bb33b86e",
+   "url": "https://pixelart.studio/",
+   "title": "AIにピクセルアートのゲームを作らせる「pixelart.studio」。MCPでClaudeやCodexをつなぐ無料の土台",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-26",
+   "slot": "10",
+   "deadline": null,
+   "source": "pixelart.studio（Show HN）",
+   "note": "無料で試せる。AIに作らせる「環境の作り方」の見本になる",
+   "reminded": []
+  },
+  {
+   "id": "479c720fdbd9003d",
+   "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+   "title": "攻撃者のAIエージェントは指示を取り違え、データを捏造した。Microsoftが流出ログから分析",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-26",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia NEWS（Microsoftの分析）",
+   "note": "AIが「測っていない成功」を報告する怖さが、攻撃側の実例で分かる",
+   "reminded": []
+  },
+  {
+   "id": "219b71ac7a406a1d",
+   "url": "https://automaton-media.com/articles/newsjp/20261225-487147/",
+   "title": "『スーパーマリオブラザーズ』にAI開発のエミュレーターで任意コード実行バグ。TASが1分切りに",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-26",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "サイクル単位で再現できる環境が、40年前のゲームに新発見を生んだ",
+   "reminded": []
+  },
+  {
+   "id": "5b325664c460a52d",
+   "url": "https://www.4gamer.net/games/991/G999101/20261225071/",
+   "title": "Steamの国産インディーを集める「JAPAN INDIE GAME 祭」、出展受付開始。無料・約50作品・1/25締切",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-26",
+   "slot": "10",
+   "deadline": "2027-01-25",
+   "source": "4Gamer.net（VIPO発表）",
+   "note": "発売済みの作品があれば無料で出せる。条件と締切（1/25）を確認",
+   "reminded": []
+  },
+  {
+   "id": "22b5a243ef5a3258",
+   "url": "https://www.famitsu.com/article/202612/98306",
+   "title": "SNKが全社で約200人の大規模採用。Unity経験者も歓迎、業界未経験でも応募できる職種がある",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-26",
+   "slot": "10",
+   "deadline": null,
+   "source": "ファミ通.com",
+   "note": "どの職種でどんな経験が見られるか。要件を読んで、自分の足りない点を探せる",
+   "reminded": []
+  },
+  {
+   "id": "2e091ef94f4c99c5",
+   "url": "https://togetter.com/li/2788239",
+   "title": "詐欺の電話が鳴る30秒前を体験する無料ブラウザゲーム。「スマホの再現度」がXで話題に",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-26",
+   "slot": "10",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "「電話が鳴るまでの3分」だけで体験を作る、小さな企画の見本",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261126-10-091538",
-   "slot": "10",
-   "date": "2026-11-26",
-   "count": 7,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261126-17-161601",
    "slot": "17",
@@ -11513,6 +11506,13 @@
    "slot": "learn",
    "date": "2026-12-26",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261226-10-091513",
+   "slot": "10",
+   "date": "2026-12-26",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -14227,6 +14227,27 @@
    "area": "shader",
    "theme": "頂点とプリミティブを見分けるシステム値",
    "date": "2026-12-25"
+  },
+  {
+   "term": "コピーコンストラクタとRule of Three",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "特殊メンバ関数とRule of Zero",
+   "date": "2026-12-26"
+  },
+  {
+   "term": "Rule of Five（ムーブも含めて宣言する）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "特殊メンバ関数とRule of Zero",
+   "date": "2026-12-26"
+  },
+  {
+   "term": "Rule of Zero（特殊メンバ関数を書かない設計）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "特殊メンバ関数とRule of Zero",
+   "date": "2026-12-26"
   }
  ],
  "quiz": [
