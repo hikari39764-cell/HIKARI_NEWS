@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "c6e0f6fe1d32263b",
-   "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
-   "title": "26BのAIモデルを5.4GBまで圧縮、量子化コンパイラ「LookAtMyQuant」",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-22",
-   "slot": "10",
-   "deadline": null,
-   "source": "GitHub（Hacker News 325pt）",
-   "note": "「何GBなら精度が保てるか」を表で確かめる見方が学べる",
-   "reminded": []
-  },
-  {
-   "id": "c82934c02ed902f3",
-   "url": "http://ricapar.net/ClawDOS/",
-   "title": "1980年代のIBM PCでClaudeが動く、AIエージェントの最小構成「ClawDOS」",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-22",
-   "slot": "10",
-   "deadline": null,
-   "source": "ricapar.net（Hacker News 155pt）",
-   "note": "エージェントの中身は意外と小さい。自作の第一歩に",
-   "reminded": []
-  },
-  {
-   "id": "7fae68ee42283fc0",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2611/20/2000003353/",
-   "title": "Antigravityを他社AIから操作すると規約違反に？ 個人プランの注意点",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-22",
-   "slot": "10",
-   "deadline": null,
-   "source": "ITmedia AI+",
-   "note": "個人でAIツールを組み合わせる前に知っておきたい規約の話",
-   "reminded": []
-  },
-  {
-   "id": "616316fff3ee1f27",
-   "url": "https://www.gamebusiness.jp/article/2026/11/21/28814.html",
-   "title": "C2PA付きの画像は5.8%だけ。AI画像判定3万件が示す「出どころ確認」の難しさ",
-   "category": "ai",
-   "importance": 2,
-   "date": "2026-11-22",
-   "slot": "10",
-   "deadline": null,
-   "source": "GameBusiness.jp（Uravation調査）",
-   "note": "素材のAI利用を説明する場面で、記録に頼りきれない理由が分かる",
-   "reminded": []
-  },
-  {
-   "id": "9eb7a95aeef4ca9a",
-   "url": "https://www.4gamer.net/games/618/G061824/20261121010/",
-   "title": "『Vampire Survivors』個人制作から40人のスタジオへ、poncleが語る成長と失敗",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-22",
-   "slot": "10",
-   "deadline": null,
-   "source": "4Gamer.net（CiGADC講演）",
-   "note": "ヒットの後に「作り続ける仕組み」をどう整えたかが分かる",
-   "reminded": []
-  },
-  {
    "id": "5b190a6655a3a7ff",
    "url": "https://www.4gamer.net/games/790/G079033/20261121013/",
    "title": "『Slay the Spire 2』に協力プレイを入れた理由と、早期アクセスの使い方",
@@ -10462,16 +10397,74 @@
    "source": "Game Programming Patterns（Robert Nystrom）",
    "note": "書き込み中の状態を見せない。更新順のバグも減らせる基本の型",
    "reminded": []
+  },
+  {
+   "id": "1e39c091d02fd9a5",
+   "url": "https://github.com/othersideentertainment/thick-as-thieves",
+   "title": "開発終了のUE5ステルスゲーム『Thick As Thieves』、ソースがMITで公開に",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-26",
+   "slot": "22",
+   "deadline": null,
+   "source": "GitHub（OtherSide Entertainment）／AUTOMATONの報道で話題",
+   "note": "商業UE5ゲームの実コードを読める。まずはPluginsとパッチから",
+   "reminded": []
+  },
+  {
+   "id": "e34cbe2e5d903d2c",
+   "url": "https://automaton-media.com/articles/interviewsjp/20261226-487292/",
+   "title": "怖さは「いつもの場所に1つだけ足す」。『八月三十二日』たっくー氏が語るホラーの作り方",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-26",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（インタビュー）",
+   "note": "「怖がらせる順番」と「場所の根拠」の作り方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "2e91fc3f516a5ee5",
+   "url": "https://automaton-media.com/articles/newsjp/20261226-487288/",
+   "title": "Steamの開発者本人確認が「3か月待ち→5分」に。新方式の報告がXで相次ぐ",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-26",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（AUTOMATON経由）",
+   "note": "Steamで出す予定があるなら、公開前の待ち時間リスクが減るかも",
+   "reminded": []
+  },
+  {
+   "id": "ebd5c479e9e4c861",
+   "url": "https://zenn.dev/deepgroove_blog/articles/89eb867105ef99",
+   "title": "AIで実装が速くなるほど、決める力が残る。Zennで読まれた「エンジニアのキャリア」論",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-26",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（Deep Groove）",
+   "note": "「何を作るか」を言葉にする練習になる。ポートフォリオにも効く",
+   "reminded": []
+  },
+  {
+   "id": "10774b5f4ec19798",
+   "url": "https://migawari-iv.hatenablog.com/entry/2026/12/25/213021",
+   "title": "リバースエンジニアリングCTFの完走者が2年で倍増、優勝は1時間に。AIが変えた「解析の仕事」",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-26",
+   "slot": "22",
+   "deadline": null,
+   "source": "切られたしっぽ（はてなブログ）／はてブで話題",
+   "note": "AIで解析が変わる様子を数字で追える。仕事の変化を考える材料に",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261126-22-211752",
-   "slot": "22",
-   "date": "2026-11-26",
-   "count": 9,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261127-learn-063638",
    "slot": "learn",
@@ -11511,6 +11504,13 @@
   {
    "branch": "claude/special-20261226-special-181732",
    "slot": "special",
+   "date": "2026-12-26",
+   "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261226-22-211508",
+   "slot": "22",
    "date": "2026-12-26",
    "count": 5,
    "status": "ok"
@@ -14268,6 +14268,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "ディスクリプタヒープの運用（CPU側で用意して、GPU用ヒープへコピーする）",
+   "date": "2026-12-26"
+  },
+  {
+   "term": "rsqrt",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "数値の精度と演算",
+   "date": "2026-12-26"
+  },
+  {
+   "term": "mad",
+   "level": "発展",
+   "area": "shader",
+   "theme": "数値の精度と演算",
+   "date": "2026-12-26"
+  },
+  {
+   "term": "precise 修飾子",
+   "level": "応用",
+   "area": "shader",
+   "theme": "数値の精度と演算",
    "date": "2026-12-26"
   }
  ],
@@ -18667,7 +18688,7 @@
   "feeling": 225,
   "prompt": 225
  },
- "last_daily_mail": "2026-12-25",
+ "last_daily_mail": "2026-12-26",
  "specials": [
   {
    "date": "2026-11-16",
