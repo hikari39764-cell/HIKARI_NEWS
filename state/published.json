@@ -1,32 +1,6 @@
 {
  "items": [
   {
-   "id": "5b190a6655a3a7ff",
-   "url": "https://www.4gamer.net/games/790/G079033/20261121013/",
-   "title": "『Slay the Spire 2』に協力プレイを入れた理由と、早期アクセスの使い方",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-22",
-   "slot": "10",
-   "deadline": null,
-   "source": "4Gamer.net（CiGADC講演）",
-   "note": "「説明せず一緒に遊ばせて教える」設計と、データでの機能選びが参考に",
-   "reminded": []
-  },
-  {
-   "id": "75a1f41c9efcd984",
-   "url": "https://www.gamebusiness.jp/article/2026/11/21/28811.html",
-   "title": "SHIFT UPが新理念「最初から最後まで手作り」、AI利用の反発を経て",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-22",
-   "slot": "10",
-   "deadline": null,
-   "source": "GameBusiness.jp（G-CON講演）",
-   "note": "AIの使いどころの線引きを、就活や作品説明に生かせる",
-   "reminded": []
-  },
-  {
    "id": "e934be5fca690150",
    "url": "https://zenn.dev/ibuking289/articles/godot4-web-japanese-font-subset",
    "title": "Godotの日本語フォント、Web書き出しで9.6MBが約330KBに縮んだ手順",
@@ -10462,16 +10436,35 @@
    "source": "切られたしっぽ（はてなブログ）／はてブで話題",
    "note": "AIで解析が変わる様子を数字で追える。仕事の変化を考える材料に",
    "reminded": []
+  },
+  {
+   "id": "a0187267309d73a1",
+   "url": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
+   "title": "Godot 4.9 dev 1 が公開：新規プロジェクトは「描画スレッド」が初期設定に",
+   "category": "programmer",
+   "importance": 3,
+   "date": "2026-12-27",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Godot Engine 公式ブログ",
+   "note": "描画を別スレッドに分ける考え方を、エンジンの設定で体験できる",
+   "reminded": []
+  },
+  {
+   "id": "b8fc8693e77b62b4",
+   "url": "https://www.4gamer.net/games/039/G103932/20261225032/",
+   "title": "『世界虚構管理連盟: WPCA』αテストに学ぶ：ジャンプのない操作を「杭とワイヤー」で遊びに変える設計",
+   "category": "planner",
+   "importance": 3,
+   "date": "2026-12-27",
+   "slot": "learn",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "操作を増やさず、道具の使いみちで遊びを広げる設計が学べる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261127-learn-063638",
-   "slot": "learn",
-   "date": "2026-11-27",
-   "count": 13,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261127-10-091516",
    "slot": "10",
@@ -11513,6 +11506,13 @@
    "slot": "22",
    "date": "2026-12-26",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261227-learn-063737",
+   "slot": "learn",
+   "date": "2026-12-27",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -18499,6 +18499,90 @@
    "track": "planner",
    "level": "応用",
    "q": "分岐のあるゲームで、選択肢を増やすたびに書くシーンが倍々に増えて、制作が破綻しかけている。「ストーリーレット（storylet）」方式の説明として、正しいのは？"
+  },
+  {
+   "id": "4ddb8c4cd9c9",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードを C++17 以降でコンパイルして実行したときの説明として正しいのは？"
+  },
+  {
+   "id": "c3d807f3f526",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードを実行したときの出力は？（C++11 以降、必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "c537136f7c29",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "32 ビット浮動小数点の深度バッファを描画で使ったあと、後続のパスでシェーダーから SRV として読みたい。リソースの作成フォーマット、DSV、SRV の組み合わせとして正しいのは"
+  },
+  {
+   "id": "b0f6fcba417d",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコンピュートシェーダーで、各スレッドが自分の番号を groupshared 配列に書き、すぐ次の行で「となりのスレッドが書いた値」を読む。となりの値を確実に読むために、コメント"
+  },
+  {
+   "id": "65f2ea45afc8",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "解像度 1366×768 のレンダーターゲットを、[numthreads(8, 8, 1)] のコンピュートシェーダーで「1 スレッド 1 ピクセル」として処理する。画面全体を漏れ"
+  },
+  {
+   "id": "c0d46a2bef69",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "キャラクターの行動を「有限状態機械（FSM）」で作る。FSM の説明として正しいのは？"
+  },
+  {
+   "id": "fff25d974eed",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "y 軸が上向きの 2D で、原点から見た点 (x, y) = (−1, 1) の方向角（+x 軸から反時計回りの角度）を求めたい。C++ の std::atan2(1.0, -1."
+  },
+  {
+   "id": "06bced1ddece",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "毎フレーム呼ばれる次の関数がある。敵は 1 万体、Enemy は数百バイトで、関数は敵のデータを読むだけで書き換えない。実行が遅い主な原因と、最も適切な直し方は？"
+  },
+  {
+   "id": "588cf2798827",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "アセットファイル（約 20 MB）を読み込むのに、(A) ReadFile で 1 バイトずつ約 2,000 万回読む方法と、(B) 全体のバッファを先に確保して ReadFile"
+  },
+  {
+   "id": "e4437ff24987",
+   "topic": "design",
+   "track": "planner",
+   "level": "応用",
+   "q": "ザコ戦のバランスを調整している。敵は 4 体で、1 体あたり HP 300（合計 1,200）。プレイヤーは 1 秒あたり平均 40 ダメージを与え続けられる（移動で攻撃が途切れる"
+  },
+  {
+   "id": "17d068972c2c",
+   "topic": "ux",
+   "track": "planner",
+   "level": "発展",
+   "q": "ユーザビリティの研究者ジェイコブ・ニールセンは、システムの応答時間について 3 つの限界（約 0.1 秒、約 1 秒、約 10 秒）を示した。そのうち、ユーザーが「システムが即座に"
+  },
+  {
+   "id": "2a926a2d7a57",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "基礎",
+   "q": "物語づくりでいう「ステークス（stakes）」の説明として、最も適切なのは？"
   }
  ],
  "themes": [
@@ -18677,16 +18761,20 @@
   {
    "date": "2026-12-26",
    "title": "ここだけ時間がゆっくり"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "約束の五分前"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 227,
-  "mechanic": 227,
-  "theme": 227,
-  "constraint": 227,
-  "feeling": 225,
-  "prompt": 225
+  "genre": 232,
+  "mechanic": 232,
+  "theme": 232,
+  "constraint": 232,
+  "feeling": 230,
+  "prompt": 230
  },
  "last_daily_mail": "2026-12-26",
  "specials": [
