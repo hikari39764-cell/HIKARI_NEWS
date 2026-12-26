@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "8d0c9fc86bcccced",
-   "url": "https://zenn.dev/yasuakiomokawa/articles/3ac970c3a3a1c7",
-   "title": "AIに「壊れにくいテスト」を書かせる4手順。基準は外から見える振る舞いだけで書く",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-21",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn（トレンド）/ Yasuaki Omokawa",
-   "note": "AIに実装を任せる人へ。テストの書かせ方を4手順で学べる",
-   "reminded": []
-  },
-  {
-   "id": "e1a223b73868864c",
-   "url": "https://manidoraisamy.com/developer-to-architect.html",
-   "title": "「開発者は、告げられないままアーキテクトに昇格した」AI時代の仕事の変化とHNでの反応",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-21",
-   "slot": "22",
-   "deadline": null,
-   "source": "Mani Doraisamy / Hacker News",
-   "note": "AIにコードを任せる前に、人が決める範囲を考えるきっかけに",
-   "reminded": []
-  },
-  {
-   "id": "3e30621eb1a8fdca",
-   "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
-   "title": "C++もVerilogも未経験の人が、AIエージェントでFPGA上のLLM推論を33倍に高速化した記録",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-21",
-   "slot": "22",
-   "deadline": null,
-   "source": "Ankit Gupta / Hacker News",
-   "note": "AIに最適化を任せるとき、人が握るべきものが分かる",
-   "reminded": []
-  },
-  {
-   "id": "35f854dd7615d7ab",
-   "url": "https://news.ycombinator.com/item?id=50583761",
-   "title": "2年失業中の経験15年エンジニアに集まった助言。「AIで作った個人開発だけでは響きにくい」",
-   "category": "community",
-   "importance": 2,
-   "date": "2026-11-21",
-   "slot": "22",
-   "deadline": null,
-   "source": "Hacker News（Ask HN）",
-   "note": "作品の見せ方を考える材料に。成果は「外から確認できる形」で",
-   "reminded": []
-  },
-  {
-   "id": "b6638b340de6a36f",
-   "url": "https://www.4gamer.net/games/574/G057444/20261121015/",
-   "title": "「パルワールド」はどう「オワコン」から戻ってきたか：正式版に向けたポケットペアの3つの施策",
-   "category": "planner",
-   "importance": 4,
-   "date": "2026-11-22",
-   "slot": "learn",
-   "deadline": null,
-   "source": "4Gamer.net（CiGADC／WePlay 2026 講演レポート）",
-   "note": "企画に活かせる視点：人が減ったあとに「何を見せて呼び戻すか」を最初から設計する",
-   "reminded": []
-  },
-  {
-   "id": "18d9f9bc59b30c8a",
-   "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-   "title": "リーマン予想の証明を主張、1700万行のLean形式証明をコミュニティが検証",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-22",
-   "slot": "10",
-   "deadline": null,
-   "source": "Lean community blog / ITmedia AI+",
-   "note": "AIの出した答えを「機械が検査できる形」で信じる方法が見える",
-   "reminded": []
-  },
-  {
    "id": "c6e0f6fe1d32263b",
    "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
    "title": "26BのAIモデルを5.4GBまで圧縮、量子化コンパイラ「LookAtMyQuant」",
@@ -10462,16 +10384,87 @@
    "source": "X で話題（Togetter）",
    "note": "「電話が鳴るまでの3分」だけで体験を作る、小さな企画の見本",
    "reminded": []
+  },
+  {
+   "id": "9e438e8a3315dc93",
+   "url": "https://docswell.com/s/EpicGamesJapan/ZJWJ4V-ACECOMBAT_UFTOKYO26",
+   "title": "『ACE COMBAT 8』のUE5活用。100km四方の空を、採用と不採用の線引きで描く",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-26",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unreal Fest Tokyo 2026（Epic Games Japan / Docswell）",
+   "note": "UE5の機能を「使う・使わない」で決めた理由まで読める",
+   "reminded": []
+  },
+  {
+   "id": "645136bece07e192",
+   "url": "https://cgworld.jp/flashnews/01-202612-OROCHI5.html",
+   "title": "国産エンジン「OROCHI5」のWindows版が無償に。ロイヤリティなしでSteam販売もできる",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-26",
+   "slot": "17",
+   "deadline": null,
+   "source": "CGWORLD",
+   "note": "ロイヤリティなしの国産エンジン。条件と制限を先に確認",
+   "reminded": []
+  },
+  {
+   "id": "9de9330eac65c6d4",
+   "url": "https://qiita.com/ktsubone/items/b7e2417e9bf7a3fefc7a",
+   "title": "テスト3,800件をAIに任せる前に「仕分け」。着手まで19営業日が12営業日に",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-26",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（KIYOラーニング・坪根氏）",
+   "note": "AIに任せる前に「仕分け」する。デバッグにも使える型",
+   "reminded": []
+  },
+  {
+   "id": "9de91cc4834c828e",
+   "url": "https://qiita.com/y-miyake/items/c147793e293dfc984f54",
+   "title": "ExcelやPowerPointはPDFにせず直接AIへ。Geminiで8問×2回の比較",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-26",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "企画書や調整表をAIに読ませる前に、見えない情報を知っておく",
+   "reminded": []
+  },
+  {
+   "id": "7dd666774d055a3d",
+   "url": "https://qiita.com/inoyu-qiita/items/317caeeb82998f57293a",
+   "title": "Claude Code開発者の「今の使い方」。1月と12月でどう変わったか",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-26",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（Boris Cherny氏の投稿の解説）",
+   "note": "指示は手順ではなく成果で。確かめ方まで頼むのがコツ",
+   "reminded": []
+  },
+  {
+   "id": "00bd176f5ac67ea9",
+   "url": "https://gameprogrammingpatterns.com/double-buffer.html",
+   "title": "ちらつきも順番依存も、2つの箱で解決。『Game Programming Patterns』のDouble Bufferの章",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-26",
+   "slot": "17",
+   "deadline": null,
+   "source": "Game Programming Patterns（Robert Nystrom）",
+   "note": "書き込み中の状態を見せない。更新順のバグも減らせる基本の型",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261126-17-161601",
-   "slot": "17",
-   "date": "2026-11-26",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261126-special-181816",
    "slot": "special",
@@ -11513,6 +11506,13 @@
    "slot": "10",
    "date": "2026-12-26",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261226-17-161612",
+   "slot": "17",
+   "date": "2026-12-26",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -14247,6 +14247,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "特殊メンバ関数とRule of Zero",
+   "date": "2026-12-26"
+  },
+  {
+   "term": "シェーダー可視ディスクリプタヒープ",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "ディスクリプタヒープの運用（CPU側で用意して、GPU用ヒープへコピーする）",
+   "date": "2026-12-26"
+  },
+  {
+   "term": "CopyDescriptorsSimple",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "ディスクリプタヒープの運用（CPU側で用意して、GPU用ヒープへコピーする）",
+   "date": "2026-12-26"
+  },
+  {
+   "term": "CopyDescriptors（複数の範囲をまとめてコピー）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "ディスクリプタヒープの運用（CPU側で用意して、GPU用ヒープへコピーする）",
    "date": "2026-12-26"
   }
  ],
