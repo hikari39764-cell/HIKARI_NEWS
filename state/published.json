@@ -1,32 +1,6 @@
 {
  "items": [
   {
-   "id": "80d24312ba3ea9a5",
-   "url": "https://zenn.dev/ibuking289/articles/godot46-kinsoku-line-breaking",
-   "title": "Godotの日本語折り返しで「っ」「ー」が行頭に来る問題。設定1行での直し方",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-23",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（@ibuking289）",
-   "note": "日本語UIを作ると一度は踏む折り返しの罠と、設定1行での対処法",
-   "reminded": []
-  },
-  {
-   "id": "eb76140342640f52",
-   "url": "https://zenn.dev/cliffy/articles/a3f55476dba1a1",
-   "title": "「避けられるはずなのに死ぬ」を防ぐ。弾幕の隙間を不変条件とテストで保証する設計",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-23",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（@cliffy）",
-   "note": "理不尽な死を、感覚でなく数字とテストで防ぐ考え方",
-   "reminded": []
-  },
-  {
    "id": "1618a40fe3236987",
    "url": "https://zenn.dev/jinchouge_mj/articles/f5b6d14a5654dc",
    "title": "序章で4割が離脱。流入元の計測から直した、個人開発ノベルゲームの改善記録",
@@ -10462,16 +10436,35 @@
    "source": "Zenn（犬G）／unity1week アドベントカレンダー",
    "note": "ジャム作品をSteamへ。短期開発をポートフォリオに活かす実例",
    "reminded": []
+  },
+  {
+   "id": "e63f087357f1f2ed",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "title": "JSON を GPU で解析する連載が始動：「文字列の内か外か」を、状態遷移の合成とスキャンで並列に判定する",
+   "category": "programmer",
+   "importance": 3,
+   "date": "2026-12-28",
+   "slot": "learn",
+   "deadline": null,
+   "source": "chunkofcoal.com（JSON Huang, Part 1）",
+   "note": "並列スキャンを「別の問題に使う」発想が学べる。GPU 計算の読み物として",
+   "reminded": []
+  },
+  {
+   "id": "062489a718e9800b",
+   "url": "https://www.gamebusiness.jp/article/2026/12/16/29177.html",
+   "title": "『ビースト・オブ・リンカネーション』の企画術：要素をいったん全部捨て、「感覚」から論理で組み上げる（CEDEC+KYUSHU 2026）",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-28",
+   "slot": "learn",
+   "deadline": null,
+   "source": "GameBusiness.jp（CEDEC+KYUSHU 2026 講演レポート）",
+   "note": "企画に活かせる視点：機能から考えず、「残したい感覚」から要素を導く",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261128-learn-063550",
-   "slot": "learn",
-   "date": "2026-11-28",
-   "count": 13,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261128-10-091530",
    "slot": "10",
@@ -11513,6 +11506,13 @@
    "slot": "22",
    "date": "2026-12-27",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261228-learn-063745",
+   "slot": "learn",
+   "date": "2026-12-28",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -18646,6 +18646,90 @@
    "track": "planner",
    "level": "基礎",
    "q": "物語づくりでいう「ステークス（stakes）」の説明として、最も適切なのは？"
+  },
+  {
+   "id": "1acc075fe25b",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードを実行したときの出力は？（C++20 以降、必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "78e6fe1c98c3",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次のコードの説明として正しいのは？（C++17 以降、必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "303f6f79606c",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "HLSL の smoothstep(0.0, 1.0, x) は、t = saturate(x) として t * t * (3 − 2 * t) を返す。x = 0.25 のときの"
+  },
+  {
+   "id": "8fc03a48538c",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "DX12 で、コマンドリストを ExecuteCommandLists に渡した直後（GPU が実行中の可能性がある）の扱いとして、正しいのは？"
+  },
+  {
+   "id": "d940ab157b7d",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "テクスチャ座標 u が負の値になることがある（例：u = −0.25）。繰り返し（タイリング）として u を [0, 1) に折り返し、−0.25 なら 0.75 を得たい。HLS"
+  },
+  {
+   "id": "4731488cc2a2",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "斜め移動も上下左右と同じコスト 1 で許される 8 方向のグリッドで、A* による経路探索を作っている。ヒューリスティック h に、マンハッタン距離（|dx| + |dy|）を使っ"
+  },
+  {
+   "id": "4ee67d487061",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "半径 R の円の内側に、点を一様ランダム（面積あたりの密度が同じ）に撒きたい。rand01() は [0, 1) の一様乱数で、角度は θ = 2π × rand01() とする。"
+  },
+  {
+   "id": "98ce5ceac849",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "3D ゲームのテクスチャにミップマップを使う理由として、最も適切なのは？"
+  },
+  {
+   "id": "c4910ae77d3d",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "DX12 で、アップロードヒープ上の定数バッファを Map したまま保持し、毎フレーム次の関数を呼んでいる。性能面で最も改善すべき点は？"
+  },
+  {
+   "id": "5c355a0c03cb",
+   "topic": "design",
+   "track": "planner",
+   "level": "基礎",
+   "q": "ゲームデザイン（ゲーム理論）でいう「完全情報ゲーム」の説明として、正しいのは？"
+  },
+  {
+   "id": "b9e7711325b4",
+   "topic": "level",
+   "track": "planner",
+   "level": "基礎",
+   "q": "レベルデザインの「ペーシング」の説明として、最も適切なのは？"
+  },
+  {
+   "id": "8037a3e1279d",
+   "topic": "ux",
+   "track": "planner",
+   "level": "発展",
+   "q": "英語で作ったメニュー画面を、ドイツ語など複数の言語に翻訳して展開する。ボタンの幅は、英語の短いラベルに合わせた固定幅になっている。最も適切な対応は？"
   }
  ],
  "themes": [
@@ -18828,16 +18912,20 @@
   {
    "date": "2026-12-27",
    "title": "約束の五分前"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "見送る側"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 232,
-  "mechanic": 232,
-  "theme": 232,
-  "constraint": 232,
-  "feeling": 230,
-  "prompt": 230
+  "genre": 237,
+  "mechanic": 237,
+  "theme": 237,
+  "constraint": 237,
+  "feeling": 235,
+  "prompt": 235
  },
  "last_daily_mail": "2026-12-27",
  "specials": [
