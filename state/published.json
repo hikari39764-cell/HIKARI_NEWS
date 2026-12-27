@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "e934be5fca690150",
-   "url": "https://zenn.dev/ibuking289/articles/godot4-web-japanese-font-subset",
-   "title": "Godotの日本語フォント、Web書き出しで9.6MBが約330KBに縮んだ手順",
-   "category": "tech",
-   "importance": 5,
-   "date": "2026-11-22",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（imai ibuki）",
-   "note": "Web版の容量を一気に減らす、日本語ゲームの定番対策",
-   "reminded": []
-  },
-  {
-   "id": "b2bfd7b26fcda208",
-   "url": "https://zenn.dev/gamedevlife/articles/samurai100-project-slimming",
-   "title": "44.8GBのUnityプロジェクトが約4.6GBに。容量の正体は「Gitに残った大容量ファイルの履歴」だった",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-22",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（GameDevLife）",
-   "note": "重いと感じたら、削る前に「内訳を測る」。その手順が分かる",
-   "reminded": []
-  },
-  {
-   "id": "f9de526317840ae2",
-   "url": "https://zenn.dev/samuphys/articles/3a32a4fad3b7b4",
-   "title": "6,370万ポリゴンの街でGodotとUE5.8を計測。「重さ比べ」の結果と、数字の読み方の注意点",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-22",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（samuphys）",
-   "note": "エンジン選びを数字で考える練習になる。限界の読み方も学べる",
-   "reminded": []
-  },
-  {
-   "id": "537cff1cff66a119",
-   "url": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
-   "title": "UE 5.9 Previewの描画まわり：順序に依存しない半透明、Nanite culling改善、Lumen World Cache",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-22",
-   "slot": "17",
-   "deadline": null,
-   "source": "Epic Games（UE 5.9 リリースノート）",
-   "note": "次のUEで描画とアニメがどう変わるか、先に把握できる",
-   "reminded": []
-  },
-  {
-   "id": "8a67f79b06967f2c",
-   "url": "https://zenn.dev/shoyomayabot/articles/ai-game-dev-not-fun-lessons",
-   "title": "AIエージェント総出でホラーゲームを作ったら「全然面白くなかった」。AIレビューの死角と対策",
-   "category": "ai_howto",
-   "importance": 5,
-   "date": "2026-11-22",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（shoyomayabot）",
-   "note": "AI任せ開発の落とし穴と、人が遊んで確かめる手順が分かる",
-   "reminded": []
-  },
-  {
-   "id": "fe2640d505af0c17",
-   "url": "https://zenn.dev/akeboko/articles/cb36712c070c70",
-   "title": "コードが書けない大学生が6週間でゲームを移植。鍵は「AIの完了報告を信じない」仕組みだった",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-22",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（あけぼこ）",
-   "note": "AIに大きく任せるほど、検証の仕組みが成否を分けると分かる",
-   "reminded": []
-  },
-  {
-   "id": "a4b3305dfdbe0ce6",
-   "url": "https://zenn.dev/hironoah/articles/claude-code-my-workflow-202611",
-   "title": "「書くのはAI、疑うのは別のAI、決めるのは自分」。毎日Claude Codeを使う開発者の運用ルール",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-22",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（hironoah）",
-   "note": "AIに任せつつ事故を防ぐ、具体的なルールの作り方が学べる",
-   "reminded": []
-  },
-  {
-   "id": "7e3672ec70e46a20",
-   "url": "https://magic.wizards.com/en/news/making-magic/ten-things-every-game-needs-part-1-2011-10-24",
-   "title": "『ゲームに必要な10のこと』。Magicのチーフデザイナーが小学生向けに絞り込んだ設計の基本",
-   "category": "classic",
-   "importance": 4,
-   "date": "2026-11-22",
-   "slot": "17",
-   "deadline": null,
-   "source": "Wizards of the Coast（Making Magic）",
-   "note": "発表から10年以上たっても使える、自作ゲームの診断チェックリスト",
-   "reminded": []
-  },
-  {
    "id": "a34f45a76f7c5759",
    "url": "https://linebender.org/blog/next-100-guis/",
    "title": "Rust製GUIを作る人への助言。即時モードは「最初の9割」が楽で「残りの1割」が重い",
@@ -10462,16 +10358,113 @@
    "source": "4Gamer.net",
    "note": "操作を増やさず、道具の使いみちで遊びを広げる設計が学べる",
    "reminded": []
+  },
+  {
+   "id": "7a45b185cff53085",
+   "url": "https://openai.com/index/playco-game-prototyping-with-astra/",
+   "title": "「共通の土台」を作ってから3本に分岐。OpenAIが紹介したPlaycoのAIゲーム試作術",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-27",
+   "slot": "10",
+   "deadline": null,
+   "source": "OpenAI（Playco事例）",
+   "note": "試作を「共通の土台→3本に分岐」で作る手順は、AIなしでも真似できる",
+   "reminded": []
+  },
+  {
+   "id": "8fa88aba7f82266a",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "title": "「もうコードを読むな」は本当？ Hacker Newsで割れた、AI時代のコードの読み方",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-27",
+   "slot": "10",
+   "deadline": null,
+   "source": "Hacker News（Ask HN）",
+   "note": "AIが書いたコードをどこまで読むべきか、判断の基準が自分の言葉になる",
+   "reminded": []
+  },
+  {
+   "id": "7f798170994f9057",
+   "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
+   "title": "AIに作らせるほど、共通ライブラリが育たない？ 「直接実装」で見えなくなる設計の学び",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-27",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn（sisiodos）",
+   "note": "「AIが速く直接書く」ことの落とし穴が、複数作品を作る人にも当てはまる",
+   "reminded": []
+  },
+  {
+   "id": "6b6017cb21dcf1e4",
+   "url": "https://gori.me/macbookair/174212",
+   "title": "16GBのMacBook Airで、19.5GBのAIを4.8GBに圧縮して動かす。Neutrino-2の数字と注意点",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-27",
+   "slot": "10",
+   "deadline": null,
+   "source": "gori.me",
+   "note": "手元のノートPCでAIが動くか、メモリで判断する見方が身につく",
+   "reminded": []
+  },
+  {
+   "id": "44e96f1a43503b89",
+   "url": "https://80.lv/articles/twitch-streamer-copied-someone-else-s-indie-game-using-ai-live",
+   "title": "人気配信者が体験版を遊び、その場でAIに似たゲームを作らせた。開発者が受けた衝撃と「デモを出す怖さ」",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-27",
+   "slot": "10",
+   "deadline": null,
+   "source": "80.lv",
+   "note": "体験版を出す前に、自分の作品の「真似されにくい強み」を考えるきっかけに",
+   "reminded": []
+  },
+  {
+   "id": "9327355bec885270",
+   "url": "https://steamdb.com/en/steam/steam-next-fest-february-2027-cancelled",
+   "title": "Valveが2027年2月のSteam Next Festを中止。審査待ちの滞りが、リリース計画を直撃する",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-27",
+   "slot": "10",
+   "deadline": null,
+   "source": "SteamDB（Valve発表の整理）",
+   "note": "発売計画を1つのイベントに頼らない大切さと、審査の余裕の取り方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "80016ec5ba51b994",
+   "url": "https://www.famitsu.com/article/202612/98583",
+   "title": "ハトに紛れて、ハトのふりをした敵を撃つ。無料の『Pigeon Agents』が「圧倒的に好評」の理由",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-27",
+   "slot": "10",
+   "deadline": null,
+   "source": "ファミ通.com",
+   "note": "「1つの設定から駆け引きを作る」発想が、ゲームジャムの企画にそのまま使える",
+   "reminded": []
+  },
+  {
+   "id": "f4ef495a3aaf3521",
+   "url": "https://pruning-sim.synaverse.workers.dev/",
+   "title": "「切って、一年待つ」で結果が返ってくる。果樹の剪定ゲーム『一枝一年』の時間差フィードバック",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-27",
+   "slot": "10",
+   "deadline": null,
+   "source": "一枝一年（はてなブックマーク「ゲーム」で話題）",
+   "note": "結果が1年後に返るゲームで、フィードバックの見せ方を学べる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261127-10-091516",
-   "slot": "10",
-   "date": "2026-11-27",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261127-17-161508",
    "slot": "17",
@@ -11513,6 +11506,13 @@
    "slot": "learn",
    "date": "2026-12-27",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261227-10-091554",
+   "slot": "10",
+   "date": "2026-12-27",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -14290,6 +14290,27 @@
    "area": "shader",
    "theme": "数値の精度と演算",
    "date": "2026-12-26"
+  },
+  {
+   "term": "std::clamp（値を範囲に収める）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "補間と範囲制限（clamp / lerp / midpoint）",
+   "date": "2026-12-27"
+  },
+  {
+   "term": "std::lerp（線形補間）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "補間と範囲制限（clamp / lerp / midpoint）",
+   "date": "2026-12-27"
+  },
+  {
+   "term": "std::midpoint（オーバーフローしない中間値）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "補間と範囲制限（clamp / lerp / midpoint）",
+   "date": "2026-12-27"
   }
  ],
  "quiz": [
