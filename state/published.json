@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "3c4f4993adcaa465",
-   "url": "https://github.com/gulivan/worker755",
-   "title": "あなたがAIの「部下」になるゲーム『Worker 755』、LLMの上司が指示を出し出来を採点する",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "10",
-   "deadline": null,
-   "source": "GitHub（gulivan） / Hacker News",
-   "note": "AIに任せる側の落とし穴を、遊びながら体験できる題材",
-   "reminded": []
-  },
-  {
-   "id": "4f0ed76760ef2783",
-   "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-   "title": "自分のPCでローカルAIを動かす入門、VRAM別のモデル選びと量子化の目安",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "10",
-   "deadline": null,
-   "source": "GPU Partner",
-   "note": "自分のGPUで動かせるモデルが、表を見るだけで決められる",
-   "reminded": []
-  },
-  {
-   "id": "4c786fb3af5a18b9",
-   "url": "https://www.4gamer.net/games/991/G999110/20261122008/",
-   "title": "『FF7』リメイクの再構築を北瀬氏が語る、変えない軸は「命」、変えたのは見せ方",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-23",
-   "slot": "10",
-   "deadline": null,
-   "source": "4Gamer（G-STAR 2026）",
-   "note": "「何を変えて、何を守るか」の判断基準を、現場の言葉で学べる",
-   "reminded": []
-  },
-  {
-   "id": "ac88fe4ffdb9d9ea",
-   "url": "https://www.4gamer.net/games/060/G106039/20261122009/",
-   "title": "1人で3年、UE5製の『BABA YAGA』。ボンバーマン式の爆弾をレベルアップ選択で作り替えた設計",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "10",
-   "deadline": null,
-   "source": "4Gamer（WePlay Expo 2026）",
-   "note": "有名な遊びを土台に、1か所だけ変えて個性を出す実例",
-   "reminded": []
-  },
-  {
-   "id": "6f0ea060dbce24e3",
-   "url": "https://www.4gamer.net/games/060/G106040/20261122012/",
-   "title": "『Shape Sender Deluxe』、答えを1つに決めない物理パズルと、音楽が自動でできる効果音の設計",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "10",
-   "deadline": null,
-   "source": "4Gamer（WePlay Expo 2026）",
-   "note": "「正解を示さない」設計と、音が曲になる工夫がそのまま参考になる",
-   "reminded": []
-  },
-  {
-   "id": "c247d9e8519a6b50",
-   "url": "https://www.4gamer.net/games/991/G999110/20261122005/",
-   "title": "G-STARインディー賞、全5部門15作品。受賞作から見える「遊びの切り口」の作り方",
-   "category": "industry",
-   "importance": 2,
-   "date": "2026-11-23",
-   "slot": "10",
-   "deadline": null,
-   "source": "4Gamer（G-STAR 2026）",
-   "note": "15作品の「一文で言える強み」が、自分の企画づくりの手本になる",
-   "reminded": []
-  },
-  {
    "id": "80d24312ba3ea9a5",
    "url": "https://zenn.dev/ibuking289/articles/godot46-kinsoku-line-breaking",
    "title": "Godotの日本語折り返しで「っ」「ー」が行頭に来る問題。設定1行での直し方",
@@ -10462,16 +10384,87 @@
    "source": "Lost Garden / Daniel Cook",
    "note": "企画の「繰り返す部分」と「一度きりの部分」を仕分ける目が育つ",
    "reminded": []
+  },
+  {
+   "id": "f48e61247a6219d9",
+   "url": "https://zenn.dev/matapstudio/articles/870f604c53de1b",
+   "title": "「ぶつかれないおじさん」の難易度調整。判定は固定、変えたのは「よけ始める速さ」だけ",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-27",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（matapstudio）",
+   "note": "難易度は「公平さを壊さない1つの数値」で動かす。数字つきの実例",
+   "reminded": []
+  },
+  {
+   "id": "2ee209b27f140416",
+   "url": "https://zenn.dev/wa_rp_studio/articles/godot-stale-pending-write",
+   "title": "Godotで「古い保存データが新しい保存を上書き」。裏スレッド書き込みの落とし穴と、確実に落とすテスト",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-27",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（wa_rp_studio）",
+   "note": "再現しにくいバグを「隙間の状態を作るテスト」で確実に捕まえる実例",
+   "reminded": []
+  },
+  {
+   "id": "001c1c8dc1a97c5f",
+   "url": "https://zenn.dev/curious_dev/articles/ddc821239ead1e",
+   "title": "28.8kbpsのモデムで大軍を同期した『Age of Empires』。送ったのは「状態」ではなく「命令」",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-27",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（curious_dev）／原典：GDC 2001講演",
+   "note": "「何を送るか」を変えて帯域問題を解いた、25年前のネットコードの定番",
+   "reminded": []
+  },
+  {
+   "id": "5c897c082b3be666",
+   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+   "title": "Poisson・Voronoi・Lloyd緩和で、どんな形も花模様で埋める。MIT Media Labの作例がHNで話題",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-27",
+   "slot": "22",
+   "deadline": null,
+   "source": "MIT Media Lab（Future Sketches）／Hacker News",
+   "note": "「重ならず均等」を作る定番の部品が、1つの作例で全部見られる",
+   "reminded": []
+  },
+  {
+   "id": "217c79243a8b9b00",
+   "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1",
+   "title": "「みんな作っているのに誰も使っていない」。HNで1,000pt超のスレッドをQiitaが整理",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-27",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（@yangon）／Hacker News",
+   "note": "作品を公開する前に「誰のためか」を決める。HNの議論を日本語で",
+   "reminded": []
+  },
+  {
+   "id": "bfa1c42a6cc03b19",
+   "url": "https://zenn.dev/kenji966/articles/3eaf5b4a0a1969",
+   "title": "ゲームジャムの1分作品がSteamへ。長期開発を止めて『墨斬』を選んだ個人開発者の判断",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-27",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（犬G）／unity1week アドベントカレンダー",
+   "note": "ジャム作品をSteamへ。短期開発をポートフォリオに活かす実例",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261127-22-211451",
-   "slot": "22",
-   "date": "2026-11-27",
-   "count": 5,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261128-learn-063550",
    "slot": "learn",
@@ -11513,6 +11506,13 @@
    "slot": "special",
    "date": "2026-12-27",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261227-22-211547",
+   "slot": "22",
+   "date": "2026-12-27",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -14331,6 +14331,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "クリア操作（Clear）",
+   "date": "2026-12-27"
+  },
+  {
+   "term": "atan2（2引数のアークタンジェント）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "角度と三角関数",
+   "date": "2026-12-27"
+  },
+  {
+   "term": "sincos（サインとコサインを同時に取得）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "角度と三角関数",
+   "date": "2026-12-27"
+  },
+  {
+   "term": "UVの回転（中心を基準にした2D回転）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "角度と三角関数",
    "date": "2026-12-27"
   }
  ],
@@ -18818,7 +18839,7 @@
   "feeling": 230,
   "prompt": 230
  },
- "last_daily_mail": "2026-12-26",
+ "last_daily_mail": "2026-12-27",
  "specials": [
   {
    "date": "2026-11-16",
