@@ -1,32 +1,6 @@
 {
  "items": [
   {
-   "id": "61dcf1169479ac82",
-   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-   "title": "AIが出した案を形式証明で検算させる。DeepMindの量子アルゴリズム改善に見る使い方",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-24",
-   "slot": "10",
-   "deadline": null,
-   "source": "Google DeepMind Blog",
-   "note": "AIの出力を「検算役」に通す設計は、自分の制作にも使える",
-   "reminded": []
-  },
-  {
-   "id": "16bb99b56d17dd63",
-   "url": "https://unity.com/blog/ai-vibe-coding-vs-buying-managed-infrastructure",
-   "title": "UnityをAIに触らせるなら、どこまで任せる？「表面」はバイブコーディング、「土台」は任せない",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-24",
-   "slot": "17",
-   "deadline": null,
-   "source": "Unity Blog",
-   "note": "試すならまず「使い捨てのエディタ拡張」をAIに頼む",
-   "reminded": []
-  },
-  {
    "id": "ff5f056ab9a6869d",
    "url": "https://zenn.dev/teradox_blog/articles/8ec76cc0d9e2bb",
    "title": "コードを全部読まずに本番公開。Claude Codeで87本をマージした開発者が仕組みで守ったこと",
@@ -10445,16 +10419,35 @@
    "source": "AUTOMATON（就職連載）",
    "note": "対象：ゲーム業界志望の学生全般（記事はデザイナー職中心）。時期の全体像を把握できる",
    "reminded": []
+  },
+  {
+   "id": "0784bfb319b9da3e",
+   "url": "https://zenn.dev/tanukiring/articles/df670e0bc52146",
+   "title": "Unityの「やりがちな書き方」10選：Update に全部書く、?. が効かない、などの直し方",
+   "category": "programmer",
+   "importance": 3,
+   "date": "2026-12-29",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Zenn（tanukiring）",
+   "note": "自分のUnityコードを5分で見直せる、10個のチェックリスト",
+   "reminded": []
+  },
+  {
+   "id": "afcd8c0339e5d600",
+   "url": "https://80.lv/articles/building-a-delivery-sim-with-a-bmx-riding-raccoon-set-on-a-japanese-island/",
+   "title": "『TANUKI: Pon's Summer』開発記：Google マップで街を試作し、ブロックで島を組み、ツールに2か月かけた判断",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-29",
+   "slot": "learn",
+   "deadline": null,
+   "source": "80.lv",
+   "note": "企画に活かせる視点：実在の地図に箱を置くだけで、街の遊び心地は確かめられる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261129-learn-063643",
-   "slot": "learn",
-   "date": "2026-11-29",
-   "count": 13,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261129-10-091512",
    "slot": "10",
@@ -11496,6 +11489,13 @@
    "slot": "22",
    "date": "2026-12-28",
    "count": 9,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261229-learn-063517",
+   "slot": "learn",
+   "date": "2026-12-29",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -18776,6 +18776,90 @@
    "track": "planner",
    "level": "発展",
    "q": "英語で作ったメニュー画面を、ドイツ語など複数の言語に翻訳して展開する。ボタンの幅は、英語の短いラベルに合わせた固定幅になっている。最も適切な対応は？"
+  },
+  {
+   "id": "2c8ec289fed6",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "例外が投げられたときのスタックの巻き戻しについて。次のコードを実行したときの出力は？（必要なヘッダーはインクルード済みとする）"
+  },
+  {
+   "id": "d077c792634c",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "std::map の operator[] の動作について。次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み、C++11 以降）"
+  },
+  {
+   "id": "0ab3e73e98ec",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "DEFAULT ヒープにある RGBA8 のレンダーターゲットの内容を、スクリーンショット保存のために CPU で読み出したい。正しい方法は？"
+  },
+  {
+   "id": "deae248330b2",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "HLSL の step 関数について。次のコードで、float3 の r の値は？"
+  },
+  {
+   "id": "b73b534e5aeb",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "ゲームの画面を、タイトル → ゲーム → ポーズ → 設定、のように切り替える。どの画面からでも「戻る」で直前の画面に戻れるようにしたい。管理方法として最も適切なのは？"
+  },
+  {
+   "id": "caf4988064b6",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "ジョブシステムで、複数のワーカースレッドが同じ std::vector<int> results に結果を書き込みたい。正しい説明は？（要素数は事前に分かっているとする）"
+  },
+  {
+   "id": "4892d73cbdc0",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "ガチャの排出率が 1 回あたり 3%（毎回独立）のとき、100 連続で引いて「少なくとも 1 回は当たる」確率に最も近いのは？"
+  },
+  {
+   "id": "a16426e156b3",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "キャラクターの向きを、現在の角度 350° から目標の角度 10° へ、最短の回り方で滑らかに近づけたい。補間の割合 t = 0.5 のときの角度は？（角度は 0°〜360° で表"
+  },
+  {
+   "id": "92a263bdae63",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "0〜255 の乱数 100 万個が入った配列に、次のループをかける。配列を先にソートしてから実行すると、ソートしないときより速くなることがある（if が実際に分岐命令にコンパイルさ"
+  },
+  {
+   "id": "a567ebd33bd2",
+   "topic": "design",
+   "track": "planner",
+   "level": "発展",
+   "q": "レースゲームに、先頭との差が開いた車を少し速くし、先頭の車を少し遅くする「ラバーバンド（追い上げ補正）」を入れる。この仕組みの狙いと、よく指摘される欠点の組み合わせとして最も適切な"
+  },
+  {
+   "id": "064f82bfc25a",
+   "topic": "level",
+   "track": "planner",
+   "level": "基礎",
+   "q": "レベルデザインで、見た目をほとんど作り込む前の「グレーボックス（ホワイトボックス）」の段階を作る主な目的として、最も適切なのは？"
+  },
+  {
+   "id": "735499499174",
+   "topic": "ux",
+   "track": "planner",
+   "level": "基礎",
+   "q": "UX の法則の「ヒックの法則（Hick's Law）」の説明として、正しいのは？"
   }
  ],
  "themes": [
@@ -18962,16 +19046,20 @@
   {
    "date": "2026-12-28",
    "title": "見送る側"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "こわれてから、はじまる"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 237,
-  "mechanic": 237,
-  "theme": 237,
-  "constraint": 237,
-  "feeling": 235,
-  "prompt": 235
+  "genre": 242,
+  "mechanic": 242,
+  "theme": 242,
+  "constraint": 242,
+  "feeling": 240,
+  "prompt": 240
  },
  "last_daily_mail": "2026-12-28",
  "specials": [
