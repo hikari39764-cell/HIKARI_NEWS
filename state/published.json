@@ -1,92 +1,6 @@
 {
  "items": [
   {
-   "id": "4db104e33d86c697",
-   "url": "https://togetter.com/li/2773940",
-   "title": "「猫を撫でるだけ」のブラウザゲームがXで話題。評価されたのは質感と音、割れたのは入力",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "22",
-   "deadline": null,
-   "source": "X で話題（Togetter）／AUTOMATON",
-   "note": "質感・音・入力のどこが評価され、どこが改善点になったかが分かる",
-   "reminded": []
-  },
-  {
-   "id": "02255f4188d001d7",
-   "url": "https://qiita.com/minorun365/items/faa50b7662b86e1df29c",
-   "title": "AIに書かせたブログを「AI臭さ」から救う手順。開発日記・ポートフォリオにも使える",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "22",
-   "deadline": null,
-   "source": "Qiita（minorun365）",
-   "note": "AIに書かせても自分の作品説明になる、6つの手順が学べる",
-   "reminded": []
-  },
-  {
-   "id": "01914533a422d5c0",
-   "url": "https://danielsada.tech/blog/assume-people-are-not-interested-in-your-blog-post/",
-   "title": "「読者は興味がない」前提で書く。HNで222ptの短いブログ術",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "22",
-   "deadline": null,
-   "source": "Hacker News／Daniel Sada",
-   "note": "冒頭3行の書き方が変わる。開発日記や進捗報告にそのまま使える",
-   "reminded": []
-  },
-  {
-   "id": "c49958a39a9f9a63",
-   "url": "https://rokujyouhitoma.hatenablog.com/entry/2026/11/23/135112",
-   "title": "「AI時代に食いっぱぐれるエンジニア」の分かれ目は何か。はてブで読まれた私見",
-   "category": "community",
-   "importance": 2,
-   "date": "2026-11-23",
-   "slot": "22",
-   "deadline": null,
-   "source": "はてなブログ（rokujyouhitoma）／はてブ",
-   "note": "AI時代の学び方を考える材料。主張は筆者の私見として読もう",
-   "reminded": []
-  },
-  {
-   "id": "e138f5f88476d4c2",
-   "url": "https://www.cyberagent.co.jp/careers/students/event/detail/id=33949",
-   "title": "サイバーエージェント「Game Client College」。Unityの設計を学ぶ無料講座、1次は12/6まで",
-   "category": "chance",
-   "importance": 5,
-   "date": "2026-11-23",
-   "slot": "22",
-   "deadline": "2026-12-06",
-   "source": "サイバーエージェント 学生向け採用ページ",
-   "note": "参加条件：2028年入社可・ゲーム開発経験あり。受講無料で交通費支給",
-   "reminded": [
-    7,
-    3,
-    0
-   ]
-  },
-  {
-   "id": "5f70e6fa0463993b",
-   "url": "https://job.rikunabi.com/job_descriptions/8c81ffc3dc394c8d/",
-   "title": "ポケモンの原著作権者クリーチャーズ、28卒ゲームプログラマーの本選考。12/14 18:00まで",
-   "category": "chance",
-   "importance": 4,
-   "date": "2026-11-23",
-   "slot": "22",
-   "deadline": "2026-12-14",
-   "source": "リクナビ（クリーチャーズ）",
-   "note": "参加条件：28卒、OOPの経験。作品は任意だが出すと強い",
-   "reminded": [
-    7,
-    3,
-    0
-   ]
-  },
-  {
    "id": "7256c78b6d9831a3",
    "url": "https://hrmos.co/pages/aiming/jobs/2310986028893249538",
    "title": "Aiming 28/29卒向けエンジニア冬季インターン。1〜2週間、本選考スキップ特典あり、12/31まで",
@@ -10464,16 +10378,87 @@
    "source": "4Gamer（Access Accepted 第884回）",
    "note": "2026年のデザインの流れを10本で一望。企画を語る言葉の材料に",
    "reminded": []
+  },
+  {
+   "id": "9b9e29e7278ed9e3",
+   "url": "https://zenn.dev/ny111/articles/urp-forward-plus",
+   "title": "URPのForward+をコードで読む。ライトを「タイル×奥行き」のビットで絞る仕組み",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-28",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（Applibot Advent Calendar 2026）",
+   "note": "ライトが増えても重くならない理由を、ビット演算とコードで腹落ちさせる",
+   "reminded": []
+  },
+  {
+   "id": "1dc6da5d1cf9fdca",
+   "url": "https://cgworld.jp/flashnews/01-202612-Monolith-sequencer.html",
+   "title": "MayaのアニメをUE5のシーケンスに自動で組む。モノリスソフトのTAが公開した手順",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-28",
+   "slot": "17",
+   "deadline": null,
+   "source": "CGWORLD／モノリスソフト TECH BLOG",
+   "note": "ツール化で作業を減らす発想が、TAや技術職の作品集にそのまま使える",
+   "reminded": []
+  },
+  {
+   "id": "ab0ab695201dd5cd",
+   "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f",
+   "title": "Claude Codeと会話して、実在の町を走れるドライブゲームに改造。数値で直した記録",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-28",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@poruruba）",
+   "note": "改善を数字で測りながらAIに頼む。ゲームの手触り調整にそのまま使える",
+   "reminded": []
+  },
+  {
+   "id": "11e4a6c51e1804d4",
+   "url": "https://zenn.dev/port_inc/articles/dd90fc873d0ba4",
+   "title": "1日AIだけを触る「AIアクションデー」を5回開催。34作品中30作品がその日に公開できた",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-28",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（ポート株式会社 エンジニアブログ）",
+   "note": "AI前提のジャム運営に使える、準備・公開・安全対策のチェックリスト",
+   "reminded": []
+  },
+  {
+   "id": "f97361b2dd3ae5cf",
+   "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
+   "title": "ClaudeのProject機能を入門。依頼1つで設計・実装・確認のスレッドが並行して走る",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-28",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（Gemcook Tech Blog）",
+   "note": "試すなら、動作確認まで含めた1文の依頼で、並行スレッドの動きを見てみる",
+   "reminded": []
+  },
+  {
+   "id": "910a0c72e562fcc9",
+   "url": "https://www.maddymakesgames.com/articles/celeste_and_forgiveness/index.html",
+   "title": "操作が「優しい」から難しいのに遊べる。Celesteの10の工夫（Celeste & Forgiveness）",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-28",
+   "slot": "17",
+   "deadline": null,
+   "source": "Maddy Thorson（Celeste開発者）",
+   "note": "高難度でも嫌にならない理由は「優しい判定」。自作の猶予フレームを調整する手本になる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261128-17-161558",
-   "slot": "17",
-   "date": "2026-11-28",
-   "count": 6,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261128-special-181533",
    "slot": "special",
@@ -11515,6 +11500,13 @@
    "slot": "10",
    "date": "2026-12-28",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261228-17-161511",
+   "slot": "17",
+   "date": "2026-12-28",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -14375,6 +14367,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "単位とIDを型で区別する",
+   "date": "2026-12-28"
+  },
+  {
+   "term": "ResizeBuffers（バックバッファのリサイズ）",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "ウィンドウのリサイズとフルスクリーン切り替え",
+   "date": "2026-12-28"
+  },
+  {
+   "term": "MakeWindowAssociation（Alt+Enterの扱い）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "ウィンドウのリサイズとフルスクリーン切り替え",
+   "date": "2026-12-28"
+  },
+  {
+   "term": "SetFullscreenStateとResizeTarget（全画面を自前で制御）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "ウィンドウのリサイズとフルスクリーン切り替え",
    "date": "2026-12-28"
   }
  ],
