@@ -1,134 +1,6 @@
 {
  "items": [
   {
-   "id": "7256c78b6d9831a3",
-   "url": "https://hrmos.co/pages/aiming/jobs/2310986028893249538",
-   "title": "Aiming 28/29卒向けエンジニア冬季インターン。1〜2週間、本選考スキップ特典あり、12/31まで",
-   "category": "chance",
-   "importance": 4,
-   "date": "2026-11-23",
-   "slot": "22",
-   "deadline": "2026-12-31",
-   "source": "Aiming 採用ページ（HRMOS）",
-   "note": "参加条件：28/29卒、Unityでのゲーム制作経験。遠方者は交通費・宿泊を会社負担",
-   "reminded": [
-    7,
-    3
-   ]
-  },
-  {
-   "id": "55806a21516233bb",
-   "url": "https://itch.io/jam/game-off-2026",
-   "title": "GitHub公式の「Game Off 2026」、テーマは「SHIFT」。12/1提出締切、エンジン自由",
-   "category": "chance",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "22",
-   "deadline": "2026-12-01",
-   "source": "itch.io（Game Off 2026）",
-   "note": "参加条件：個人・チーム可、エンジン自由。コードを公開して作る",
-   "reminded": [
-    7,
-    3,
-    0
-   ]
-  },
-  {
-   "id": "61145e309e6dea0a",
-   "url": "https://itch.io/jam/udc-jam-40",
-   "title": "Unity限定の「UDC Jam #40」。12/4〜14の10日間、1位はアセット賞品",
-   "category": "chance",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "22",
-   "deadline": "2026-12-14",
-   "source": "itch.io（UDC Jam #40）",
-   "note": "参加条件：Unity使用、個人・チーム可。WebGLでの公開が推奨",
-   "reminded": [
-    7,
-    3,
-    0
-   ]
-  },
-  {
-   "id": "774867361b62715f",
-   "url": "https://unity.com/blog/hyper-visor-xreal-aura-physics-scenes",
-   "title": "Owlchemy Labs『Hyper Visor』の作り方：物理シーンを複数に分けて、ゲームもメニューもポーズも同じ仕組みで動かす",
-   "category": "programmer",
-   "importance": 4,
-   "date": "2026-11-24",
-   "slot": "learn",
-   "deadline": null,
-   "source": "Unity Blog（Owlchemy Labs）",
-   "note": "ポーズやメニューを後付けできる「世界ごとの時計」設計が学べる",
-   "reminded": []
-  },
-  {
-   "id": "345bdf0cf9d4da07",
-   "url": "https://80.lv/articles/play-as-puppies-rescue-your-owner-from-haunted-mansion-in-this-co-op-game/",
-   "title": "子犬2匹の協力パズル『Haunted Paws』：「片方が何をしている間、もう片方は何ができる？」から作る協力プレイ",
-   "category": "planner",
-   "importance": 3,
-   "date": "2026-11-24",
-   "slot": "learn",
-   "deadline": null,
-   "source": "80.lv（LazyFlock インタビュー）",
-   "note": "企画に活かせる視点：役割分担を強制する協力パズルの作り方",
-   "reminded": []
-  },
-  {
-   "id": "e731dd02eecfee0e",
-   "url": "https://www.gamedeveloper.com/programming/unreal-engine-6-to-remove-blueprints-and-actor-gameplay-framework-from-the-beginning",
-   "title": "UE6からBlueprintsとActorが外れる。EpicがVerse中心へ舵を切った理由",
-   "category": "industry",
-   "importance": 5,
-   "date": "2026-11-24",
-   "slot": "10",
-   "deadline": null,
-   "source": "Game Developer（Epic公式投稿の報道）",
-   "note": "Unrealで学んでいるなら、今後の方向性を知っておきたい一本",
-   "reminded": []
-  },
-  {
-   "id": "e2597b07eac5ae17",
-   "url": "https://automaton-media.com/articles/newsjp/20261123-480440/",
-   "title": "『Binding of Isaac』の隠しモードにAI生成BGM。発覚から削除までと、評価が急落した経緯",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-24",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "素材の出どころ管理が大事な理由が、実例でよく分かる",
-   "reminded": []
-  },
-  {
-   "id": "81ecb7742efe5383",
-   "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
-   "title": "27BのAIモデルを10GBに圧縮。「NariQ」がBF16並みの性能を保てる理由と使うときの条件",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-24",
-   "slot": "10",
-   "deadline": null,
-   "source": "Hugging Face（Nari Labs）",
-   "note": "自分のPCで大きなモデルを動かせるかの目安がつかめる",
-   "reminded": []
-  },
-  {
-   "id": "ef3910f6a7af585b",
-   "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-   "title": "GLM-5.4は「同じ層を繰り返し通す」ループ型。パラメータを増やさず深くする発想",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-24",
-   "slot": "10",
-   "deadline": null,
-   "source": "Simon Willison's Weblog（Z.ai発表の紹介）",
-   "note": "モデルを大きくせずに賢くする新しい流れを、ひと言で理解できる",
-   "reminded": []
-  },
-  {
    "id": "61dcf1169479ac82",
    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
    "title": "AIが出した案を形式証明で検算させる。DeepMindの量子アルゴリズム改善に見る使い方",
@@ -10456,16 +10328,126 @@
    "source": "Maddy Thorson（Celeste開発者）",
    "note": "高難度でも嫌にならない理由は「優しい判定」。自作の猶予フレームを調整する手本になる",
    "reminded": []
+  },
+  {
+   "id": "f39e88db10a42bf4",
+   "url": "https://qiita.com/itlicense/items/f51a39bc73c9944a57e4",
+   "title": "「同じ原因の不具合も直して」の一文で結果が変わる。Claude Codeへの頼み方を288回で比べた検証",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-28",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（人気記事）",
+   "note": "頼み方の一文で修正漏れが減る。数字で比べた実験が学べる",
+   "reminded": []
+  },
+  {
+   "id": "90136da168599792",
+   "url": "https://zenn.dev/wx257osn2/articles/make_cxx_amp_great_again",
+   "title": "13年前のGPU規格「C++ AMP」を延命。AI任せで1か月、自作コンパイラnanohaの記録",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-28",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（C++ Advent Calendar 2026）",
+   "note": "C++がHLSLを経てGPUで動くまでの道筋と、規格が廃れた理由が分かる",
+   "reminded": []
+  },
+  {
+   "id": "f06114c9b9b29777",
+   "url": "https://automaton-media.com/articles/special-column/20261225-487198/",
+   "title": "酷評からの巻き返し。Steamで評価が持ち直した8作に共通する「直し方」",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-28",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "不評の原因を3種類に分けて見ると、公開後に何から直すかの優先順位が学べる",
+   "reminded": []
+  },
+  {
+   "id": "a27b2841eab0cdd8",
+   "url": "https://automaton-media.com/articles/interviewsjp/1999tb-20261228-487435/",
+   "title": "セリフの途中で笑顔が消える。少人数ホラー『1999トコヨビル』のLive2D演出と「引き算」の反省",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-28",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "少人数での表情演出の作り方と、「引き算」の反省から学べる",
+   "reminded": []
+  },
+  {
+   "id": "8c631c8e7bd1b6e4",
+   "url": "https://ivysly.com/blog/i-give-up-on-games",
+   "title": "「ゲーム開発をやめる」。コード生成AIで楽しさを失った開発者の告白がHNで議論に",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-28",
+   "slot": "22",
+   "deadline": null,
+   "source": "個人ブログ（Hacker Newsで話題）",
+   "note": "AIにどこまで任せるか。「コード＝設計」という視点で考えるきっかけに",
+   "reminded": []
+  },
+  {
+   "id": "2542fa5e62dc5213",
+   "url": "https://gigazine.net/news/20261228-dope-os-linux-doom-png/",
+   "title": "PNG画像の拡張子を「.html」にするとLinuxが起動。4.1MBに4形式を詰めた「Dope OS」",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-28",
+   "slot": "22",
+   "deadline": null,
+   "source": "GIGAZINE",
+   "note": "ファイル形式の「どこから読むか」の違いで、1ファイルが4役を兼ねる仕組み",
+   "reminded": []
+  },
+  {
+   "id": "1145b516141ea753",
+   "url": "https://www.nintendo.co.jp/jobs/recruit/process/",
+   "title": "任天堂の2028年度新卒、選考回の日程が公開。企画職の第1回ES締切は1/7、第4回は6〜7月",
+   "category": "chance",
+   "importance": 5,
+   "date": "2026-12-28",
+   "slot": "22",
+   "deadline": "2027-01-07",
+   "source": "任天堂 採用情報（公式）",
+   "note": "対象：28卒・プランナー／プログラマー。プレエントリー後にマイページでES提出",
+   "reminded": []
+  },
+  {
+   "id": "202bf3225011e9eb",
+   "url": "https://www.city.fukuoka.lg.jp/keizai/contents/fukuokagamemarathon2027.html",
+   "title": "福岡市「FUKUOKA GAME MARATHON 2027」。プロの伴走つきで3月にゲームを仕上げる（1/18締切）",
+   "category": "chance",
+   "importance": 5,
+   "date": "2026-12-28",
+   "slot": "22",
+   "deadline": "2027-01-18",
+   "source": "福岡市（公式）",
+   "note": "対象：福岡の学生・アマチュア（約40名）／オンライン可／フォーム応募",
+   "reminded": []
+  },
+  {
+   "id": "b0acd535c19d60ef",
+   "url": "https://automaton-media.com/articles/jobtalk/20260520-443855/",
+   "title": "ゲーム業界の新卒採用は1〜6月が山場。時期の流れと、書類までにやることを専門エージェントが解説",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-28",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（就職連載）",
+   "note": "対象：ゲーム業界志望の学生全般（記事はデザイナー職中心）。時期の全体像を把握できる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261128-22-211414",
-   "slot": "22",
-   "date": "2026-11-28",
-   "count": 5,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261129-learn-063643",
    "slot": "learn",
@@ -11507,6 +11489,13 @@
    "slot": "special",
    "date": "2026-12-28",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261228-22-211709",
+   "slot": "22",
+   "date": "2026-12-28",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -14388,6 +14377,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "ウィンドウのリサイズとフルスクリーン切り替え",
+   "date": "2026-12-28"
+  },
+  {
+   "term": "輝度（ルミナンス）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "カラーグレーディングの基本",
+   "date": "2026-12-28"
+  },
+  {
+   "term": "lerpで作る彩度調整",
+   "level": "発展",
+   "area": "shader",
+   "theme": "カラーグレーディングの基本",
+   "date": "2026-12-28"
+  },
+  {
+   "term": "3D LUTによる色変換",
+   "level": "応用",
+   "area": "shader",
+   "theme": "カラーグレーディングの基本",
    "date": "2026-12-28"
   }
  ],
@@ -18963,7 +18973,7 @@
   "feeling": 235,
   "prompt": 235
  },
- "last_daily_mail": "2026-12-27",
+ "last_daily_mail": "2026-12-28",
  "specials": [
   {
    "date": "2026-11-16",
