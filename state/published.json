@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "1618a40fe3236987",
-   "url": "https://zenn.dev/jinchouge_mj/articles/f5b6d14a5654dc",
-   "title": "序章で4割が離脱。流入元の計測から直した、個人開発ノベルゲームの改善記録",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-23",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（jinchouge_mj）",
-   "note": "感覚でなくデータで序盤を直す、等身大の手順が分かる",
-   "reminded": []
-  },
-  {
-   "id": "ef79139003c8aaad",
-   "url": "https://zenn.dev/shige7000/articles/af9bcb3ee87c8a",
-   "title": "if文地獄を避ける。UnityのScriptableObjectで作る「互換性ルールエンジン」",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（@shige7000）",
-   "note": "条件が増えても崩れない判定ロジックの分け方を、Unityの機能で学べる",
-   "reminded": []
-  },
-  {
-   "id": "e27da5684a0fee04",
-   "url": "https://zenn.dev/canly/articles/ca6875cd79539f",
-   "title": "寝ている間にAIエージェントが進める。「pstack」の使い方と、指示に書く5点",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-23",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（canly）",
-   "note": "試すなら、まず次の依頼を5点セットで書き直してみる",
-   "reminded": []
-  },
-  {
-   "id": "15365da6e3dd3fe9",
-   "url": "https://zenn.dev/zivaengine/articles/028eab12186c4a",
-   "title": "「ChatGPTはGodot 3のコードを出す」は本当か。150回答の検証と、AIコードの確かめ方",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-23",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（Ziva／ziva.shの日本語版）",
-   "note": "試すなら、AIのコードは構文チェック→実行の2段階で確かめる",
-   "reminded": []
-  },
-  {
-   "id": "b746944f59d86654",
-   "url": "https://qiita.com/Kan0n/items/98b2c561c967ed207860",
-   "title": "AIに任せるのは雛形まで。MSX実機のゲーム開発で見えた、AIと人間の分担線",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "17",
-   "deadline": null,
-   "source": "Qiita（@Kan0n）",
-   "note": "試すなら、AIに任せる作業と人が確かめる作業を最初に分けてみる",
-   "reminded": []
-  },
-  {
-   "id": "01972794656f59b8",
-   "url": "https://gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/",
-   "title": "ネットワークゲームの基本を一本で。ロックステップ→サーバー権威→クライアント予測の流れ",
-   "category": "classic",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "17",
-   "deadline": null,
-   "source": "Gaffer On Games（Glenn Fiedler）",
-   "note": "どのオンラインゲームの設計にも通じる、通信方式の地図になる一本",
-   "reminded": []
-  },
-  {
-   "id": "3b84475ad436cb03",
-   "url": "https://zenn.dev/ambr_inc/articles/3af2acbb2b7536",
-   "title": "Unityの設計を「6層×置き場所の型」で整理。ambrのアーキテクチャ解説",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-23",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn（ambr）",
-   "note": "チームで「どこに何を書くか」を決める実例。設計論争を減らす型が学べる",
-   "reminded": []
-  },
-  {
-   "id": "ee5091e48b3b31f3",
-   "url": "https://automaton-media.com/articles/columnjp/nununu-20261123-480415/",
-   "title": "なぜゲームは「左から右」が多い？デザイナーが挙げる6つの仮説",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-23",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON（コラム）／はてブで話題",
-   "note": "「当たり前」の配置や進行方向を、理由つきで見直せるコラム",
-   "reminded": []
-  },
-  {
    "id": "4db104e33d86c697",
    "url": "https://togetter.com/li/2773940",
    "title": "「猫を撫でるだけ」のブラウザゲームがXで話題。評価されたのは質感と音、割れたのは入力",
@@ -202,7 +98,8 @@
    "source": "Aiming 採用ページ（HRMOS）",
    "note": "参加条件：28/29卒、Unityでのゲーム制作経験。遠方者は交通費・宿泊を会社負担",
    "reminded": [
-    7
+    7,
+    3
    ]
   },
   {
@@ -9056,7 +8953,8 @@
    "source": "4Gamer.net",
    "note": "売上が入金されない問題。個人で売る人は知っておきたい",
    "reminded": [
-    7
+    7,
+    3
    ]
   },
   {
@@ -10462,16 +10360,113 @@
    "source": "GameBusiness.jp（CEDEC+KYUSHU 2026 講演レポート）",
    "note": "企画に活かせる視点：機能から考えず、「残したい感覚」から要素を導く",
    "reminded": []
+  },
+  {
+   "id": "1c66ad1bb76e06d2",
+   "url": "https://note.com/gaijineers/n/n8812444dfd43",
+   "title": "AI時代は「若手のほうが追い抜きやすい」。採用側のエンジニアが語るキャリアの作り方",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-28",
+   "slot": "10",
+   "deadline": null,
+   "source": "note / gaijineers",
+   "note": "作品集に「AIの案を却下した理由」を書く、という準備のヒント",
+   "reminded": []
+  },
+  {
+   "id": "eff5dfff095c9519",
+   "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+   "title": "Armin Ronacherの年末総括。AI時代の「詰まり」は人ではなく、遅い検証に移った",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-28",
+   "slot": "10",
+   "deadline": null,
+   "source": "Armin Ronacher's Thoughts and Writings",
+   "note": "「速く作る」の次は「速く確かめる」。1年の変化を一人称で整理",
+   "reminded": []
+  },
+  {
+   "id": "244297d1c651b9fa",
+   "url": "https://gigazine.net/news/20261227-sculta/",
+   "title": "AIエージェント向けの超軽量3Dモデリングエンジン「Sculta」。Blenderの代わりに形を作らせる",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-28",
+   "slot": "10",
+   "deadline": null,
+   "source": "GIGAZINE",
+   "note": "AIに3Dを作らせるとき、指示の出し方をどう設計するかが見える",
+   "reminded": []
+  },
+  {
+   "id": "b560a359d75d65ba",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+   "title": "2026年のAIモデルは3社で40回発表。段階公開が当たり前になり、選ぶ基準は「連携のしやすさ」へ",
+   "category": "ai",
+   "importance": 2,
+   "date": "2026-12-28",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia AI＋",
+   "note": "1年分のAI動向を数字で一気に把握。モデル選びの考え方も",
+   "reminded": []
+  },
+  {
+   "id": "25f76364e5236f6f",
+   "url": "https://automaton-media.com/articles/newsjp/20261223-486575/",
+   "title": "2026年のSteam売上ランキング。上位は「みんなで騒げるマルチ」と2人チームの大ヒット",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-28",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON（GameDiscoverCo調査）",
+   "note": "なぜ小さなチームが勝てたのか。企画で「誰かと遊ぶ」を考える材料に",
+   "reminded": []
+  },
+  {
+   "id": "9f98842a0fd34a7f",
+   "url": "https://www.gamespark.jp/article/2026/12/26/176569.html",
+   "title": "勝ち負けもスコアもない。「レンガに水をやる」『レンガリウム』が好評率100%の理由",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-28",
+   "slot": "10",
+   "deadline": null,
+   "source": "Game*Spark",
+   "note": "目的のないゲームが好評。「何を足さないか」の設計の参考に",
+   "reminded": []
+  },
+  {
+   "id": "6043aba3b6f97d80",
+   "url": "https://automaton-media.com/articles/newsjp/20261224-486952/",
+   "title": "『Untangle The Internet』が1月14日配信。体験版26万DL・ウィッシュリスト20万超の「ケーブル整理」",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-28",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "単純作業を遊びに変える工夫と、体験版の数字づくりが学べる",
+   "reminded": []
+  },
+  {
+   "id": "33f1764c7d6144ed",
+   "url": "https://www.4gamer.net/games/036/G003691/20261225038/",
+   "title": "海外ゲーム通が選ぶ2026年の10作。デザインの重心は「画質」から「アイデアと密度」へ",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-28",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer（Access Accepted 第884回）",
+   "note": "2026年のデザインの流れを10本で一望。企画を語る言葉の材料に",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261128-10-091530",
-   "slot": "10",
-   "date": "2026-11-28",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261128-17-161558",
    "slot": "17",
@@ -11513,6 +11508,13 @@
    "slot": "learn",
    "date": "2026-12-28",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261228-10-091517",
+   "slot": "10",
+   "date": "2026-12-28",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -14353,6 +14355,27 @@
    "area": "shader",
    "theme": "角度と三角関数",
    "date": "2026-12-27"
+  },
+  {
+   "term": "型エイリアス（using）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "単位とIDを型で区別する",
+   "date": "2026-12-28"
+  },
+  {
+   "term": "ユーザー定義リテラル",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "単位とIDを型で区別する",
+   "date": "2026-12-28"
+  },
+  {
+   "term": "強い型（タグ付きラッパー）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "単位とIDを型で区別する",
+   "date": "2026-12-28"
   }
  ],
  "quiz": [
