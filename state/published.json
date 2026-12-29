@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "424b8bab25f5bb81",
-   "url": "https://automaton-media.com/articles/newsjp/20261124-480689/",
-   "title": "『Queen's Domain』が3週間で30万本。マーカーなし・回避なしの設計が「硬派」に刺さった",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-25",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "なぜ売れた？「不親切さ」を武器にした2人組の設計と、発売前の積み上げ",
-   "reminded": []
-  },
-  {
-   "id": "a6c7a2b4bc13e841",
-   "url": "https://automaton-media.com/articles/newsjp/20261124-480706/",
-   "title": "パリィしないと魔法が撃てない。2人組デビュー作『Witch the Showdown』が早期アクセスで好評",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-25",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "「受けないと撃てない」。防御が攻撃の燃料になる設計の見本",
-   "reminded": []
-  },
-  {
-   "id": "2eda1a72d25014de",
-   "url": "https://ipotrick.github.io/site/blogs/practical-efficient-rendergraphs/",
-   "title": "レンダーグラフを一から作る。リソースのタイムラインでバリアとメモリを自動管理",
-   "category": "tech",
-   "importance": 5,
-   "date": "2026-11-25",
-   "slot": "17",
-   "deadline": null,
-   "source": "ipotrick（Timberdoodle／Daxa）",
-   "note": "バリアとメモリを自動化する設計を、段階的に最後まで追える",
-   "reminded": []
-  },
-  {
-   "id": "6cc14f9a1b292c3c",
-   "url": "https://xandev.blog.br/studies/timberborn-frame-analysis/",
-   "title": "『Timberborn』1フレームを解剖。描画が遅い原因は「シェーダー」ではなかった",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-25",
-   "slot": "17",
-   "deadline": null,
-   "source": "xandev.blog.br",
-   "note": "「遅い＝シェーダー」と決めつけず、測って絞り込む手順が学べる",
-   "reminded": []
-  },
-  {
-   "id": "97614bc31d9dd232",
-   "url": "https://note.com/cc2pr/n/n4fdb3cbafb6d",
-   "title": "CC2のエフェクト研修課題。「リアルさ」より「テンポと説得力」で評価する",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-25",
-   "slot": "17",
-   "deadline": null,
-   "source": "サイバーコネクトツー公式note／CGWORLD",
-   "note": "VFXを志す人が、作品で何を見せるべきかの基準になる",
-   "reminded": []
-  },
-  {
    "id": "c458ef36b8014f5d",
    "url": "https://onk.hatenablog.jp/entry/2026/11/25/022804",
    "title": "AIに文章を書かせるときは、まず「ネストした箇条書き」で取捨選択させる",
@@ -10445,16 +10380,74 @@
    "source": "Red Blob Games",
    "note": "今も価値がある理由：実装の前に「なぜその手法か」を図で理解できる",
    "reminded": []
+  },
+  {
+   "id": "254f659e3d4bec55",
+   "url": "https://www.gamespark.jp/article/2026/12/29/176614.html",
+   "title": "「無敵時間をください」をあえて断った。弾幕シューティング『戦刃アレスタ』の「弾を押し返す」発想",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-29",
+   "slot": "22",
+   "deadline": null,
+   "source": "Game*Spark（はてブ ゲーム人気）",
+   "note": "「要望」をそのまま足さず、核を守って別の答えを出した実例",
+   "reminded": []
+  },
+  {
+   "id": "5dc64ef0952662e3",
+   "url": "https://zenn.dev/betoneto/articles/1b889f15b82c84",
+   "title": "位置は同期しない。Nostrの小さな広場「うろうろ」に学ぶ、通信を減らす設計",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-29",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn / betoneto",
+   "note": "全部を同期しない。通信を減らしながら「一緒にいる感じ」を作るコツ",
+   "reminded": []
+  },
+  {
+   "id": "3e5c0d3e4e1c8515",
+   "url": "https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/",
+   "title": "GPUなしで『Quake』風3Dを720p・60fpsに。インタプリタ言語で描画を速くする工夫",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-29",
+   "slot": "22",
+   "deadline": null,
+   "source": "pointersgonewild（Hacker News で話題）",
+   "note": "GPUが裏でやっている「隠れる所は塗らない」を、手で書いて理解できる",
+   "reminded": []
+  },
+  {
+   "id": "1091af51b72a816b",
+   "url": "https://zenn.dev/catatsuy/articles/ae2dcf867e7404",
+   "title": "読む価値のある記事だけ通知する。LLMを「審査員」にした自作RSSリーダーの作り方",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-29",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn / catatsuy",
+   "note": "「基準の文章」を磨くと精度が上がる。情報収集の自動化の手本",
+   "reminded": []
+  },
+  {
+   "id": "0b336c3b9f3a4a38",
+   "url": "https://zenn.dev/meijin/articles/ai-slop-irritation",
+   "title": "AIのスロップに「イラッ」とする理由は、作り手の意図が見えないから。作る側の対策",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-29",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn / meijin",
+   "note": "AIで速く作れるほど問われる「意図」。作品づくりの心構えに",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261129-22-211401",
-   "slot": "22",
-   "date": "2026-11-29",
-   "count": 4,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261130-learn-063728",
    "slot": "learn",
@@ -11496,6 +11489,13 @@
    "slot": "special",
    "date": "2026-12-29",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261229-22-211454",
+   "slot": "22",
+   "date": "2026-12-29",
+   "count": 5,
    "status": "ok"
   }
  ],
@@ -14440,6 +14440,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "レンダーパス（描画の読み書きを宣言する）",
+   "date": "2026-12-29"
+  },
+  {
+   "term": "distance（2点間の距離）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "距離フォグ",
+   "date": "2026-12-29"
+  },
+  {
+   "term": "exp（指数フォグ）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "距離フォグ",
+   "date": "2026-12-29"
+  },
+  {
+   "term": "exp2（2乗指数フォグ）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "距離フォグ",
    "date": "2026-12-29"
   }
  ],
@@ -19103,7 +19124,7 @@
   "feeling": 240,
   "prompt": 240
  },
- "last_daily_mail": "2026-12-28",
+ "last_daily_mail": "2026-12-29",
  "specials": [
   {
    "date": "2026-11-16",
