@@ -1,32 +1,6 @@
 {
  "items": [
   {
-   "id": "c458ef36b8014f5d",
-   "url": "https://onk.hatenablog.jp/entry/2026/11/25/022804",
-   "title": "AIに文章を書かせるときは、まず「ネストした箇条書き」で取捨選択させる",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-25",
-   "slot": "17",
-   "deadline": null,
-   "source": "はてなブログ（id:onk）",
-   "note": "試すなら：伝えたいことを入れ子で出させ、削ってから文章にする",
-   "reminded": []
-  },
-  {
-   "id": "ee3bb987cb57be67",
-   "url": "https://zenn.dev/mediaforce/articles/27df1f22a00546",
-   "title": "AIに「質問攻め」させて仕様を詰める。grill-meの使い方と、用語を決めるコツ",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-25",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（メディアフォース）",
-   "note": "試すなら：実装前に10分だけ、AIに質問攻めにしてもらう",
-   "reminded": []
-  },
-  {
    "id": "f02ac2b2a2347dd1",
    "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
    "title": "UnityのCLIから、アセットストアとAI生成を使う。エージェントに素材探しを任せる",
@@ -10445,16 +10419,35 @@
    "source": "Zenn / meijin",
    "note": "AIで速く作れるほど問われる「意図」。作品づくりの心構えに",
    "reminded": []
+  },
+  {
+   "id": "8dc51ee97cc0f8f7",
+   "url": "https://zenn.dev/genf740/articles/ef51af57052140",
+   "title": "複素FFTの演算回数を33年ぶりに更新？：回転2組で中間値を共有し、係数を 8/3 から 7/3 へ",
+   "category": "programmer",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "learn",
+   "deadline": null,
+   "source": "Zenn（gen740）",
+   "note": "「演算が減る＝速い」とは限らない。数式と実測のずれを学べる",
+   "reminded": []
+  },
+  {
+   "id": "80d21345311b7e3d",
+   "url": "https://80.lv/articles/how-guns-of-eschaton-turns-a-wild-west-fps-into-a-soulslike-shooter/",
+   "title": "『Guns of Eschaton』に学ぶソウルライク・シューター：遠距離戦に「弱点の順番」と「準備の駆け引き」を持ち込む",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-30",
+   "slot": "learn",
+   "deadline": null,
+   "source": "80.lv",
+   "note": "定番の撃ち合いに「待つ理由」と「代償」を足す設計が学べる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261130-learn-063728",
-   "slot": "learn",
-   "date": "2026-11-30",
-   "count": 13,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261130-10-091531",
    "slot": "10",
@@ -11496,6 +11489,13 @@
    "slot": "22",
    "date": "2026-12-29",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261230-learn-063716",
+   "slot": "learn",
+   "date": "2026-12-30",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -18923,6 +18923,90 @@
    "track": "planner",
    "level": "基礎",
    "q": "UX の法則の「ヒックの法則（Hick's Law）」の説明として、正しいのは？"
+  },
+  {
+   "id": "ce2f8e2e240e",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "行ベクトル規約（v' = v × M）で、ワールド行列を M = S × R × T（S: 拡大縮小、R: 回転、T: 平行移動。平行移動は最下行に入る）と作っている。同じ変換を列"
+  },
+  {
+   "id": "54f5100ec2be",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "2つの単位ベクトル a と b のなす角を、次のコードで求めている。a と b がほぼ同じ向きのとき、浮動小数点の丸め誤差で d が 1.0000001 のような値になることがある"
+  },
+  {
+   "id": "b067031ed01e",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "発展",
+   "q": "GPU のピクセルシェーダーで、同じウェーブ（SIMD で一緒に動く一まとまりのレーン）の中に「if の条件が真になるレーン」と「偽になるレーン」が混ざった（分岐が発散した）。この"
+  },
+  {
+   "id": "5f601b2d0cb1",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "あるゲームの1フレームが約 25 ms かかっている（VSync はオフ）。描画解像度を 1920×1080 から 1280×720 に下げて測り直したところ、約 24.5 ms "
+  },
+  {
+   "id": "8c648fcb1e5b",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "セーブデータを、構造体 SaveData をそのままバイナリでファイルに書き出す方式で作っている。アップデートで SaveData に新しいフィールドを追加したい。すでに遊んでいる"
+  },
+  {
+   "id": "0cd69077c5fd",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のピクセルシェーダーで、mask はピクセルごとに違う値が入る。mask > 0.5 のピクセルだけテクスチャを読もうとして if の中で Sample を呼んでいる。この書き方"
+  },
+  {
+   "id": "acfcc6fe737e",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の HLSL コードで、a と b の値の組み合わせとして正しいのは？"
+  },
+  {
+   "id": "d103e56bbbc1",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "Direct3D 12 で、可変リフレッシュレート（G-SYNC / FreeSync）に対応する垂直同期オフ（ティアリング許可）の表示を実装したい。DXGI の使い方として正しい"
+  },
+  {
+   "id": "09c9ee8e8642",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "C++17 の std::clamp(v, lo, hi) について、次のコードを書いた。正しい説明は？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "a501b3d48181",
+   "topic": "level",
+   "track": "planner",
+   "level": "発展",
+   "q": "探索ステージの最初の大部屋に、プレイヤーが入った瞬間に高所から大ダメージを与える狙撃手を置いた。テスターの多くが「何が起きたか分からないまま死んだ、理不尽だ」と感じた。狙撃手という"
+  },
+  {
+   "id": "19d64194cdb0",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "応用",
+   "q": "推理アドベンチャーで、犯人を特定するために必須の決定的な証拠が、任意で集めるサブ収集品の日記にしか書かれていない。クリアできないプレイヤーが続出した。シナリオ設計の直し方として最も"
+  },
+  {
+   "id": "6a0a6a27c02e",
+   "topic": "biz",
+   "track": "planner",
+   "level": "発展",
+   "q": "新作スマホゲームの初日の行動を調べたところ、インストール 10,000 人 → チュートリアル開始 9,000 人 → チュートリアル完了 4,500 人 → 1面クリア 4,05"
   }
  ],
  "themes": [
@@ -19113,16 +19197,20 @@
   {
    "date": "2026-12-29",
    "title": "こわれてから、はじまる"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "持ち主のいない鍵"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 242,
-  "mechanic": 242,
-  "theme": 242,
-  "constraint": 242,
-  "feeling": 240,
-  "prompt": 240
+  "genre": 247,
+  "mechanic": 247,
+  "theme": 247,
+  "constraint": 247,
+  "feeling": 245,
+  "prompt": 245
  },
  "last_daily_mail": "2026-12-29",
  "specials": [
