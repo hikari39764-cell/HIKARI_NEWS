@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "ff5f056ab9a6869d",
-   "url": "https://zenn.dev/teradox_blog/articles/8ec76cc0d9e2bb",
-   "title": "コードを全部読まずに本番公開。Claude Codeで87本をマージした開発者が仕組みで守ったこと",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-24",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "「人が必ず読む場所」を先に決める、実例つきの運用",
-   "reminded": []
-  },
-  {
-   "id": "6fd4c32fe34a4cba",
-   "url": "https://huggingface.co/blog/agentic-evals",
-   "title": "AIエージェントの評価を自作する8ステップ。「完了しました」を信じない検証の作り方",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-24",
-   "slot": "17",
-   "deadline": null,
-   "source": "Hugging Face Blog",
-   "note": "AIの「できました」を疑うための、採点の作り方",
-   "reminded": []
-  },
-  {
-   "id": "1be3f9327aadc7b5",
-   "url": "https://zenn.dev/beyond/articles/92657b461ebcb4",
-   "title": "AIのテストが通っても、変異を入れると23%は見逃された。ミューテーションテストで見つかった穴とバグ",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-24",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "試すなら、境界の「以上」を1つ書き換えてテストを見る",
-   "reminded": []
-  },
-  {
-   "id": "b1cfca43ac2de353",
-   "url": "https://www.redblobgames.com/maps/terrain-from-noise/",
-   "title": "ノイズから地形を作る定番解説「Making maps with noise functions」。オクターブから島・バイオームまで",
-   "category": "classic",
-   "importance": 4,
-   "date": "2026-11-24",
-   "slot": "17",
-   "deadline": null,
-   "source": "Red Blob Games",
-   "note": "なぜ今も使えるか：数行の式で、地形の基本が全部つかめる",
-   "reminded": []
-  },
-  {
-   "id": "a987659acf251281",
-   "url": "https://togetter.com/li/2774470",
-   "title": "「AI絵のフリゲが急増」にX上で議論。制作を止めていたのは本当に絵の費用だったのか",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-24",
-   "slot": "22",
-   "deadline": null,
-   "source": "X で話題（Togetter）",
-   "note": "絵が個人制作の壁になる理由を、制作者の生の声で知る",
-   "reminded": []
-  },
-  {
-   "id": "2b10775ab9760db8",
-   "url": "https://togetter.com/li/2774301",
-   "title": "「ブラウザゲームを作る人は何がしたいのか」への制作者の答え。収益化しない公開の利点",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-24",
-   "slot": "22",
-   "deadline": null,
-   "source": "X で話題（Togetter）",
-   "note": "最初の1本を無料で出す意味を、制作者の本音から考える",
-   "reminded": []
-  },
-  {
-   "id": "6eaaa818a474002d",
-   "url": "https://zenn.dev/ncdc/articles/a522c2c50022d2",
-   "title": "AIが提案し、AIが根拠にする。「判断」を丸ごと任せないための3つの線引き",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-24",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn（NCDC）",
-   "note": "AIの提案を鵜呑みにしないための、明日からできる3つの確認",
-   "reminded": []
-  },
-  {
-   "id": "0b65772dcf8839bc",
-   "url": "https://automaton-media.com/articles/newsjp/20261124-480596/",
-   "title": "UNDERTALEのアーティストが無料公開した新作、制作はRPGツクールからGB Studioへ",
-   "category": "community",
-   "importance": 2,
-   "date": "2026-11-24",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON（X で話題）",
-   "note": "作りたいゲームに合わせて道具を替える。公開時の同梱物にも学びあり",
-   "reminded": []
-  },
-  {
    "id": "8c0c5cfdec1268d7",
    "url": "https://zenn.dev/cybergarage/articles/5ee7ac6b3b0565",
    "title": "コーディングエージェントでOSSが動き出した20年選手の記録。任せ方と環境整備のコツ",
@@ -10445,16 +10341,113 @@
    "source": "80.lv",
    "note": "企画に活かせる視点：実在の地図に箱を置くだけで、街の遊び心地は確かめられる",
    "reminded": []
+  },
+  {
+   "id": "014f70315948887b",
+   "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+   "title": "FastAPIのAPIを数行でAIの「道具」に。公式のMCP対応と、認証なしという落とし穴",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "FastAPI 公式ドキュメント",
+   "note": "自作サーバーをAIの道具にする最短ルート。ただし認証は自分で",
+   "reminded": []
+  },
+  {
+   "id": "71b99d9137e1368c",
+   "url": "https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc",
+   "title": "RTX 4090で日本語LLMを一から作ってみた。1.5億パラメータが「使えない」理由の分析",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn / kiakiraki",
+   "note": "失敗の原因が数字で追える。LLMの作り方を知る第一歩に",
+   "reminded": []
+  },
+  {
+   "id": "3fc564507c07048e",
+   "url": "https://github.com/fournarin/claymation",
+   "title": "コードだけで粘土アニメを作る。three.js製「claymation」の、モデルも動画AIも使わない作り方",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "GitHub / fournarin（Hacker Newsで話題）",
+   "note": "絵ではなくコードで作る粘土表現。AIとの分業の見本になる",
+   "reminded": []
+  },
+  {
+   "id": "4b5b3b77073e3482",
+   "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+   "title": "履歴書の約100通に1通は「AI向けの隠し文字」入り。20万通の実測が示す採用AIの弱点",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia NEWS（USENIX Security 2026の論文紹介）",
+   "note": "就活でAIに読まれる時代。隠し文字は不正、見直すのは自分の書類",
+   "reminded": []
+  },
+  {
+   "id": "168d88e112f1d3bf",
+   "url": "https://dev.classmethod.jp/articles/ai-builders-day-2026-mcp-server/",
+   "title": "専用AIエージェントを作るつもりが、MCPサーバーに落ち着いた。スライド生成ツールの設計判断",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "DevelopersIO（JAWS-UG AI Builders Day 2026 登壇資料）",
+   "note": "作る前に「既存のAIに任せられないか」を考える視点が学べる",
+   "reminded": []
+  },
+  {
+   "id": "41ae7ea210e91d5e",
+   "url": "https://automaton-media.com/articles/interviewsjp/20261228-487552/",
+   "title": "レビュアーが作る側に回ったら。350円のFPSが約428本売れた個人開発者が語る、数字と判断",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "売上・制作日数・失敗まで具体的。初めてSteamで出す前に読みたい",
+   "reminded": []
+  },
+  {
+   "id": "0bea86d7b4b3aa10",
+   "url": "https://automaton-media.com/articles/newsjp/20261228-487489/",
+   "title": "発売11年目で同接が過去最高に。『The Isle』を押し上げた配信者・コミュニティサーバー・MOD",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON（SteamDB・TwitchTrackerの数値を引用）",
+   "note": "古い作品が急に伸びる仕組み。配信・MOD・更新の積み重ねを見る",
+   "reminded": []
+  },
+  {
+   "id": "3d289265fc0c3a2b",
+   "url": "https://automaton-media.com/articles/newsjp/20261228-487531/",
+   "title": "経済研究機関が作った国家再建シムが好評率96%。576世帯・199社を動かす「本物の」経済モデル",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-29",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "研究機関のモデルがゲームになる。数字を遊びに変える発想が学べる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261129-10-091512",
-   "slot": "10",
-   "date": "2026-11-29",
-   "count": 6,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261129-17-161628",
    "slot": "17",
@@ -11496,6 +11489,13 @@
    "slot": "learn",
    "date": "2026-12-29",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261229-10-091740",
+   "slot": "10",
+   "date": "2026-12-29",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -14399,6 +14399,27 @@
    "area": "shader",
    "theme": "カラーグレーディングの基本",
    "date": "2026-12-28"
+  },
+  {
+   "term": "演算子オーバーロードと複合代入",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "演算子オーバーロード",
+   "date": "2026-12-29"
+  },
+  {
+   "term": "hidden friend（クラス内で定義するfriend演算子）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "演算子オーバーロード",
+   "date": "2026-12-29"
+  },
+  {
+   "term": "多次元添字演算子（C++23）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "演算子オーバーロード",
+   "date": "2026-12-29"
   }
  ],
  "quiz": [
