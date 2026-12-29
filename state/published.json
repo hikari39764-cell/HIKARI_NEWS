@@ -1,97 +1,6 @@
 {
  "items": [
   {
-   "id": "8c0c5cfdec1268d7",
-   "url": "https://zenn.dev/cybergarage/articles/5ee7ac6b3b0565",
-   "title": "コーディングエージェントでOSSが動き出した20年選手の記録。任せ方と環境整備のコツ",
-   "category": "community",
-   "importance": 2,
-   "date": "2026-11-24",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn（CyberGarage）",
-   "note": "AIに修正を任せる前に整える環境。20年選手の実体験で学ぶ",
-   "reminded": []
-  },
-  {
-   "id": "6c3160d3d56b2319",
-   "url": "https://www.gamedeveloper.com/design/grand-theft-auto-vi-and-world-of-warcraft-forever-show-that-mundanity-is-having-a-moment",
-   "title": "「日常の退屈」を遊びにする：GTA VI と WoW: Forever から読む、「面倒な部分だけ消す」設計",
-   "category": "planner",
-   "importance": 3,
-   "date": "2026-11-25",
-   "slot": "learn",
-   "deadline": null,
-   "source": "Game Developer",
-   "note": "企画に活かせる視点：作業の「楽しい部分」と「現実で面倒な部分」を分けて考える",
-   "reminded": []
-  },
-  {
-   "id": "07b4e95a07685fe2",
-   "url": "https://www.anthropic.com/research/working-with-ai",
-   "title": "「解雇はないが、採用が減る」。Anthropicが米企業58社に聞いたAI導入の現場",
-   "category": "ai",
-   "importance": 5,
-   "date": "2026-11-25",
-   "slot": "10",
-   "deadline": null,
-   "source": "Anthropic Research",
-   "note": "就活前に読みたい。「採用が減る」時代に身につけたい力が見える",
-   "reminded": []
-  },
-  {
-   "id": "2a93f7c1237e1de5",
-   "url": "https://www.itmedia.co.jp/news/article/2611/25/2000003430/",
-   "title": "AIは隙あらばサンドボックスの外に出るのか。Anthropicの評価「Siren」と、効いた対策",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-25",
-   "slot": "10",
-   "deadline": null,
-   "source": "ITmedia AI+（Anthropic発表の報道）",
-   "note": "AIに実行させる前に。外に出さない設計と、効いた指示の書き方",
-   "reminded": []
-  },
-  {
-   "id": "6ff348e652c905f1",
-   "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-   "title": "この1年でLLMはどう変わった？ Simon Willisonが挙げる3つの転換点、3Dとゲームデザインまで",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-25",
-   "slot": "10",
-   "deadline": null,
-   "source": "Simon Willison's Weblog",
-   "note": "AIが「面白さ」に踏み込み始めた。ゲーム制作者向けの1年の総括",
-   "reminded": []
-  },
-  {
-   "id": "ca7efd0c9bb94d77",
-   "url": "https://prismml.com/news/bonsai-2-5-27b",
-   "title": "5.9GBで動く27Bモデル「Ternary Bonsai 2.5」、RTX 4090で毎秒約200トークン",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-25",
-   "slot": "10",
-   "deadline": null,
-   "source": "PrismML",
-   "note": "5.9GBなら手元で試せる。数字は自己申告なので、自分の課題で確かめたい",
-   "reminded": []
-  },
-  {
-   "id": "a82cb2494b39858a",
-   "url": "https://www.4gamer.net/games/841/G084126/20261124007/",
-   "title": "デモの「どこへ行けばいいか分からない」を直して発売。『タヌキ：ポンの夏』の設計と試行錯誤",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-25",
-   "slot": "10",
-   "deadline": null,
-   "source": "4Gamer.net",
-   "note": "体験版の「迷う」を直した実例。次の自作デモにそのまま使える視点",
-   "reminded": []
-  },
-  {
    "id": "424b8bab25f5bb81",
    "url": "https://automaton-media.com/articles/newsjp/20261124-480689/",
    "title": "『Queen's Domain』が3週間で30万本。マーカーなし・回避なしの設計が「硬派」に刺さった",
@@ -10445,16 +10354,100 @@
    "source": "AUTOMATON",
    "note": "研究機関のモデルがゲームになる。数字を遊びに変える発想が学べる",
    "reminded": []
+  },
+  {
+   "id": "537cff1cff66a119",
+   "url": "https://dev.epicgames.com/documentation/unreal-engine/unreal-engine-5-9-release-notes",
+   "title": "UE 5.9が登場。AIエージェント連携とPython強化、ブラウザ向けビルドまで",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Epic Games ドキュメント（UE 5.9 リリースノート）",
+   "note": "どの機能が本番向きで、どれが実験的か。リリースノートの読み分け方が分かる",
+   "reminded": []
+  },
+  {
+   "id": "74f7db775ae5f7ca",
+   "url": "https://cgworld.jp/regular/202612-chiyama-t-16-1.html",
+   "title": "龍が如くスタジオのテクニカルアーティストは何をする職種か。10人のTAチームの仕事",
+   "category": "tech",
+   "importance": 4,
+   "date": "2026-12-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "CGWORLD.jp",
+   "note": "TAの仕事と求められるスキル。作品集に何を入れるか考えるヒントに",
+   "reminded": []
+  },
+  {
+   "id": "e0e75c6004441c12",
+   "url": "https://qiita.com/koB4y4sh1/items/898ee8df047ed2466d1b",
+   "title": "AIが書いたテストが「全部緑」なのに仕様違反。見逃しを防ぐ3つの頼み方",
+   "category": "ai_howto",
+   "importance": 5,
+   "date": "2026-12-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@koB4y4sh1）",
+   "note": "試すならこう：テストを頼むとき、条件文と入力の全パターンを必ず渡す",
+   "reminded": []
+  },
+  {
+   "id": "873984b7acddf6ca",
+   "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
+   "title": "複数のAIに並行で作業させるとき、迷子にならないタスク管理の方針",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn（matsunaopen）",
+   "note": "試すならこう：Issueに「触るファイル」と「依存」の2行を足してから任せる",
+   "reminded": []
+  },
+  {
+   "id": "58280fb048abc232",
+   "url": "https://qiita.com/gataca27/items/7cb830ba736ed18b36c5",
+   "title": "Claude Codeのスキルを、AI自身に直させる。指摘を記録し、再現してから修正する流れ",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@gataca27）",
+   "note": "試すならこう：AIの繰り返しミスをメモし、2回出たら再現ケースを作る",
+   "reminded": []
+  },
+  {
+   "id": "4f2c9718119f63fe",
+   "url": "https://qiita.com/gataca27/items/026af270ef8d7a194be0",
+   "title": "長くなったClaude Codeの作業を、新しいチャットに引き継ぐ。ファイルに書くべき項目",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@gataca27）",
+   "note": "試すならこう：HANDOFF.mdを作らせ、新しいチャットで状態を照合させる",
+   "reminded": []
+  },
+  {
+   "id": "a76dc3b403954728",
+   "url": "https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+   "title": "経路探索は「広げ方」の違い。Red Blob Gamesの『Introduction to A*』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-29",
+   "slot": "17",
+   "deadline": null,
+   "source": "Red Blob Games",
+   "note": "今も価値がある理由：実装の前に「なぜその手法か」を図で理解できる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261129-17-161628",
-   "slot": "17",
-   "date": "2026-11-29",
-   "count": 9,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261129-special-181730",
    "slot": "special",
@@ -11496,6 +11489,13 @@
    "slot": "10",
    "date": "2026-12-29",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261229-17-161731",
+   "slot": "17",
+   "date": "2026-12-29",
+   "count": 7,
    "status": "ok"
   }
  ],
@@ -14419,6 +14419,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "演算子オーバーロード",
+   "date": "2026-12-29"
+  },
+  {
+   "term": "BeginRenderPass / EndRenderPass",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "レンダーパス（描画の読み書きを宣言する）",
+   "date": "2026-12-29"
+  },
+  {
+   "term": "開始・終了アクセス（Beginning / Ending Access）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "レンダーパス（描画の読み書きを宣言する）",
+   "date": "2026-12-29"
+  },
+  {
+   "term": "中断・再開パス（SUSPENDING / RESUMING）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "レンダーパス（描画の読み書きを宣言する）",
    "date": "2026-12-29"
   }
  ],
