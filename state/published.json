@@ -1,123 +1,6 @@
 {
  "items": [
   {
-   "id": "f02ac2b2a2347dd1",
-   "url": "https://unity.com/blog/unity-asset-store-ai-generators-coding-agents",
-   "title": "UnityのCLIから、アセットストアとAI生成を使う。エージェントに素材探しを任せる",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-25",
-   "slot": "17",
-   "deadline": null,
-   "source": "Unity Blog",
-   "note": "試すなら：まず無料プレハブを1つ、言葉で探して取り込んでみる",
-   "reminded": []
-  },
-  {
-   "id": "6472d46168a44a41",
-   "url": "https://zenn.dev/peoplex_blog/articles/claude-code-ship",
-   "title": "Claude Codeの「/ship」を図解。コミットからPRの見張りまでを1セッションで",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-25",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（PeopleX）",
-   "note": "試すなら：小さなPRで、見張りの挙動と上限を確かめる",
-   "reminded": []
-  },
-  {
-   "id": "c92d8a01d9409c2f",
-   "url": "https://caseymuratori.com/blog_0015",
-   "title": "「Semantic Compression」。重複を減らして、コードを問題の形に近づける定番の考え方",
-   "category": "classic",
-   "importance": 4,
-   "date": "2026-11-25",
-   "slot": "17",
-   "deadline": null,
-   "source": "Casey Muratori（Computer, Enhance!）",
-   "note": "なぜ今も読まれる？ 「共通化はいつすべきか」に実例で答えている",
-   "reminded": []
-  },
-  {
-   "id": "d1ddd07c64cd809e",
-   "url": "https://zenn.dev/henteko/articles/ed8d1458246d7a",
-   "title": "マーダーミステリーのシナリオを証明で検査。時刻と持ち物の矛盾が見つかった",
-   "category": "community",
-   "importance": 5,
-   "date": "2026-11-25",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn（はてブで話題）",
-   "note": "分岐や時系列の矛盾は機械で見つけられる。自分のADV・RPGの設計にも使える発想",
-   "reminded": []
-  },
-  {
-   "id": "20e56b9de797c23f",
-   "url": "https://news.denfaminicogamer.jp/interview/261125w",
-   "title": "『Wizardry』生みの親が語る創作の原点。制約が「必要な機能」を絞らせた",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-25",
-   "slot": "22",
-   "deadline": null,
-   "source": "電ファミニコゲーマー（はてブで話題）",
-   "note": "制約の中で何を残し何を捨てたか。企画のスコープを考える手がかりになる",
-   "reminded": []
-  },
-  {
-   "id": "58d27ed84273447e",
-   "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
-   "title": "Javaの検索エンジンをC++へ移す実験。「速さ」より「自分で保守できるか」で決めた",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-25",
-   "slot": "22",
-   "deadline": null,
-   "source": "Marginalia（Hacker Newsで話題）",
-   "note": "書き換えるか、測るか。言語移行の判断基準が、作者本人の言葉で読める",
-   "reminded": []
-  },
-  {
-   "id": "777816c50f03e837",
-   "url": "https://rida.dev/blog/bypassing-ios-safari-60-fps-limit",
-   "title": "iPhoneのSafariで120Hzの入力を取る方法。スクロール要素を「コントローラー」にする",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-25",
-   "slot": "22",
-   "deadline": null,
-   "source": "rida.dev（Hacker Newsで話題）",
-   "note": "Webゲームが60Hzで頭打ちになる理由と、入力経路を替える回避策",
-   "reminded": []
-  },
-  {
-   "id": "65185b2b6e7e4764",
-   "url": "https://gpu-demo-gallery.pages.dev/",
-   "title": "1998〜2006年のGPUデモをブラウザで再現。移植の粗さも話題に",
-   "category": "community",
-   "importance": 2,
-   "date": "2026-11-25",
-   "slot": "22",
-   "deadline": null,
-   "source": "Show HN（Hacker Newsで話題）",
-   "note": "古典デモを眺めつつ、移植の落とし穴とバンプ→法線マップの流れを知る",
-   "reminded": []
-  },
-  {
-   "id": "3b405668e7dfde0b",
-   "url": "https://togetter.com/li/2774784",
-   "title": "泥まみれの豚をホースで洗うだけのゲームがXで話題。小さな遊びの「手触り」",
-   "category": "community",
-   "importance": 2,
-   "date": "2026-11-25",
-   "slot": "22",
-   "deadline": null,
-   "source": "X で話題（Togetter）",
-   "note": "ルールが簡単でも話題になる。反応の作り込みが「手触り」を生む例",
-   "reminded": []
-  },
-  {
    "id": "e14e4c0861eecaea",
    "url": "https://zenn.dev/otinpan/articles/082f6178eb1472",
    "title": "ファイバー製ジョブシステムが「Releaseでだけ」壊れた理由：スレッドローカル変数のアドレスが古いまま残る問題",
@@ -414,7 +297,9 @@
    "deadline": "2027-01-06",
    "source": "任天堂 採用情報（公式）",
    "note": "対象：28卒・理工系／制作企画系。ESは12/15〜1/6、12/1〜1/7",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "e26a890cbd7ad5af",
@@ -4599,7 +4484,9 @@
    "deadline": "2027-01-06",
    "source": "サイバーエージェント（公式採用ページ）",
    "note": "28卒プランナー／経験不問／1/6・1/20・2/3・2/17締切／マイページで書類選考に回答",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "b44130948b67a06a",
@@ -8949,7 +8836,9 @@
    "deadline": "2027-01-06",
    "source": "サイバーエージェント 採用サイト",
    "note": "28卒・企画職志望／ゲーム制作経験は不問／マイページから書類選考に回答",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "b1af4ac86d32d58f",
@@ -8988,7 +8877,9 @@
    "deadline": "2027-01-06",
    "source": "コンテスト情報サイト「公募ガイド」掲載の募集要項",
    "note": "資格不問／ゲームソフト部門は1/6締切／プレイ映像と企画書をGigaFile便で提出",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "002c2eb86e9cf37d",
@@ -10445,16 +10336,126 @@
    "source": "80.lv",
    "note": "定番の撃ち合いに「待つ理由」と「代償」を足す設計が学べる",
    "reminded": []
+  },
+  {
+   "id": "4b4df53e89f0fac6",
+   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+   "title": "AIに10万元でネットショップを1年運営させたら。18モデルの成績と、10回の破産",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia NEWS（論文：Alibaba Qwen・HKUST）",
+   "note": "AIに店を1年任せると何が起きるか。数字で見える限界",
+   "reminded": []
+  },
+  {
+   "id": "4850f685715c7d0b",
+   "url": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
+   "title": "数学者が「AIの嘘」を3パターンに分類。検品役を分けた大規模Lean形式化の設計",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "GIGAZINE（原文：Anthropicのサイト）",
+   "note": "「書く役」と「検品役」を分ける設計。AIの嘘は3種類",
+   "reminded": []
+  },
+  {
+   "id": "c3d85a8272e86be7",
+   "url": "https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions",
+   "title": "オープンウェイトはClaudeの代わりになるか。50問×5分野で比べた「採点のしかた」",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn",
+   "note": "自分の用途でAIを選ぶ方法。評価は約0.4ドルで再現できる",
+   "reminded": []
+  },
+  {
+   "id": "c85187b1bd4bf6f3",
+   "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
+   "title": "RTX 3060で30Bモデルの返答が21分半から約79秒へ。量子化と「下書き役」の効果と落とし穴",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn",
+   "note": "12GBのGPUで返答を速くする手順と、効かない場面の見分け方",
+   "reminded": []
+  },
+  {
+   "id": "1dfdf2113469f99b",
+   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+   "title": "Claudeデスクトップ版の「端末チェック」を削除。何を集め、何が問題とされたのか",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "ITmedia NEWS",
+   "note": "不正対策でどこまで集めてよいか。公開するなら避けて通れない論点",
+   "reminded": []
+  },
+  {
+   "id": "48fe7c8261a18af9",
+   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "title": "なぜ似たゲームばかり流れてくるのか。AI製ブラウザゲームの「同じ名前・同じ設計」を数えた記録",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "個人ブログ（Hacker Newsで話題）",
+   "note": "似た作品の洪水で何が起きたか。数字で見る「差別化」の必要性",
+   "reminded": []
+  },
+  {
+   "id": "b8662541a74beb45",
+   "url": "https://automaton-media.com/articles/newsjp/20261228-487605/",
+   "title": "プレイヤーが何もしなくても歴史が動く。『歴史の終わり』が1月11日に正式版、賛否が分かれる理由",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "世界が勝手に動く設計と、評価が割れた理由から学ぶ",
+   "reminded": []
+  },
+  {
+   "id": "c214a610977d97ba",
+   "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+   "title": "2026年のゲーム業界を決めた5つの出来事。Steam機器、EA買収、Xbox再編、AIゲームの洪水、GTA VI",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "Game Developer",
+   "note": "面接で「最近の業界は？」と聞かれたときの下地になる1本",
+   "reminded": []
+  },
+  {
+   "id": "1a4abc9dcddeb015",
+   "url": "https://www.famitsu.com/article/202612/98862",
+   "title": "願い事を叫んで賽銭を投げ合う『お賽銭バトル』。入力した文章でスキルが変わる個人開発",
+   "category": "industry",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "10",
+   "deadline": null,
+   "source": "ファミ通.com",
+   "note": "一言で伝わるルールと、入力文でスキルが変わる仕掛けに注目",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261130-10-091531",
-   "slot": "10",
-   "date": "2026-11-30",
-   "count": 5,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261130-17-161654",
    "slot": "17",
@@ -11496,6 +11497,13 @@
    "slot": "learn",
    "date": "2026-12-30",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261230-10-091523",
+   "slot": "10",
+   "date": "2026-12-30",
+   "count": 9,
    "status": "ok"
   }
  ],
@@ -14462,6 +14470,27 @@
    "area": "shader",
    "theme": "距離フォグ",
    "date": "2026-12-29"
+  },
+  {
+   "term": "std::partition（条件で2グループに分ける）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "範囲を分ける・絞る（パーティションとnth_element）",
+   "date": "2026-12-30"
+  },
+  {
+   "term": "std::stable_partition（順序を保ったまま分ける）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "範囲を分ける・絞る（パーティションとnth_element）",
+   "date": "2026-12-30"
+  },
+  {
+   "term": "std::nth_element（上位N件だけを前に集める）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "範囲を分ける・絞る（パーティションとnth_element）",
+   "date": "2026-12-30"
   }
  ],
  "quiz": [
