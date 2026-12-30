@@ -1,32 +1,6 @@
 {
  "items": [
   {
-   "id": "77f5ab8364320fde",
-   "url": "https://lisyarus.github.io/blog/posts/ratio-tracking-intuitively.html",
-   "title": "煙や雲の「透過率」をランダムに測る。レシオトラッキングを直感で理解する",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-26",
-   "slot": "17",
-   "deadline": null,
-   "source": "lisyarus.github.io（グラフィックス解説ブログ）",
-   "note": "煙や雲の描画の裏にある確率の考え方を、導出つきで追える",
-   "reminded": []
-  },
-  {
-   "id": "a3e0c1f40460c242",
-   "url": "https://qiita.com/yangon/items/4b0e3752764eb13f15be",
-   "title": "AIだけで約2日、ブラウザ製バトロワを作った記録。「やってはいけないこと」の書き方が効く",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-26",
-   "slot": "17",
-   "deadline": null,
-   "source": "Qiita（@yangon）",
-   "note": "試すなら、まず「作るAI」と「壊すAI」を別セッションに分けてみる",
-   "reminded": []
-  },
-  {
    "id": "70a02feaceb6035f",
    "url": "https://zenn.dev/visionarray/articles/26b316ff128513",
    "title": "通常レビューの後に「壊す条件を探す」。敵対的検証のプロンプト設計",
@@ -10453,16 +10427,35 @@
    "source": "AUTOMATON（Steam「ベスト・オブ・2026」を紹介）",
    "note": "大作と小品が同じ土俵に並ぶ年。自分の企画を点検する材料に",
    "reminded": []
+  },
+  {
+   "id": "2c3191d4c54f7489",
+   "url": "https://www.4gamer.net/games/512/G051239/20261226003/",
+   "title": "『バイオハザード レクイエム』『プラグマタ』のパストレーシング：RE ENGINE は「RayQuery で1バウンスずつ」自作した",
+   "category": "programmer",
+   "importance": 5,
+   "date": "2026-12-31",
+   "slot": "learn",
+   "deadline": null,
+   "source": "4Gamer.net（西川善司）",
+   "note": "プログラマーとして押さえたい点：自社エンジンの現実的なパストレーサーの設計判断がわかる",
+   "reminded": []
+  },
+  {
+   "id": "7359074b081e86a5",
+   "url": "https://80.lv/articles/nearly-100-new-games-launched-on-steam-every-day-in-2026/",
+   "title": "2026年のSteamは新作が約3万6千本：「出す」だけでは見つからない時代の企画の考え方",
+   "category": "planner",
+   "importance": 4,
+   "date": "2026-12-31",
+   "slot": "learn",
+   "deadline": null,
+   "source": "80 Level",
+   "note": "企画に活かせる視点：「出す」より先に「どう見つけてもらうか」を企画へ書き込む",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261201-learn-064044",
-   "slot": "learn",
-   "date": "2026-12-01",
-   "count": 14,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261201-10-091542",
    "slot": "10",
@@ -11504,6 +11497,13 @@
    "slot": "22",
    "date": "2026-12-30",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20261231-learn-063626",
+   "slot": "learn",
+   "date": "2026-12-31",
+   "count": 14,
    "status": "ok"
   }
  ],
@@ -19078,6 +19078,90 @@
    "track": "planner",
    "level": "発展",
    "q": "新作スマホゲームの初日の行動を調べたところ、インストール 10,000 人 → チュートリアル開始 9,000 人 → チュートリアル完了 4,500 人 → 1面クリア 4,05"
+  },
+  {
+   "id": "eb97e4a77043",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み、C++11 以降）"
+  },
+  {
+   "id": "b4de1fd54415",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "発展",
+   "q": "int が 32 ビットの一般的な環境で、次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "26534c88add8",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードを C++17 でコンパイルしたときの結果として正しいのは？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "84db06709d4d",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "DX12 で 4 本のワーカースレッドがコマンドリストを並列に記録したい。コマンドアロケータの使い方として正しいのは？"
+  },
+  {
+   "id": "6299a7d258f3",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "次の HLSL コードで、hi の値は？（uint は 32 ビットの符号なし整数）"
+  },
+  {
+   "id": "11abf3f3fb6d",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "g_Counter[0] を 0 にしてから、次のコンピュートシェーダーを Dispatch した。条件を満たしたスレッドがちょうど 10 本だったとき、正しい説明は？"
+  },
+  {
+   "id": "15ad22548463",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "応用",
+   "q": "セルオートマトン（ライフゲーム型の世代更新）を、1 枚の配列 grid を左上から順に直接書き換える形で実装した。各セルの次の状態は「周囲 8 セルの生存数」で決める。結果が正しい"
+  },
+  {
+   "id": "7ed54c690040",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "C++ で、要素数 4096 × 4096 の int 配列 g（int g[4096][4096]）の全要素を合計する。2 つのループの結果は同じ値になる。実行時間について最も妥"
+  },
+  {
+   "id": "071bccbfb210",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "ベクトル a = (3, 4) を、長さが 1 ではないベクトル b = (1, 1) の方向へ射影（正射影）したベクトルは？"
+  },
+  {
+   "id": "0131151dd2fd",
+   "topic": "ux",
+   "track": "planner",
+   "level": "基礎",
+   "q": "設定画面で、「音量」「BGM」「画面の明るさ」「字幕サイズ」などの項目が全部同じ間隔で縦に並んでいて、どれが「サウンド」でどれが「表示」の項目か分かりにくいという声があった。見た目"
+  },
+  {
+   "id": "77d6afce380f",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "発展",
+   "q": "物語づくりでいう「フォイル（foil）」キャラクターの説明として、正しいのは？"
+  },
+  {
+   "id": "d36793bff7aa",
+   "topic": "biz",
+   "track": "planner",
+   "level": "発展",
+   "q": "新作スマホゲームの広告を 10,000 回表示（インプレッション）したところ、200 回クリックされ、そのうち 50 人がインストールした。CTR（クリック率）と、クリックからイン"
   }
  ],
  "themes": [
@@ -19272,16 +19356,20 @@
   {
    "date": "2026-12-30",
    "title": "持ち主のいない鍵"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "ふたりで一人分"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 247,
-  "mechanic": 247,
-  "theme": 247,
-  "constraint": 247,
-  "feeling": 245,
-  "prompt": 245
+  "genre": 252,
+  "mechanic": 252,
+  "theme": 252,
+  "constraint": 252,
+  "feeling": 250,
+  "prompt": 250
  },
  "last_daily_mail": "2026-12-30",
  "specials": [
