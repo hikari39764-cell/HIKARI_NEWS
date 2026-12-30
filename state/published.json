@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "712a4758e4f7c535",
-   "url": "https://www.gamedeveloper.com/programming/devs-can-now-utilize-high-end-ambient-occlusion-technique-seen-in-eve-frontier",
-   "title": "『EVE: Frontier』の影の技術が公開。MITライセンスの新しいSSAO「CORTAO」",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-26",
-   "slot": "10",
-   "deadline": null,
-   "source": "Game Developer / GitHub（theagentd/CORTAO）",
-   "note": "製品で使われた最新AOが、MITライセンスですぐ試せる",
-   "reminded": []
-  },
-  {
-   "id": "0412248310868f7d",
-   "url": "https://automaton-media.com/articles/newsjp/20261125-480833/",
-   "title": "『White Knuckle』大型アプデで同接が約10倍に。早期アクセスの「更新で再燃」の実例",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-26",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "大型更新1回で同接が約10倍。更新の山の作り方を学べる",
-   "reminded": []
-  },
-  {
-   "id": "fd0c8de956fdf78b",
-   "url": "https://automaton-media.com/articles/newsjp/20261125-480896/",
-   "title": "『めっちゃカメレオン』が3D酔い対策を追加。画面に固定の四角い枠を出すだけの工夫",
-   "category": "industry",
-   "importance": 2,
-   "date": "2026-11-26",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "酔い対策は設定1つで始められる。小さな改善の手本",
-   "reminded": []
-  },
-  {
-   "id": "2dec52be085ca4c5",
-   "url": "https://80.lv/articles/inside-retroengine-the-custom-engine-behind-the-king-s-surveyor/",
-   "title": "古いCRTの見た目を土台に作る自作エンジン『RetroEngine』の設計",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-26",
-   "slot": "17",
-   "deadline": null,
-   "source": "80.lv（開発者インタビュー）",
-   "note": "「見た目から逆算してエンジンを設計する」という考え方を学べる",
-   "reminded": []
-  },
-  {
-   "id": "86c877be411d85a8",
-   "url": "https://cgworld.jp/article/202611-capcom-re01.html",
-   "title": "『バイオRE』『プラグマタ』のキャラ表現：ストランドヘアと「やられ」の動きの作り方",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-26",
-   "slot": "17",
-   "deadline": null,
-   "source": "CGWORLD（CAPCOM オープンカンファレンス RE:2026）",
-   "note": "大作の現場が「見た目」と「動き」をどう切り分けて作るかが分かる",
-   "reminded": []
-  },
-  {
-   "id": "465787d809e40ee7",
-   "url": "https://bkaradzic.github.io/posts/memory-management/",
-   "title": "CPUとGPUのメモリを同じ「ブロック」で扱う。bgfxの作者が示した割り当ての設計",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-26",
-   "slot": "17",
-   "deadline": null,
-   "source": "bkaradzic（bgfx作者のブログ）",
-   "note": "自作エンジンで避けて通れないメモリ管理の考え方を一歩深く知れる",
-   "reminded": []
-  },
-  {
    "id": "77f5ab8364320fde",
    "url": "https://lisyarus.github.io/blog/posts/ratio-tracking-intuitively.html",
    "title": "煙や雲の「透過率」をランダムに測る。レシオトラッキングを直感で理解する",
@@ -10453,16 +10375,87 @@
    "source": "The Book of Shaders（Patricio Gonzalez Vivo・Jen Lowe）",
    "note": "なぜ今も価値があるか：コードを書き換えるだけで、シェーダーの発想が体で身につく",
    "reminded": []
+  },
+  {
+   "id": "dd2997a5263a3d21",
+   "url": "https://qiita.com/kei013144/items/aa5a45ee7d36f20dd25a",
+   "title": "蹴ると飛び散る火花をUnityで。2,000粒をGPUだけで動かす作り方",
+   "category": "community",
+   "importance": 5,
+   "date": "2026-12-30",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（人気記事）",
+   "note": "粒を増やすだけでは火花に見えない理由まで書いてあり、GPU演出の最初の一歩に向く",
+   "reminded": []
+  },
+  {
+   "id": "59edd28db058f9f9",
+   "url": "https://automaton-media.com/articles/columnjp/nununu-20261230-487830/",
+   "title": "いいゲームは「歩かせ方」がうまい。移動を引力と恐怖で設計する",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-30",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（ヌヌヌ氏のコラム）",
+   "note": "企画やレベル設計で「歩く理由」を説明できるようになる、事例つきの整理",
+   "reminded": []
+  },
+  {
+   "id": "786d953bb45a9276",
+   "url": "https://automaton-media.com/articles/newsjp/20261230-487797/",
+   "title": "日本語のSteamレビューが辛口に見える理由は、書くタイミングの差かもしれない",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（DiGRA Japan 2026夏の発表を紹介）",
+   "note": "レビュー点数の見方が変わる。日本向けに出す前に知っておきたい分析",
+   "reminded": []
+  },
+  {
+   "id": "4bee6d52f23fff11",
+   "url": "https://automaton-media.com/articles/newsjp/20261230-487841/",
+   "title": "「AIでできる」と「やっていい」は別。生成AIで動くゲーム43本の課題整理",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（若林魁人氏のELSI NOTE No.78を紹介）",
+   "note": "AIキャラを作るときに先に決めておくことが、具体例から見えてくる",
+   "reminded": []
+  },
+  {
+   "id": "57472f465af71ab4",
+   "url": "https://togetter.com/li/2791912",
+   "title": "告知ゼロでコミケに出たら売れる？ Xで集まった「見つけてもらう工夫」",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-30",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "X上の議論から、作品の「見つけてもらい方」を学べる。ゲーム公開にも置き換えられる",
+   "reminded": []
+  },
+  {
+   "id": "01356baeccfc5a88",
+   "url": "https://automaton-media.com/articles/newsjp/20261230-487850/",
+   "title": "Steamの「ベスト・オブ・2026」。790円の小品が大作と並んだ年の見方",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（Steam「ベスト・オブ・2026」を紹介）",
+   "note": "大作と小品が同じ土俵に並ぶ年。自分の企画を点検する材料に",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261130-22-211732",
-   "slot": "22",
-   "date": "2026-11-30",
-   "count": 7,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261201-learn-064044",
    "slot": "learn",
@@ -11504,6 +11497,13 @@
    "slot": "special",
    "date": "2026-12-30",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261230-22-211453",
+   "slot": "22",
+   "date": "2026-12-30",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -14511,6 +14511,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "パイプライン統計クエリ（GPUが何をどれだけ処理したか数える）",
+   "date": "2026-12-30"
+  },
+  {
+   "term": "SV_GroupThreadID",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "コンピュートシェーダーのスレッドID",
+   "date": "2026-12-30"
+  },
+  {
+   "term": "SV_GroupID",
+   "level": "発展",
+   "area": "shader",
+   "theme": "コンピュートシェーダーのスレッドID",
+   "date": "2026-12-30"
+  },
+  {
+   "term": "SV_GroupIndex",
+   "level": "応用",
+   "area": "shader",
+   "theme": "コンピュートシェーダーのスレッドID",
    "date": "2026-12-30"
   }
  ],
@@ -19262,7 +19283,7 @@
   "feeling": 245,
   "prompt": 245
  },
- "last_daily_mail": "2026-12-29",
+ "last_daily_mail": "2026-12-30",
  "specials": [
   {
    "date": "2026-11-16",
