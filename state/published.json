@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "e14e4c0861eecaea",
-   "url": "https://zenn.dev/otinpan/articles/082f6178eb1472",
-   "title": "ファイバー製ジョブシステムが「Releaseでだけ」壊れた理由：スレッドローカル変数のアドレスが古いまま残る問題",
-   "category": "programmer",
-   "importance": 4,
-   "date": "2026-11-26",
-   "slot": "learn",
-   "deadline": null,
-   "source": "Zenn（otinpan）",
-   "note": "プログラマーとして押さえておきたい点：Releaseでだけ壊れるバグは、最適化の前提崩れを疑ってアセンブリを見る。",
-   "reminded": []
-  },
-  {
-   "id": "c7cf3f7ec1f4759b",
-   "url": "https://80.lv/articles/the-making-of-become-from-aaa-games-to-a-microscopic-platformer/",
-   "title": "『Become』の作り方：自由に泳ぐ操作を「ふわっとしたプラットフォーマー」に作り直した理由",
-   "category": "planner",
-   "importance": 4,
-   "date": "2026-11-26",
-   "slot": "learn",
-   "deadline": null,
-   "source": "80.lv",
-   "note": "企画に活かせる視点：題材に合う操作と、遊んで楽しい操作は別。動詞を絞って小さく検証する。",
-   "reminded": []
-  },
-  {
-   "id": "9e640d54cb607240",
-   "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-   "title": "AnthropicがAPI本体をPythonからRustへ。「本番を答え合わせ役」にした移行の進め方",
-   "category": "ai",
-   "importance": 5,
-   "date": "2026-11-26",
-   "slot": "10",
-   "deadline": null,
-   "source": "Anthropic Engineering",
-   "note": "AIにコードを書かせたあと「どう正しさを確かめるか」の実例",
-   "reminded": []
-  },
-  {
-   "id": "2309e9fe7f404c3a",
-   "url": "https://gori.me/it/172262",
-   "title": "甥の手描き企画書を、Claude Fable 5.2が一晩でベルトスクロールACTにした記録",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-26",
-   "slot": "10",
-   "deadline": null,
-   "source": "gori.me（Lex Toumbourou氏のブログの紹介）",
-   "note": "1回の指示で「遊べる出発点」を作り、約600回で磨いた実例",
-   "reminded": []
-  },
-  {
-   "id": "d8d6777ecf090783",
-   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-   "title": "AIに「推論速度のチューニング」を任せた半日。理論上限の95%まで詰めた手順",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-26",
-   "slot": "10",
-   "deadline": null,
-   "source": "Hugging Face Blog",
-   "note": "「1回に変えるのは1つ」の計測術は、ゲームの最適化にも使える",
-   "reminded": []
-  },
-  {
-   "id": "6762cd1577cb20a7",
-   "url": "https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html",
-   "title": "Google Workspace向けのMCPサーバーとCLIが正式版に。AIエージェントがGmailやDriveを触る入口",
-   "category": "ai",
-   "importance": 2,
-   "date": "2026-11-26",
-   "slot": "10",
-   "deadline": null,
-   "source": "Publickey",
-   "note": "企画書や進行表をAIに更新させる前に知っておきたい仕様と期限",
-   "reminded": []
-  },
-  {
    "id": "712a4758e4f7c535",
    "url": "https://www.gamedeveloper.com/programming/devs-can-now-utilize-high-end-ambient-occlusion-technique-seen-in-eve-frontier",
    "title": "『EVE: Frontier』の影の技術が公開。MITライセンスの新しいSSAO「CORTAO」",
@@ -10453,16 +10375,87 @@
    "source": "ファミ通.com",
    "note": "一言で伝わるルールと、入力文でスキルが変わる仕掛けに注目",
    "reminded": []
+  },
+  {
+   "id": "e57ace3970efdee3",
+   "url": "https://docswell.com/s/EpicGamesJapan/KY83D3-TOONLOOKDEV_UFTOKYO26",
+   "title": "イラストの見た目のまま3Dで動かす。UE5の水彩風ルックデベロップメントの手順",
+   "category": "tech",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unreal Fest Tokyo 2026（Docswell／Epic Games Japan）",
+   "note": "輪郭線・SDF影・ハッチングの重ね方が一通り分かる。TA志望の人に",
+   "reminded": []
+  },
+  {
+   "id": "8c2e29cb8935ac6c",
+   "url": "https://docswell.com/s/EpicGamesJapan/5R8169-UE_UFT2026_UnrealMCP",
+   "title": "UEのエディターをLLMに操作させる実践。ツールの足し方と、はまりどころ",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2026-12-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "Unreal Fest Tokyo 2026（Docswell／Epic Games Japan）",
+   "note": "試すならまず「作る・変える・消す」の3点セットで、AI用のツールを1つ作る",
+   "reminded": []
+  },
+  {
+   "id": "9dab0a4d700ed04a",
+   "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+   "title": "AIに「お願い」ではなく「関所」を置く。hooksで機械的に止める2026年のハーネス術",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "Zenn",
+   "note": "試すならこうする：禁止したいことを1つ選び、指示文でなくhookで止める",
+   "reminded": []
+  },
+  {
+   "id": "de8bd7ef38b26451",
+   "url": "https://qiita.com/Suisei498/items/28af2886aa0310d3645f",
+   "title": "AIの出力を別のAIに確かめさせる。「深く考えさせるほど誤検出が増えた」実測",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "試すならこう：レビュー指示に「不明でよい」と「指摘は最大3件」を足す",
+   "reminded": []
+  },
+  {
+   "id": "6e6c693ef0fe5ae3",
+   "url": "https://qiita.com/moyomoyomoyo/items/b69d29207b13c49df013",
+   "title": "AIに丸投げするとPRが詰まる。「伴走」に切り替えて、マージまでの時間が約65%短くなった話",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2026-12-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "試すならこうする：「合意するまでコードを書かないで」の一文を足す",
+   "reminded": []
+  },
+  {
+   "id": "b7055601c47573ea",
+   "url": "https://thebookofshaders.com/?lan=jp",
+   "title": "シェーダーを「書いて動かして」学ぶ入口。『The Book of Shaders』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2026-12-30",
+   "slot": "17",
+   "deadline": null,
+   "source": "The Book of Shaders（Patricio Gonzalez Vivo・Jen Lowe）",
+   "note": "なぜ今も価値があるか：コードを書き換えるだけで、シェーダーの発想が体で身につく",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261130-17-161654",
-   "slot": "17",
-   "date": "2026-11-30",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261130-special-181638",
    "slot": "special",
@@ -11504,6 +11497,13 @@
    "slot": "10",
    "date": "2026-12-30",
    "count": 9,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261230-17-161634",
+   "slot": "17",
+   "date": "2026-12-30",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -14490,6 +14490,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "範囲を分ける・絞る（パーティションとnth_element）",
+   "date": "2026-12-30"
+  },
+  {
+   "term": "パイプライン統計クエリ",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "パイプライン統計クエリ（GPUが何をどれだけ処理したか数える）",
+   "date": "2026-12-30"
+  },
+  {
+   "term": "CInvocationsとCPrimitives（統計の読み方）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "パイプライン統計クエリ（GPUが何をどれだけ処理したか数える）",
+   "date": "2026-12-30"
+  },
+  {
+   "term": "PIPELINE_STATISTICS1（メッシュシェーダーの統計）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "パイプライン統計クエリ（GPUが何をどれだけ処理したか数える）",
    "date": "2026-12-30"
   }
  ],
