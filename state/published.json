@@ -1,19 +1,6 @@
 {
  "items": [
   {
-   "id": "253d6d532a447f48",
-   "url": "https://zenn.dev/hitori_pm/articles/cc955887656339",
-   "title": "「日本語で」と書いても英語に戻るので、Stopフックで検査して書き直させた話",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-27",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（hitori_pm）",
-   "note": "試すなら：守られないルールを1つ選び、フックで検査してみる",
-   "reminded": []
-  },
-  {
    "id": "a5319b56f1959dbe",
    "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
    "title": "Claude Codeの/btw・/fork・/rewind、作業を止めずに進める使い分け",
@@ -10444,16 +10431,22 @@
    "source": "Global Game Jam（プレスリリース）",
    "note": "対象:経験不問・学生可／1/25〜31／応募:公式サイトで会場を探して登録",
    "reminded": []
+  },
+  {
+   "id": "a92b61d795b46626",
+   "url": "https://www.4gamer.net/games/648/G064898/20261225002/",
+   "title": "海外で評価された日本のインディー4作に学ぶ：ルールも物語も「説明せずに」遊びに変える設計",
+   "category": "planner",
+   "importance": 3,
+   "date": "2027-01-01",
+   "slot": "learn",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "企画に活かせる視点：文字で説明しない代わりに、操作・絵・音で何を伝えるかを考える。",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261202-learn-063655",
-   "slot": "learn",
-   "date": "2026-12-02",
-   "count": 13,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261202-10-091617",
    "slot": "10",
@@ -11495,6 +11488,13 @@
    "slot": "22",
    "date": "2026-12-31",
    "count": 7,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20270101-learn-063724",
+   "slot": "learn",
+   "date": "2027-01-01",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -19216,6 +19216,90 @@
    "track": "planner",
    "level": "発展",
    "q": "新作スマホゲームの広告を 10,000 回表示（インプレッション）したところ、200 回クリックされ、そのうち 50 人がインストールした。CTR（クリック率）と、クリックからイン"
+  },
+  {
+   "id": "634b6200cd3e",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のピクセルシェーダーで、テクスチャのアルファ値が 0.3、0.5、0.8 のピクセルをそれぞれ描いたとき、描画結果として残るのはどれ？"
+  },
+  {
+   "id": "b4981722c13d",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "テクスチャを UV の中心 (0.5, 0.5) のまわりで回転させるつもりで、次の関数を作った。ところが angle = 0 を渡しても、画像が元の位置から半分ずれて表示される。"
+  },
+  {
+   "id": "77194ca8f024",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "DX12 で、バックバッファに描画し終えたあと、スワップチェーンの Present を呼ぶ直前にリソースバリアで遷移させておくべき状態はどれ？"
+  },
+  {
+   "id": "4c792c0116e9",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "応用",
+   "q": "自作エンジンで、ウィンドウのリサイズ時（WM_SIZE）に IDXGISwapChain::ResizeBuffers を呼ぶと失敗する。最も疑うべき原因はどれ？"
+  },
+  {
+   "id": "91198fdca013",
+   "topic": "math",
+   "track": "programmer",
+   "level": "発展",
+   "q": "クォータニオン q と -q は同じ回転を表す。2つの姿勢 a と b を球面線形補間（slerp）しようとしたら、dot(a, b) が負だった。何もせずそのまま補間すると何が起"
+  },
+  {
+   "id": "bffb01ac6e43",
+   "topic": "math",
+   "track": "programmer",
+   "level": "応用",
+   "q": "カメラを目標位置へ滑らかに追従させたい。毎フレーム pos += (target - pos) * a と更新するが、60fps と 30fps で追従の速さが変わってしまう。経過"
+  },
+  {
+   "id": "e3836ffc7536",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "ゲームエンジンの「データ駆動（data-driven）設計」の説明として、最も適切なものはどれ？"
+  },
+  {
+   "id": "bb28deb4fb17",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "発展",
+   "q": "自作エンジンのシーングラフで、親ノードが子ノードを shared_ptr で、子ノードも親ノードを shared_ptr で保持している。シーンから親を外して、外部の参照をすべて手"
+  },
+  {
+   "id": "ec344c76c5d2",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "パーティクル 10 万個の位置 (x, y, z) だけを毎フレーム更新する。今は 1 個ぶんの構造体（位置、速度、色、寿命、テクスチャ番号など約 64 バイト）を配列に並べている"
+  },
+  {
+   "id": "ea1121637888",
+   "topic": "level",
+   "track": "planner",
+   "level": "応用",
+   "q": "広い市街地マップで、矢印やマーカーなどの UI を出さずに、プレイヤー自身に現在位置と進む方向を把握させたい。テストプレイでは「どちらへ進んだのか分からなくなった」という声が多い。"
+  },
+  {
+   "id": "40b394731a97",
+   "topic": "ux",
+   "track": "planner",
+   "level": "応用",
+   "q": "2D アクションで、「足場の端から落ちた直後にジャンプボタンを押したのに、ジャンプしなかった」という不満が多い。ログを見ると、足場を離れて約 0.1 秒以内の入力だった。プレイヤー"
+  },
+  {
+   "id": "9d9b5f453d3a",
+   "topic": "biz",
+   "track": "planner",
+   "level": "応用",
+   "q": "あるスマホゲームで、売上の約 8 割を、課金額が上位 1％のユーザーが占めている。この売上構造で、運営上いちばん大きなリスクはどれ？"
   }
  ],
  "themes": [
@@ -19414,16 +19498,20 @@
   {
    "date": "2026-12-31",
    "title": "ふたりで一人分"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "裏返し"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 252,
-  "mechanic": 252,
-  "theme": 252,
-  "constraint": 252,
-  "feeling": 250,
-  "prompt": 250
+  "genre": 257,
+  "mechanic": 257,
+  "theme": 257,
+  "constraint": 257,
+  "feeling": 255,
+  "prompt": 255
  },
  "last_daily_mail": "2026-12-31",
  "specials": [
