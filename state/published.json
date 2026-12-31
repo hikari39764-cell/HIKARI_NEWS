@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "70a02feaceb6035f",
-   "url": "https://zenn.dev/visionarray/articles/26b316ff128513",
-   "title": "通常レビューの後に「壊す条件を探す」。敵対的検証のプロンプト設計",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-26",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（visionarray）",
-   "note": "試すなら、別セッションに差分だけ渡して「壊す条件」を挙げさせる",
-   "reminded": []
-  },
-  {
-   "id": "77d6937d82eb7d56",
-   "url": "https://zenn.dev/ruri/articles/distill-specs-after-implementation",
-   "title": "仕様書は実装後に8割捨てる。AIに読ませる文書の仕分けルール",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-26",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（ruri）",
-   "note": "試すなら、企画書を「目的・作らないもの・前提」の3項目に絞ってみる",
-   "reminded": []
-  },
-  {
-   "id": "87011e09daaa6faa",
-   "url": "https://www.sirlin.net/articles/balancing-multiplayer-games-part-1-definitions",
-   "title": "マルチプレイのバランスとは何か。Sirlinが定義する「バランス」と「深さ」",
-   "category": "classic",
-   "importance": 4,
-   "date": "2026-11-26",
-   "slot": "17",
-   "deadline": null,
-   "source": "Sirlin.Net（David Sirlin）",
-   "note": "「バランスが悪い」を具体的な言葉で語れるようになる、定番の入口",
-   "reminded": []
-  },
-  {
-   "id": "c1ac9b2bec603d5f",
-   "url": "https://lemire.me/blog/2026/11/02/default-and-braces-are-not-the-same-constructor/",
-   "title": "C++の「= default」と「{}」は別物。GCC 15以降で約4.5倍遅くなる例",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-26",
-   "slot": "22",
-   "deadline": null,
-   "source": "Hacker News（119pt）／Daniel Lemire's blog",
-   "note": "同じに見える2行が、GCCの版によって約4.5倍の差になった実測例",
-   "reminded": []
-  },
-  {
-   "id": "136b273160019c4c",
-   "url": "https://aresluna.org/ui-style-guides/",
-   "title": "1980年代から今までのUIスタイルガイド69点が一か所に。設計思想の変遷を読める資料庫",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-26",
-   "slot": "22",
-   "deadline": null,
-   "source": "Hacker News（235pt）／Aresluna（Marcin Wichary）",
-   "note": "古いUIガイドを年代順に読める。自作ゲームのUIルール作りの参考に",
-   "reminded": []
-  },
-  {
-   "id": "e587834ac565a20b",
-   "url": "https://zenn.dev/romgameclient/articles/954bbd6294522e",
-   "title": "URPの深度は2種類ある。_CameraDepthAttachmentと_CameraDepthTextureの違い",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-26",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "Frame Debuggerで迷う「2つの深度」の違いが、実機の検証付きで分かる",
-   "reminded": []
-  },
-  {
-   "id": "d9f9dd182bfcb77a",
-   "url": "https://www.gamespark.jp/article/2026/11/26/175333.html",
-   "title": "インディー開発者を悩ませる「デバンキング」。売上を銀行に受け取ってもらえない問題とは",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-26",
-   "slot": "22",
-   "deadline": null,
-   "source": "はてブ／Game*Spark",
-   "note": "作った後の現実を知る。12/21のオンライン証言会の概要つき",
-   "reminded": []
-  },
-  {
-   "id": "4fe98a62dc9bfee7",
-   "url": "https://automaton-media.com/articles/newsjp/20261126-481134/",
-   "title": "『Slay the Spire 2』最高難度で勝率8割のAI。ゲームAIの学習のさせ方と限界",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-26",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON／研究論文「AlphaDefect」",
-   "note": "142億回の学習で見えた、ゲームAIの作り方と限界",
-   "reminded": []
-  },
-  {
    "id": "291250d75ddf4895",
    "url": "https://www.nintendo.co.jp/jobs/recruit/process/index.html",
    "title": "任天堂の28卒向け選考日程が公開。プログラマーは12/15〜1/6、企画系は12/1〜1/7に提出",
@@ -8133,7 +8029,8 @@
    "note": "売上が入金されない問題。個人で売る人は知っておきたい",
    "reminded": [
     7,
-    3
+    3,
+    0
    ]
   },
   {
@@ -9815,7 +9712,9 @@
    "deadline": "2027-01-07",
    "source": "任天堂 採用情報（公式）",
    "note": "対象：28卒・プランナー／プログラマー。プレエントリー後にマイページでES提出",
-   "reminded": []
+   "reminded": [
+    7
+   ]
   },
   {
    "id": "202bf3225011e9eb",
@@ -10453,16 +10352,113 @@
    "source": "80 Level",
    "note": "企画に活かせる視点：「出す」より先に「どう見つけてもらうか」を企画へ書き込む",
    "reminded": []
+  },
+  {
+   "id": "0b300c489c091617",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "title": "「次の単語の確率表」から Transformer まで。図と小さな数値例で LLM の中身を追う",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-31",
+   "slot": "10",
+   "deadline": null,
+   "source": "Jonathan Huang（Hacker News で話題）",
+   "note": "LLM を「魔法」から「計算」に変える、図つきの一本。",
+   "reminded": []
+  },
+  {
+   "id": "6a5718889b4a8367",
+   "url": "https://zenn.dev/zero_0r0/articles/9b5dab64823332",
+   "title": "AIと作ったシェーダー練習サイト「シェーダー道場」。PR43本の開発記録と、人が決めたこと",
+   "category": "ai",
+   "importance": 4,
+   "date": "2026-12-31",
+   "slot": "10",
+   "deadline": null,
+   "source": "Zenn（ゼロ）",
+   "note": "AIに任せる所と人が決める所の線引きが、実例でわかる。",
+   "reminded": []
+  },
+  {
+   "id": "b1557c0497e87f30",
+   "url": "https://qiita.com/magicant/items/bff8b34fe1d9093b020e",
+   "title": "AIエージェントへの指示ファイルを公開。「前提をそろえる」「勝手に公開しない」から文体まで",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-31",
+   "slot": "10",
+   "deadline": null,
+   "source": "Qiita（@magicant）",
+   "note": "「AIにされて困ったこと」を指示書に変える実例集。",
+   "reminded": []
+  },
+  {
+   "id": "6b8c3cfe172e6967",
+   "url": "https://qiita.com/Tadataka_Takahashi/items/eb0d4f25235719acc8c9",
+   "title": "Google Antigravity の「/swarm」は何が違う？ サブエージェントとの使い分けと、トークン約6倍のコスト",
+   "category": "ai",
+   "importance": 3,
+   "date": "2026-12-31",
+   "slot": "10",
+   "deadline": null,
+   "source": "Qiita（@Tadataka_Takahashi）",
+   "note": "並列化の「効く場面」と「財布への影響」を数字で知る。",
+   "reminded": []
+  },
+  {
+   "id": "3b734d0335d452d0",
+   "url": "https://www.famitsu.com/article/202612/98829",
+   "title": "BitSummitの運営が語る、出展の選考基準。「完成度より可能性」「人気ジャンルは不利」「AIは申告制」",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-31",
+   "slot": "10",
+   "deadline": "2027-01-31",
+   "source": "ファミ通.com",
+   "note": "出展の選考で何が見られるのか、運営が答えている。",
+   "reminded": []
+  },
+  {
+   "id": "2a44263500c90c2e",
+   "url": "https://www.4gamer.net/games/991/G999101/20261228002/",
+   "title": "インディー展示会「大阪ゲームダンジョン2」。1年で会場1.9倍・出展約160団体、主催者が語るAIと作者性",
+   "category": "industry",
+   "importance": 4,
+   "date": "2026-12-31",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "出展・来場の足がかりと、AI時代の「作者性」の考え方。",
+   "reminded": []
+  },
+  {
+   "id": "31ee2d51342d9628",
+   "url": "https://www.4gamer.net/games/007/G100712/20261230002/",
+   "title": "個人開発『めっちゃカメレオン』が2026年度に2,200万本。790円・口コミ・無料アップデートの積み重ね",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-31",
+   "slot": "10",
+   "deadline": null,
+   "source": "4Gamer.net",
+   "note": "個人開発で2,200万本。売れ方の事実だけを押さえる。",
+   "reminded": []
+  },
+  {
+   "id": "d6520263ecc90f4f",
+   "url": "https://automaton-media.com/articles/columnjp/20261230-487809/",
+   "title": "パブリッシャーなしの国産インディー8本。仕組みの面白さが光る「気力」「死んでも残る知識」「タンポポ視点」",
+   "category": "industry",
+   "importance": 2,
+   "date": "2026-12-31",
+   "slot": "10",
+   "deadline": null,
+   "source": "AUTOMATON",
+   "note": "企画のヒントになる「ひとつの資源に2役」の発想が見つかる。",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261201-10-091542",
-   "slot": "10",
-   "date": "2026-12-01",
-   "count": 9,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261201-17-161445",
    "slot": "17",
@@ -11504,6 +11500,13 @@
    "slot": "learn",
    "date": "2026-12-31",
    "count": 14,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261231-10-091612",
+   "slot": "10",
+   "date": "2026-12-31",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -14533,6 +14536,27 @@
    "area": "shader",
    "theme": "コンピュートシェーダーのスレッドID",
    "date": "2026-12-30"
+  },
+  {
+   "term": "メンバ関数ポインタ",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "メンバ関数ポインタと呼び出し",
+   "date": "2026-12-31"
+  },
+  {
+   "term": "std::invoke",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "メンバ関数ポインタと呼び出し",
+   "date": "2026-12-31"
+  },
+  {
+   "term": "std::bind_front",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "メンバ関数ポインタと呼び出し",
+   "date": "2026-12-31"
   }
  ],
  "quiz": [
