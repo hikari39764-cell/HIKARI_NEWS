@@ -1,97 +1,6 @@
 {
  "items": [
   {
-   "id": "19dd4641586dbe86",
-   "url": "https://janlukas.blog/posts/ai-self-hosting",
-   "title": "AIが面倒を減らして自宅サーバーがまた楽しくなった。「構成をGitに置く」運用",
-   "category": "ai",
-   "importance": 2,
-   "date": "2026-11-27",
-   "slot": "10",
-   "deadline": null,
-   "source": "janlukas.blog（Hacker Newsで話題）",
-   "note": "「設定をテキストで残す」ほどAIが頼れる、という実体験",
-   "reminded": []
-  },
-  {
-   "id": "54b4f101935b49ff",
-   "url": "https://automaton-media.com/articles/newsjp/20261126-481127/",
-   "title": "『GTA6』発売で『CoD』のプレイヤーが約41%減。ライブサービスの「時間の奪い合い」",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-27",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON（Alinea Analyticsの推計）",
-   "note": "競合は「同じジャンル」とは限らない。時間の奪い合いが数字で見える",
-   "reminded": []
-  },
-  {
-   "id": "dd584f6164b8a39a",
-   "url": "https://automaton-media.com/articles/newsjp/20261126-481217/",
-   "title": "Steamレビューを受けて『Phantom Blade Zero』が人名に「ふりがな」を実装",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-27",
-   "slot": "10",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "大ヒット作でも、読みやすさの小さな不満をレビューから拾って直す",
-   "reminded": []
-  },
-  {
-   "id": "c4b7d6578b4ad625",
-   "url": "https://www.famitsu.com/article/202611/95138",
-   "title": "『Silksong』と発売がぶつからないよう1年延期。『Aeterna Lucis』が選んだ発売日戦略",
-   "category": "industry",
-   "importance": 2,
-   "date": "2026-11-27",
-   "slot": "10",
-   "deadline": null,
-   "source": "ファミ通.com",
-   "note": "発売日は「ぶつからない」ことが戦略。延期後も予定は変わる",
-   "reminded": []
-  },
-  {
-   "id": "ec132d8532be38c9",
-   "url": "https://www.4gamer.net/games/999/G999904/20261121004/",
-   "title": "AIキャラチャットが韓国G-STARの主スポンサーに。クリエイター還元と会話データの扱い",
-   "category": "industry",
-   "importance": 2,
-   "date": "2026-11-27",
-   "slot": "10",
-   "deadline": null,
-   "source": "4Gamer.net",
-   "note": "AIとUGCを組み合わせた事業の、還元とデータ管理の考え方",
-   "reminded": []
-  },
-  {
-   "id": "6de60473cef8e034",
-   "url": "https://80.lv/articles/creating-realistic-dismemberment-gore-effects-in-unity/",
-   "title": "『THE IRONY』の欠損・血しぶき表現の作り方。切断は事前ベイク、血はMarching Cubesでつなぐ",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-27",
-   "slot": "17",
-   "deadline": null,
-   "source": "80 Level（THE IRONY開発チーム）",
-   "note": "「事前に焼く」「粒子を面にする」。表現と軽さを両立する発想",
-   "reminded": []
-  },
-  {
-   "id": "904858a318e9d927",
-   "url": "https://zenn.dev/seikasan/articles/50c3f7b65bef7d",
-   "title": "Unity向けTweenライブラリ「MyMotion」。LitMotionの設計を土台に、6万4千件で0.58msへ",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-27",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（seikasan）",
-   "note": "性能比較の読み方も学べる。自分の作品でも一度測ってみたい",
-   "reminded": []
-  },
-  {
    "id": "253d6d532a447f48",
    "url": "https://zenn.dev/hitori_pm/articles/cc955887656339",
    "title": "「日本語で」と書いても英語に戻るので、Stopフックで検査して書き直させた話",
@@ -10444,16 +10353,100 @@
    "source": "Red Blob Games",
    "note": "なぜ今でも価値がある？ スライダーで動かしながら、地形生成の基礎が1時間で身につく",
    "reminded": []
+  },
+  {
+   "id": "fe1edf302e581db5",
+   "url": "https://forum.godotengine.org/t/what-did-2026-change-about-the-way-you-make-games/149130",
+   "title": "「2026年で制作はどう変わった？」Godot公式フォーラムに集まった個人開発者の本音",
+   "category": "community",
+   "importance": 4,
+   "date": "2026-12-31",
+   "slot": "22",
+   "deadline": null,
+   "source": "Godot Forum",
+   "note": "個人開発者が「捨てる・絞る・時間を決める」をどう実践したか、生の声で学べる",
+   "reminded": []
+  },
+  {
+   "id": "937dba979ef1056e",
+   "url": "https://qiita.com/keikeigo/items/2388f0c169ff16cb84da",
+   "title": "本選考に落ちた大学生が、1年でQiita記事100本と初めての受託開発をやり切った記録",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-31",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "「作らずに勉強だけ」から抜け出した学生の1年と、受託で出た具体的な失敗",
+   "reminded": []
+  },
+  {
+   "id": "e5ccb209ee1cef33",
+   "url": "https://qiita.com/piijey/items/5e60a15028b305d2f285",
+   "title": "「AIくさい文章」の正体を癖ごとに分類。ゲームの台詞や説明文づくりにも使えるチェック視点",
+   "category": "community",
+   "importance": 3,
+   "date": "2026-12-31",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "台詞やアイテム説明を量産する前に知りたい、「AIくささ」の癖を一覧で確認できる",
+   "reminded": []
+  },
+  {
+   "id": "43d4b0ded623c0b3",
+   "url": "https://togetter.com/li/2791441",
+   "title": "地図データから実在の街を3D化する無料ツール「どこでもロケハン」がXで話題に",
+   "category": "community",
+   "importance": 2,
+   "date": "2026-12-31",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）",
+   "note": "自分の通学路を3D化して、書き出したモデルを仮のレベルとして試せる",
+   "reminded": []
+  },
+  {
+   "id": "209704f87f52295a",
+   "url": "https://paiza.jp/job_offers/41087",
+   "title": "ポリゴンマジックの28卒プランナー募集。通年採用で、初回は説明会（1/19）から",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-31",
+   "slot": "22",
+   "deadline": "2027-01-19",
+   "source": "paiza（ポリゴンマジック募集情報）",
+   "note": "対象:28卒プランナー／説明会1/19／応募:paiza登録（初回は説明会参加）",
+   "reminded": []
+  },
+  {
+   "id": "6ab6d266cfb77d6c",
+   "url": "https://herp.careers/v1/segaxd/nzNiMTZMQjD0",
+   "title": "セガ エックスディーの28卒募集。企画職（ゲーミフィケーション）と開発職のプレエントリーが受付中",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-31",
+   "slot": "22",
+   "deadline": null,
+   "source": "セガ エックスディー 採用ページ",
+   "note": "対象:28卒の企画職・開発職／本エントリーは2027年1月予定／応募:プレエントリー",
+   "reminded": []
+  },
+  {
+   "id": "62e000dafe207f7c",
+   "url": "https://www.gamespress.com/Global-Game-Jam-2027-Opens-Jammer-Registration-and-Launches-First-Ever",
+   "title": "Global Game Jam 2027は1月25〜31日。経験不問で、学生も参加できる世界最大級のゲームジャム",
+   "category": "chance",
+   "importance": 3,
+   "date": "2026-12-31",
+   "slot": "22",
+   "deadline": "2027-01-25",
+   "source": "Global Game Jam（プレスリリース）",
+   "note": "対象:経験不問・学生可／1/25〜31／応募:公式サイトで会場を探して登録",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261201-22-211443",
-   "slot": "22",
-   "date": "2026-12-01",
-   "count": 6,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261202-learn-063655",
    "slot": "learn",
@@ -11495,6 +11488,13 @@
    "slot": "special",
    "date": "2026-12-31",
    "count": 4,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20261231-22-211840",
+   "slot": "22",
+   "date": "2026-12-31",
+   "count": 7,
    "status": "ok"
   }
  ],
@@ -14565,6 +14565,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "デバッグメッセージの制御（InfoQueue）",
+   "date": "2026-12-31"
+  },
+  {
+   "term": "コースピクセルとシェーディングレート",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "可変レートシェーディング（VRS）",
+   "date": "2026-12-31"
+  },
+  {
+   "term": "SV_ShadingRate（頂点・ジオメトリシェーダーからの出力）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "可変レートシェーディング（VRS）",
+   "date": "2026-12-31"
+  },
+  {
+   "term": "ピクセルシェーダーで読むSV_ShadingRate",
+   "level": "応用",
+   "area": "shader",
+   "theme": "可変レートシェーディング（VRS）",
    "date": "2026-12-31"
   }
  ],
@@ -19404,7 +19425,7 @@
   "feeling": 250,
   "prompt": 250
  },
- "last_daily_mail": "2026-12-30",
+ "last_daily_mail": "2026-12-31",
  "specials": [
   {
    "date": "2026-11-16",
