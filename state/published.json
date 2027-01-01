@@ -1,19 +1,6 @@
 {
  "items": [
   {
-   "id": "ab2256bbfb55314d",
-   "url": "https://godotengine.org/article/dev-snapshot-godot-4-8-beta-1/",
-   "title": "Godot 4.8がRC版に。ビジュアルシェーダーのノードグループやTrail3Dなど新機能一覧",
-   "category": "tech",
-   "importance": 3,
-   "date": "2026-11-28",
-   "slot": "17",
-   "deadline": null,
-   "source": "Godot Engine公式ブログ（RC1・beta 1）",
-   "note": "4.8の新機能を一覧で確認し、WebエディタでRCを試す",
-   "reminded": []
-  },
-  {
    "id": "e7e89055fc8ef9db",
    "url": "https://zenn.dev/rescuenow/articles/9d1e89a941f4f1",
    "title": "AIが勝手に足す機能を「xfailテスト」に逃がすと、ゼロになった",
@@ -10444,16 +10431,22 @@
    "source": "名馬であれば馬のうち（はてなブログ）／はてブ",
    "note": "AI時代に「自分の作品らしさ」を言葉にするヒント。個人の考察として読む",
    "reminded": []
+  },
+  {
+   "id": "eb2db34222bee14b",
+   "url": "https://www.4gamer.net/games/005/G000546/20270101006/",
+   "title": "『FF XI』25周年の2027年方針：「パーティが組めないから諦める」をなくす、ソロ寄りの設計",
+   "category": "planner",
+   "importance": 3,
+   "date": "2027-01-02",
+   "slot": "learn",
+   "deadline": null,
+   "source": "4Gamer.net（公式サイトの新年挨拶の報道）",
+   "note": "長期運営で「遊べない理由」を減らす考え方に注目",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/learn-20261203-learn-063727",
-   "slot": "learn",
-   "date": "2026-12-03",
-   "count": 14,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261203-10-091424",
    "slot": "10",
@@ -11495,6 +11488,13 @@
    "slot": "22",
    "date": "2027-01-01",
    "count": 6,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/learn-20270102-learn-063550",
+   "slot": "learn",
+   "date": "2027-01-02",
+   "count": 13,
    "status": "ok"
   }
  ],
@@ -19363,6 +19363,90 @@
    "track": "planner",
    "level": "応用",
    "q": "あるスマホゲームで、売上の約 8 割を、課金額が上位 1％のユーザーが占めている。この売上構造で、運営上いちばん大きなリスクはどれ？"
+  },
+  {
+   "id": "d7cc44c928c1",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "次のコードを実行したときの出力は？（必要なヘッダーはインクルード済み、C++11 以降）"
+  },
+  {
+   "id": "663b5004720f",
+   "topic": "cpp",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のコードを実行した直後について、C++ の標準が保証している内容として正しいのは？（必要なヘッダーはインクルード済み）"
+  },
+  {
+   "id": "0dbd04b7ca84",
+   "topic": "dx12",
+   "track": "programmer",
+   "level": "発展",
+   "q": "ウィンドウのリサイズに合わせて IDXGISwapChain::ResizeBuffers を呼んだところ、DXGI_ERROR_INVALID_CALL で失敗した。ドキュメント"
+  },
+  {
+   "id": "86f57d5e53ea",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "ピクセルシェーダーの入力 SV_Position の xy について、正しい説明は？"
+  },
+  {
+   "id": "c8a716441947",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "応用",
+   "q": "次のピクセルシェーダーでは、mask はピクセルごとに違う値が入る。このコードの問題点と、適切な対処の組み合わせとして正しいのは？"
+  },
+  {
+   "id": "818a677d3e61",
+   "topic": "hlsl",
+   "track": "programmer",
+   "level": "発展",
+   "q": "距離 dist に応じた指数フォグを付ける。密度 density（正の値）から、透過率（1 ならフォグの影響なし、0 ならフォグで完全に隠れる）を求める式として正しいのは？"
+  },
+  {
+   "id": "4235a1a187b5",
+   "topic": "math",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "3D 空間の三角形があり、頂点は A = (0, 0, 0)、B = (3, 0, 0)、C = (0, 4, 0) である。外積を使って面積を求めると、いくつになる？"
+  },
+  {
+   "id": "d1a5fbf61b48",
+   "topic": "opt",
+   "track": "programmer",
+   "level": "応用",
+   "q": "DX12 で、ある描画パスにかかった GPU 時間を測りたい。手順として最も適切なのは？"
+  },
+  {
+   "id": "b47057f89d06",
+   "topic": "engine",
+   "track": "programmer",
+   "level": "基礎",
+   "q": "「敵を倒した」という通知を、サウンド・UI・実績の各システムに伝えたい。直接関数を呼ぶ方式と比べて、「イベントキュー」方式の本質的な違いは？"
+  },
+  {
+   "id": "035c4e1e1c9e",
+   "topic": "ux",
+   "track": "planner",
+   "level": "応用",
+   "q": "スマホゲームで、戦闘中に押す「スキル発動ボタン」を、素早く、押し間違えなく操作できるようにしたい。フィッツの法則（ポインティングの時間は、ターゲットまでの距離と大きさで決まる）に沿"
+  },
+  {
+   "id": "0715937b1719",
+   "topic": "level",
+   "track": "planner",
+   "level": "基礎",
+   "q": "広いオープンフィールドで、プレイヤーを迷わせず、次の目的地へ自然に向かわせたい。レベルデザインの「ランドマーク（遠くからでも見える目印）」の使い方として、最も適切なのは？"
+  },
+  {
+   "id": "03187b8049e2",
+   "topic": "narrative",
+   "track": "planner",
+   "level": "発展",
+   "q": "廃墟になった研究所で「ここで何が起きたか」を、台詞に頼らず環境で伝えたい。環境ストーリーテリングとして、最も効果的な設計は？"
   }
  ],
  "themes": [
@@ -19565,16 +19649,20 @@
   {
    "date": "2027-01-01",
    "title": "裏返し"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "置き手紙だけが知っている"
   }
  ],
  "reports": [],
  "idea_counts": {
-  "genre": 257,
-  "mechanic": 257,
-  "theme": 257,
-  "constraint": 257,
-  "feeling": 255,
-  "prompt": 255
+  "genre": 262,
+  "mechanic": 262,
+  "theme": 262,
+  "constraint": 262,
+  "feeling": 260,
+  "prompt": 260
  },
  "last_daily_mail": "2027-01-01",
  "specials": [
