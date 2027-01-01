@@ -1,110 +1,6 @@
 {
  "items": [
   {
-   "id": "a5319b56f1959dbe",
-   "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
-   "title": "Claude Codeの/btw・/fork・/rewind、作業を止めずに進める使い分け",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-27",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（nextbeat）",
-   "note": "試すなら：次の疑問は聞かずに/btwで。履歴が汚れず話がずれない",
-   "reminded": []
-  },
-  {
-   "id": "6ab26a3004fde828",
-   "url": "https://qiita.com/suwa_nobu/items/3bcba393673985c9b8ed",
-   "title": "AIエージェントは作業フォルダ外の鍵を読むか？3ツール・60回の検証と、守りの設定",
-   "category": "ai_howto",
-   "importance": 4,
-   "date": "2026-11-27",
-   "slot": "17",
-   "deadline": null,
-   "source": "Qiita（suwa_nobu）",
-   "note": "試すなら：~/.sshと.envの置き場所を確認し、外を読ませない設定を入れる",
-   "reminded": []
-  },
-  {
-   "id": "f8594c9451b2fd50",
-   "url": "https://speakerdeck.com/littlehands/umtp-suraido-20261125",
-   "title": "AIで作るなら先にモデリング。4つの図で始め、AIに実装させるための土台づくり",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-27",
-   "slot": "17",
-   "deadline": null,
-   "source": "Speaker Deck（UMTPモデリングフォーラム2026）",
-   "note": "試すなら：自分のゲームの具体例を1つ図に描き、その用語をコードに使う",
-   "reminded": []
-  },
-  {
-   "id": "f8aa673bd61d350b",
-   "url": "https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/",
-   "title": "ストーリーを「分岐」で作らない。Emily Shortの『Beyond Branching』が示す3つの構造",
-   "category": "classic",
-   "importance": 4,
-   "date": "2026-11-27",
-   "slot": "17",
-   "deadline": null,
-   "source": "Emily Short's Interactive Storytelling",
-   "note": "分岐が増えて破綻する前に読みたい。物語設計の選択肢が広がる定番",
-   "reminded": []
-  },
-  {
-   "id": "7ded6184047860e1",
-   "url": "https://gigazine.net/news/20261127-android-app-developers-have-to-share-address-publicly/",
-   "title": "Google Playの開発者、2027年から電話番号と住所が公開に。申告期限は2/1",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-27",
-   "slot": "22",
-   "deadline": "2027-02-01",
-   "source": "GIGAZINE（はてブ IT 人気）",
-   "note": "Androidで公開する予定の人は、2/1の申告期限を知っておこう",
-   "reminded": []
-  },
-  {
-   "id": "7ca6c315cdce0e8e",
-   "url": "https://qiita.com/Tadataka_Takahashi/items/f47f216fb76fff654336",
-   "title": "AIが書いたコードを「自分のもの」にする7つの習慣。動いた時点で手を離さない",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-27",
-   "slot": "22",
-   "deadline": null,
-   "source": "Qiita（@Tadataka_Takahashi）",
-   "note": "AIコードに頼る人が、明日からやれる理解の習慣が7つ分かる",
-   "reminded": []
-  },
-  {
-   "id": "94bf528f2456eb3f",
-   "url": "https://zenn.dev/happy_elements/articles/27e14ff6754044",
-   "title": "Claude Codeの安全設定、2026年11月版。サンドボックスと権限は別物と心得る",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-27",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn（Happy Elements）",
-   "note": "AIにPCを触らせる前に知りたい、権限とサンドボックスの違い",
-   "reminded": []
-  },
-  {
-   "id": "f82e87e46bb211a5",
-   "url": "https://qiita.com/minorun365/items/4416bd940ca0cd3aaabc",
-   "title": "技術書典に初出展。部数をどう決め、いつ売れたか。398冊の実数と次回への反省",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-27",
-   "slot": "22",
-   "deadline": null,
-   "source": "Qiita（@minorun365）",
-   "note": "部数の決め方と売れた時間帯が実数で分かる、頒布の予習",
-   "reminded": []
-  },
-  {
    "id": "d4c88bde6d7b5630",
    "url": "https://qiita.com/sato07f-ui/items/f4047b28aa4d053d4eb5",
    "title": "準備ゼロで初ハッカソンに出て学生賞。大学2年生が挙げた5つのコツ",
@@ -10444,16 +10340,113 @@
    "source": "4Gamer.net",
    "note": "企画に活かせる視点：文字で説明しない代わりに、操作・絵・音で何を伝えるかを考える。",
    "reminded": []
+  },
+  {
+   "id": "3359edddece38a18",
+   "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "title": "性能改善をAIに頼む「型」。Brendan Greggは、まず“表”を作らせる",
+   "category": "ai",
+   "importance": 4,
+   "date": "2027-01-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "Brendan Gregg's Blog",
+   "note": "AIに「まず表を作らせる」頼み方。重い処理の調査に使える",
+   "reminded": []
+  },
+  {
+   "id": "3772d6ea9288468d",
+   "url": "https://ai.google.dev/gemini-api/docs/pricing",
+   "title": "Gemini Flashの料金が1月1日から2倍に。APIを使う人が今日確認すること",
+   "category": "ai",
+   "importance": 4,
+   "date": "2027-01-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "Google AI for Developers（公式料金表）",
+   "note": "AIをAPIで使う人は必見。値上げ対象と、安く済ませる選び方",
+   "reminded": []
+  },
+  {
+   "id": "bf63ea3e0bc63a71",
+   "url": "https://spacexsi.com/news/grok-5",
+   "title": "「Grok 5」がベータ公開。自社テストでは圧勝、公開ベンチの首位は別のモデル",
+   "category": "ai",
+   "importance": 3,
+   "date": "2027-01-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "SpaceX Super Intelligence／Simon Willison's Weblog",
+   "note": "新モデルの発表を「何と比べた数字か」で読む練習になる",
+   "reminded": []
+  },
+  {
+   "id": "4ec137916908a673",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "title": "設定をオフにしても作業中のコードが送られる？ ChatGPTデスクトップの検証報告",
+   "category": "ai",
+   "importance": 3,
+   "date": "2027-01-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "Mooth（セキュリティ企業ブログ）／Hacker News",
+   "note": "未検証の報告。ただし.gitignoreの点検は今すぐできる",
+   "reminded": []
+  },
+  {
+   "id": "37f8822fb26754a0",
+   "url": "https://store.steampowered.com/app/5246700/Defilade/",
+   "title": "AIを使ってもSteam首位。1人開発RTS『Defilade』は“使った範囲”をストアページに全部書いた",
+   "category": "industry",
+   "importance": 4,
+   "date": "2027-01-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "Steamストアページ／Windows Central",
+   "note": "AIをどこに使い、どこを手作りにしたかの見本。開示の書き方が参考になる",
+   "reminded": []
+  },
+  {
+   "id": "a92be2333b9aa7d2",
+   "url": "https://www.famitsu.com/article/202612/98774",
+   "title": "「離れると声が切れる」協力ゲームの設計。『Big Walk』は“助け合う理由”を仕組みで作る",
+   "category": "industry",
+   "importance": 3,
+   "date": "2027-01-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "ファミ通.com",
+   "note": "協力を強いる3つの制約。自作の協力ゲームに持ち帰れる",
+   "reminded": []
+  },
+  {
+   "id": "2505ec9513a6fd62",
+   "url": "https://www.famitsu.com/article/202612/98823",
+   "title": "タイピングゲームの皮をかぶった謎解き。『Dyping Escape』は「ゲームの外」を調べさせる",
+   "category": "industry",
+   "importance": 2,
+   "date": "2027-01-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "ファミ通.com",
+   "note": "プラットフォームの特性を遊びに変える発想。小規模ゲームの企画の参考に",
+   "reminded": []
+  },
+  {
+   "id": "2702627bcab3c9fc",
+   "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+   "title": "Paradoxが社内で「AI利用は選択ではない」と通告したと報道。就職前に知っておきたい温度感",
+   "category": "industry",
+   "importance": 2,
+   "date": "2027-01-01",
+   "slot": "10",
+   "deadline": null,
+   "source": "Game Developer（Vertical Slice報道の再掲）",
+   "note": "会社のAI方針は就活の材料。面接で聞く・作品集に書く、を考えるきっかけに",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261202-10-091617",
-   "slot": "10",
-   "date": "2026-12-02",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261202-17-161621",
    "slot": "17",
@@ -11495,6 +11488,13 @@
    "slot": "learn",
    "date": "2027-01-01",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20270101-10-091632",
+   "slot": "10",
+   "date": "2027-01-01",
+   "count": 8,
    "status": "ok"
   }
  ],
@@ -14587,6 +14587,27 @@
    "area": "shader",
    "theme": "可変レートシェーディング（VRS）",
    "date": "2026-12-31"
+  },
+  {
+   "term": "std::reference_wrapper（std::ref / std::cref）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "参照を値として持ち運ぶ",
+   "date": "2027-01-01"
+  },
+  {
+   "term": "std::ref による参照渡し（std::thread・テンプレート）",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "参照を値として持ち運ぶ",
+   "date": "2027-01-01"
+  },
+  {
+   "term": "std::tie（参照のタプルで複数キーを比較）",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "参照を値として持ち運ぶ",
+   "date": "2027-01-01"
   }
  ],
  "quiz": [
