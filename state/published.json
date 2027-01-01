@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "d4c88bde6d7b5630",
-   "url": "https://qiita.com/sato07f-ui/items/f4047b28aa4d053d4eb5",
-   "title": "準備ゼロで初ハッカソンに出て学生賞。大学2年生が挙げた5つのコツ",
-   "category": "community",
-   "importance": 2,
-   "date": "2026-11-27",
-   "slot": "22",
-   "deadline": null,
-   "source": "Qiita（@sato07f-ui）",
-   "note": "初参加の不安をほどく、学生賞チームの具体的な進め方",
-   "reminded": []
-  },
-  {
-   "id": "73b10a92375d7569",
-   "url": "https://80.lv/articles/designing-environments-that-tell-a-story-for-007-first-light/",
-   "title": "『007 First Light』のレベルデザイナーに聞く：「意図」から空間をつくり、一本道と自由度をつなぐ方法",
-   "category": "planner",
-   "importance": 3,
-   "date": "2026-11-28",
-   "slot": "learn",
-   "deadline": null,
-   "source": "80 Level（IO Interactive のレベルデザイナーへのインタビュー）",
-   "note": "企画に活かせる視点：空間ごとに「意図」を書き出してから配置を詰める",
-   "reminded": []
-  },
-  {
-   "id": "e3fd524c3c50f8bc",
-   "url": "https://github.com/convex/convex-backend-skill/issues/64",
-   "title": "AIスキルが「アイデアを外部送信」？ Convexスキルへの指摘とHNでの議論",
-   "category": "ai",
-   "importance": 5,
-   "date": "2026-11-28",
-   "slot": "10",
-   "deadline": null,
-   "source": "GitHub Issue（convex-backend-skill）／Hacker News",
-   "note": "AIに渡す「スキル」の中身、確認していますか？ 入れる前の3点チェックが分かる",
-   "reminded": []
-  },
-  {
-   "id": "4442ddc02d12a9a5",
-   "url": "https://www.ryuzee.com/contents/blog/14629",
-   "title": "コードはAIが書く時代、構造を決めるのは人と組織。「チーム境界」が設計を左右する",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-28",
-   "slot": "10",
-   "deadline": null,
-   "source": "ryuzee.com（アーキテクチャConference 2026 登壇資料）",
-   "note": "AIに任せるほど効いてくる「境界を仕組みで守る」考え方を学べる",
-   "reminded": []
-  },
-  {
-   "id": "431cf3c5c3e851f6",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003494/",
-   "title": "Gemini 4 Neonの公式デモを整理。標高データのスキーシミュ、複数エージェントでBlender操作",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-28",
-   "slot": "10",
-   "deadline": null,
-   "source": "ITmedia AI+（Google公式ブログのデモをまとめた記事）",
-   "note": "実標高データでスキー場を作る例から、AIへの任せ方のヒントが得られる",
-   "reminded": []
-  },
-  {
-   "id": "02a088434703556c",
-   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "title": "ローカルLLMの速度を比べる「llama.cpp×AMDベンチマーク」。PP512とTG128の読み方",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-28",
-   "slot": "10",
-   "deadline": null,
-   "source": "Hugging Face Blog（ggml-org）",
-   "note": "ローカルAIが自分のPCで実用的な速さか、数字で見積もる方法が分かる",
-   "reminded": []
-  },
-  {
    "id": "d4a5f735b4991fde",
    "url": "https://www.4gamer.net/games/062/G106225/20261127044/",
    "title": "持てる記憶は6つだけ。何かを思い出すには別の記憶を手放す『Welcome Home, Toru』",
@@ -10444,16 +10366,87 @@
    "source": "Game Developer（Vertical Slice報道の再掲）",
    "note": "会社のAI方針は就活の材料。面接で聞く・作品集に書く、を考えるきっかけに",
    "reminded": []
+  },
+  {
+   "id": "0913798b65b276f0",
+   "url": "https://qiita.com/mao_/items/c787cd60ce91e74dfb1f",
+   "title": "折りたたみ「iPhone Duo」のUnity対応。セーフエリアの隙間と、Xcode 27.1以降の注意点",
+   "category": "tech",
+   "importance": 3,
+   "date": "2027-01-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（Applibot Advent Calendar 2026）",
+   "note": "スマホ向けを出すなら必読。提出期限とビルド条件が分かる",
+   "reminded": []
+  },
+  {
+   "id": "ca80ec8ce6bf0543",
+   "url": "https://qiita.com/iida_ryota/items/6486008c147fd56ff2b3",
+   "title": "AIが書くほど、品質を守る仕組みが要る。サムザップのUnityチームが3か月505PRで整えた「検査の分担」",
+   "category": "ai_howto",
+   "importance": 4,
+   "date": "2027-01-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（サムザップ Advent Calendar 2026）",
+   "note": "AIに任せるほど必要になる「検査の分担」を、実例で学べる",
+   "reminded": []
+  },
+  {
+   "id": "037fe7891f12a228",
+   "url": "https://qiita.com/masachaco/items/0f3a59575ad44f2b7f2c",
+   "title": "Claude Codeの「何のこと？」な質問を直す。何も知らないAIに読ませて、分かると確かめてから聞く",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2027-01-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "AIからの質問が分からないときに、そのまま試せる書き方の型",
+   "reminded": []
+  },
+  {
+   "id": "93b0d66cfbaa0aff",
+   "url": "https://qiita.com/tabzipsa/items/0bcb114b2ca9e1afe7d3",
+   "title": "LLMが遅いときは「出力の長さ」を疑う。タブ分類が約45秒から約4秒になった、IDを番号に置き換える工夫",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2027-01-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "AI機能が遅いとき、最初に何を測るかが分かる",
+   "reminded": []
+  },
+  {
+   "id": "218a6ed9a2247b72",
+   "url": "https://qiita.com/nogataka/items/c0e892ba919e4d59c3a1",
+   "title": "「使わないで」と書いても41%は破られた。書いた直後に辞書でチェックしてAIに返す、Hooksの使い方",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2027-01-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita",
+   "note": "「お願い」を「確認の仕組み」に変える発想を、数字つきで学べる",
+   "reminded": []
+  },
+  {
+   "id": "b857d62a7123d849",
+   "url": "https://gafferongames.com/post/integration_basics/",
+   "title": "物理の更新は「速度が先、位置があと」。Gaffer on Gamesの定番解説『Integration Basics』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2027-01-01",
+   "slot": "17",
+   "deadline": null,
+   "source": "Gaffer on Games（Glenn Fiedler）",
+   "note": "今も変わらない、物理を書く人がまず読む「更新順序」の話",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261202-17-161621",
-   "slot": "17",
-   "date": "2026-12-02",
-   "count": 9,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261202-special-181559",
    "slot": "special",
@@ -11495,6 +11488,13 @@
    "slot": "10",
    "date": "2027-01-01",
    "count": 8,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20270101-17-161748",
+   "slot": "17",
+   "date": "2027-01-01",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -14607,6 +14607,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "参照を値として持ち運ぶ",
+   "date": "2027-01-01"
+  },
+  {
+   "term": "GPUアップロードヒープ（D3D12_HEAP_TYPE_GPU_UPLOAD）",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "GPUアップロードヒープ",
+   "date": "2027-01-01"
+  },
+  {
+   "term": "対応チェック（GPUUploadHeapSupported）とフォールバック",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "GPUアップロードヒープ",
+   "date": "2027-01-01"
+  },
+  {
+   "term": "書き込み専用で使う（ライトコンバイン）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "GPUアップロードヒープ",
    "date": "2027-01-01"
   }
  ],
