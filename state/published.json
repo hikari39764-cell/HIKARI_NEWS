@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "d4a5f735b4991fde",
-   "url": "https://www.4gamer.net/games/062/G106225/20261127044/",
-   "title": "持てる記憶は6つだけ。何かを思い出すには別の記憶を手放す『Welcome Home, Toru』",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-28",
-   "slot": "10",
-   "deadline": null,
-   "source": "4Gamer.net",
-   "note": "「持てる数の上限」1つで遊びを組み立てる好例。ジャム企画の参考に",
-   "reminded": []
-  },
-  {
-   "id": "d5f233ac25f880b8",
-   "url": "https://www.4gamer.net/games/966/G096663/20261128001/",
-   "title": "『Windrose』Ashlands開発ブログ。敵船に「役割」を持たせ、同じ船でも戦い方を変える",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-28",
-   "slot": "10",
-   "deadline": null,
-   "source": "4Gamer.net（ポケットペア開発ブログの紹介）",
-   "note": "敵船の「役割」を付け替えて遭遇を変える発想が、自作ゲームにも使える",
-   "reminded": []
-  },
-  {
-   "id": "1929938bcfab511a",
-   "url": "https://www.famitsu.com/article/202611/95314",
-   "title": "相方を扉や岩に変えて解く、2人専用の言葉パズル『Me and You』",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-28",
-   "slot": "10",
-   "deadline": null,
-   "source": "ファミ通.com",
-   "note": "有名ルールに「2人」を足すと新作になる、という企画の作り方の参考に",
-   "reminded": []
-  },
-  {
-   "id": "4488398f99c111e5",
-   "url": "https://www.famitsu.com/article/202611/95304",
-   "title": "『ストーリー オブ シーズンズ』のマーベラス、家庭用事業で約65人の希望退職を募集",
-   "category": "industry",
-   "importance": 2,
-   "date": "2026-11-28",
-   "slot": "10",
-   "deadline": null,
-   "source": "ファミ通.com",
-   "note": "「自社開発＋外部パートナー」への移行から、企業研究で見る点が学べる",
-   "reminded": []
-  },
-  {
-   "id": "1bd75c10d6e86079",
-   "url": "https://cgworld.jp/article/202611-capcom-re02.html",
-   "title": "『モンハン ブリッジ』を支えた4GPU同時描画と、風・炎をGPUで動かすVORTEXEL",
-   "category": "tech",
-   "importance": 5,
-   "date": "2026-11-28",
-   "slot": "17",
-   "deadline": null,
-   "source": "CGWORLD（CAPCOM RE:2026 講演レポート）",
-   "note": "ゲーム1本分の12倍を描くとき、どこを測ってどう削ったかが分かる",
-   "reminded": []
-  },
-  {
-   "id": "8e6de92069c2340e",
-   "url": "https://80.lv/articles/breakdown-designing-large-scale-soviet-era-architectural-system-for-vr-game/",
-   "title": "窓1枚が18アクターに。UE5で集合住宅を作るときの「分け方」と軽量化の数字",
-   "category": "tech",
-   "importance": 4,
-   "date": "2026-11-28",
-   "slot": "17",
-   "deadline": null,
-   "source": "80 Level（Stanislav Petrushin氏のブレイクダウン）",
-   "note": "アクター数・命令数を数字で削る、環境アートの実践例",
-   "reminded": []
-  },
-  {
    "id": "ab2256bbfb55314d",
    "url": "https://godotengine.org/article/dev-snapshot-godot-4-8-beta-1/",
    "title": "Godot 4.8がRC版に。ビジュアルシェーダーのノードグループやTrail3Dなど新機能一覧",
@@ -10444,16 +10366,87 @@
    "source": "Gaffer on Games（Glenn Fiedler）",
    "note": "今も変わらない、物理を書く人がまず読む「更新順序」の話",
    "reminded": []
+  },
+  {
+   "id": "fe6a7adeef9c7e07",
+   "url": "https://zenn.dev/konnyaku256/articles/zero-server-cost-online-multiplayer",
+   "title": "サーバー代ゼロで16人対戦。WebRTCの「ホスト役」方式の作り方",
+   "category": "community",
+   "importance": 5,
+   "date": "2027-01-01",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（konnyaku256）",
+   "note": "維持費ゼロで16人対戦。「サーバーに何をさせないか」を決める設計の教科書",
+   "reminded": []
+  },
+  {
+   "id": "4fff4ae2cc2ec965",
+   "url": "https://automaton-media.com/articles/newsjp/20270101-488077/",
+   "title": "Steamは1日約160本の新作時代へ。10〜12月の過半数がAI使用を開示",
+   "category": "community",
+   "importance": 3,
+   "date": "2027-01-01",
+   "slot": "22",
+   "deadline": null,
+   "source": "AUTOMATON（SteamDB集計）",
+   "note": "発売の「埋もれやすさ」が数字で分かる。リリース計画を立てる前に",
+   "reminded": []
+  },
+  {
+   "id": "522684b5b385a2ed",
+   "url": "https://note.com/viz2k/n/naa78d24ee1a5",
+   "title": "作るのが一瞬になった今、残るのは「問いの立て方」と「分け方」。25年の開発者が書いた2026年総括",
+   "category": "community",
+   "importance": 4,
+   "date": "2027-01-01",
+   "slot": "22",
+   "deadline": null,
+   "source": "note（Keiichiro Ono）／はてブ",
+   "note": "AIで作るほど問われる「何を作るか」。就活の作品づくりにも効く考え方",
+   "reminded": []
+  },
+  {
+   "id": "5a4cfb712ab5eb38",
+   "url": "https://qiita.com/nic-gorilla/items/31d1fef482c3a12bce40",
+   "title": "AIのコードを読まなくなったら、詰まるのは「理解」。PRを「振る舞いの変化」で確かめる方法",
+   "category": "community",
+   "importance": 4,
+   "date": "2027-01-01",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（nic-gorilla）",
+   "note": "AIに任せるほど必要な「確かめ方」。今日から真似できる3つの質問つき",
+   "reminded": []
+  },
+  {
+   "id": "19caeb88cfa8f44f",
+   "url": "https://www.famitsu.com/article/202701/98160",
+   "title": "BEMANIの「リブート」の進め方。数字とSNSの声、先に触ってもらう試遊で作る",
+   "category": "community",
+   "importance": 3,
+   "date": "2027-01-01",
+   "slot": "22",
+   "deadline": null,
+   "source": "ファミ通.com（はてブ 人気）",
+   "note": "続編・リメイクの企画で「何を守り、何を変えるか」の決め方が学べる",
+   "reminded": []
+  },
+  {
+   "id": "464eb32c4481ac37",
+   "url": "https://proxia.hateblo.jp/entry/2027/01/01/084545",
+   "title": "AIスロップの時代、ゲームの価値は「書かれ方」に出る。AI製ゲームが好評だった例から考える",
+   "category": "community",
+   "importance": 3,
+   "date": "2027-01-01",
+   "slot": "22",
+   "deadline": null,
+   "source": "名馬であれば馬のうち（はてなブログ）／はてブ",
+   "note": "AI時代に「自分の作品らしさ」を言葉にするヒント。個人の考察として読む",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261202-22-211500",
-   "slot": "22",
-   "date": "2026-12-02",
-   "count": 5,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261203-learn-063727",
    "slot": "learn",
@@ -11495,6 +11488,13 @@
    "slot": "special",
    "date": "2027-01-01",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20270101-22-211523",
+   "slot": "22",
+   "date": "2027-01-01",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -14628,6 +14628,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "GPUアップロードヒープ",
+   "date": "2027-01-01"
+  },
+  {
+   "term": "fmod（剰余）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "ディザリングと市松模様（ピクセル座標の剰余）",
+   "date": "2027-01-01"
+  },
+  {
+   "term": "ピクセル座標の整数化と % 演算子",
+   "level": "発展",
+   "area": "shader",
+   "theme": "ディザリングと市松模様（ピクセル座標の剰余）",
+   "date": "2027-01-01"
+  },
+  {
+   "term": "Bayer行列ディザと clip",
+   "level": "応用",
+   "area": "shader",
+   "theme": "ディザリングと市松模様（ピクセル座標の剰余）",
    "date": "2027-01-01"
   }
  ],
@@ -19555,7 +19576,7 @@
   "feeling": 255,
   "prompt": 255
  },
- "last_daily_mail": "2026-12-31",
+ "last_daily_mail": "2027-01-01",
  "specials": [
   {
    "date": "2026-11-16",
