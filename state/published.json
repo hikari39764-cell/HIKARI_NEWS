@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "e7e89055fc8ef9db",
-   "url": "https://zenn.dev/rescuenow/articles/9d1e89a941f4f1",
-   "title": "AIが勝手に足す機能を「xfailテスト」に逃がすと、ゼロになった",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-28",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（レスキューナウ テックブログ）",
-   "note": "余計な改変を防ぐ指示の出し方を、数で比べて試せる",
-   "reminded": []
-  },
-  {
-   "id": "14cffc2d16693759",
-   "url": "https://zenn.dev/layerx/articles/65b4828efcaee2",
-   "title": "AIエージェントにWebを読ませる前に。見えない命令（プロンプトインジェクション）の5つの危険と対策",
-   "category": "ai_howto",
-   "importance": 3,
-   "date": "2026-11-28",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn（LayerX）",
-   "note": "AIに資料を読ませる前に知っておきたい、5つの穴と塞ぎ方",
-   "reminded": []
-  },
-  {
-   "id": "e78152e4c29743d3",
-   "url": "https://gameprogrammingpatterns.com/data-locality.html",
-   "title": "ゲームのデータ配置を「CPUのキャッシュ」から考える。『Game Programming Patterns』のData Locality",
-   "category": "classic",
-   "importance": 5,
-   "date": "2026-11-28",
-   "slot": "17",
-   "deadline": null,
-   "source": "Game Programming Patterns（Robert Nystrom）",
-   "note": "DOTSやECSがなぜ速いのか、その土台の考え方が1章で分かる",
-   "reminded": []
-  },
-  {
-   "id": "0e996cff4c25ac5b",
-   "url": "https://speakerdeck.com/ninjinkun/user-experience-validator",
-   "title": "UIの違和感を「4つの問い」で言葉にする。AIにも効くデザイン批評の型",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-28",
-   "slot": "22",
-   "deadline": null,
-   "source": "Speaker Deck（はてブで話題）",
-   "note": "「なんか変」を直せる意見に変える、4つの問いの使い方",
-   "reminded": []
-  },
-  {
-   "id": "0c95d94207fda0fe",
-   "url": "https://automaton-media.com/articles/newsjp/20261128-481500/",
-   "title": "Steam版がDLsite版の発売直後1時間の17倍に。10言語展開とAI翻訳から見る多言語化",
-   "category": "community",
-   "importance": 4,
-   "date": "2026-11-28",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON（X上の開発者投稿が話題）",
-   "note": "多言語化の効果と、倍率を読むときの落とし穴が分かる",
-   "reminded": []
-  },
-  {
    "id": "21ede7aaad5d608c",
    "url": "https://automaton-media.com/articles/newsjp/20261128-481441/",
    "title": "マイクラで「地球を実寸大」に。2PBは事前生成せず、訪れた場所だけ作る",
@@ -10444,16 +10379,74 @@
    "source": "4Gamer.net（公式サイトの新年挨拶の報道）",
    "note": "長期運営で「遊べない理由」を減らす考え方に注目",
    "reminded": []
+  },
+  {
+   "id": "f74c9ceea52e0484",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "title": "テキストや画像から「3Dの形」を作り、部分だけ直せる。Microsoft研究のTRELLIS.3",
+   "category": "ai",
+   "importance": 4,
+   "date": "2027-01-02",
+   "slot": "10",
+   "deadline": null,
+   "source": "Microsoft Research／プロジェクトページ（arXiv 2612.49085）",
+   "note": "一発生成から「直しながら作る」3D AIへ。作例で流れを見る",
+   "reminded": []
+  },
+  {
+   "id": "6953289f8ccf2a44",
+   "url": "https://officechai.com/ai/kimi-k3-2-flash-benchmarks/",
+   "title": "Kimi K3.2 Flashは安くて速いが「しゃべりすぎ」。自己申告ベンチの読み方",
+   "category": "ai",
+   "importance": 3,
+   "date": "2027-01-02",
+   "slot": "10",
+   "deadline": null,
+   "source": "OfficeChai（Moonshot AI発表の報道）",
+   "note": "安さと速さの代わりに何を手放す？自己申告ベンチの読み方",
+   "reminded": []
+  },
+  {
+   "id": "287232578a3635d5",
+   "url": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
+   "title": "Claude Codeを安全に育てる6つの道具。Docker公式が勧める導入の順番",
+   "category": "ai",
+   "importance": 4,
+   "date": "2027-01-02",
+   "slot": "10",
+   "deadline": null,
+   "source": "Docker公式ブログ",
+   "note": "AIに任せる前に整えたい環境。導入順のガイド付き",
+   "reminded": []
+  },
+  {
+   "id": "511a81fa11bcde73",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "title": "新しいClaudeほど「利用者の追跡」を実装しやすい？ 3世代を比べた小さな実験",
+   "category": "ai",
+   "importance": 3,
+   "date": "2027-01-02",
+   "slot": "10",
+   "deadline": null,
+   "source": "LessWrong（Hacker Newsで話題）",
+   "note": "AIに計測コードを書かせる前に知りたい、小さな実験の結果",
+   "reminded": []
+  },
+  {
+   "id": "90c46326709a0b21",
+   "url": "https://www.4gamer.net/games/038/G003821/20261216052/",
+   "title": "2027年上半期のゲームイベント表。Steamフェスと国内インディー展示会を時系列で",
+   "category": "industry",
+   "importance": 4,
+   "date": "2027-01-02",
+   "slot": "10",
+   "deadline": "2027-01-25",
+   "source": "4Gamer.net",
+   "note": "作品を見せる機会を逆算できる、上半期の予定表",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261203-10-091424",
-   "slot": "10",
-   "date": "2026-12-03",
-   "count": 7,
-   "status": "ok"
-  },
   {
    "branch": "claude/inbox-20261203-17-161736",
    "slot": "17",
@@ -11495,6 +11488,13 @@
    "slot": "learn",
    "date": "2027-01-02",
    "count": 13,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20270102-10-091631",
+   "slot": "10",
+   "date": "2027-01-02",
+   "count": 5,
    "status": "ok"
   }
  ],
@@ -14650,6 +14650,27 @@
    "area": "shader",
    "theme": "ディザリングと市松模様（ピクセル座標の剰余）",
    "date": "2027-01-01"
+  },
+  {
+   "term": "ダングリング参照（ぶら下がり参照）",
+   "level": "基礎",
+   "area": "cpp",
+   "theme": "ぶら下がり参照（寿命の切れた参照）",
+   "date": "2027-01-02"
+  },
+  {
+   "term": "一時オブジェクトの寿命延長",
+   "level": "発展",
+   "area": "cpp",
+   "theme": "ぶら下がり参照（寿命の切れた参照）",
+   "date": "2027-01-02"
+  },
+  {
+   "term": "std::ranges::dangling",
+   "level": "応用",
+   "area": "cpp",
+   "theme": "ぶら下がり参照（寿命の切れた参照）",
+   "date": "2027-01-02"
   }
  ],
  "quiz": [
