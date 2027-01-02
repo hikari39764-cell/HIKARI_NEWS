@@ -1,84 +1,6 @@
 {
  "items": [
   {
-   "id": "00b58e4385b88b96",
-   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-   "title": "「この出力はAIの学習に使う」と伝えるとClaude Codeはどう変わるか",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-29",
-   "slot": "10",
-   "deadline": null,
-   "source": "xinyadu.github.io（個人ブログ・HNで話題）",
-   "note": "AIの「手抜き疑惑」を数字でほどく。結果の読み方の練習になる",
-   "reminded": []
-  },
-  {
-   "id": "a47ff2eccf687aa7",
-   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "title": "Hugging Faceのモデルに潜んだマルウェア。GGUFの「チャットテンプレート」が入口",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-29",
-   "slot": "10",
-   "deadline": null,
-   "source": "Malspark（セキュリティ調査ブログ）",
-   "note": "ローカルLLMを試す前に。モデルのダウンロードで気をつける3つの点",
-   "reminded": []
-  },
-  {
-   "id": "3bd89446feb60c39",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003495/",
-   "title": "GPT-6.2の使用量カウントに誤り。修正後はAstraで上限に約40％早く到達",
-   "category": "ai",
-   "importance": 3,
-   "date": "2026-11-29",
-   "slot": "10",
-   "deadline": null,
-   "source": "ITmedia AI+",
-   "note": "AIの使用枠は動く。試験前・ジャム前に確認したい変更点",
-   "reminded": []
-  },
-  {
-   "id": "fd0a5eb4a8ee6257",
-   "url": "https://www.gamebusiness.jp/article/2026/11/28/28905.html",
-   "title": "『NIKKE』PCランチャー改ざん事案。ドメイン失効→CDNのスクリプト改ざん→配布までの流れ",
-   "category": "industry",
-   "importance": 4,
-   "date": "2026-11-29",
-   "slot": "10",
-   "deadline": null,
-   "source": "Game*Spark（gamebusiness.jp）",
-   "note": "配信側にまわる学生にも関係あり。外部読み込みの管理を見直す材料に",
-   "reminded": []
-  },
-  {
-   "id": "fdff1b3d2cc46383",
-   "url": "https://www.gamebusiness.jp/article/2026/11/29/28909.html",
-   "title": "『トルネコの大冒険』リマスター、発売後の更新で操作感を改善。スクエニ「想定を上回る販売」",
-   "category": "industry",
-   "importance": 3,
-   "date": "2026-11-29",
-   "slot": "10",
-   "deadline": null,
-   "source": "Game*Spark（gamebusiness.jp）",
-   "note": "発売後の不満をどう直したか。操作感の小さな違和感を放置しない大切さ",
-   "reminded": []
-  },
-  {
-   "id": "c0b6038f078440f0",
-   "url": "https://zenn.dev/wa_rp_studio/articles/godot4-hitch-outside-headless",
-   "title": "処理落ちの原因は「計測ログ」だった。Godot 4のカクつき調査記録",
-   "category": "tech",
-   "importance": 5,
-   "date": "2026-11-29",
-   "slot": "17",
-   "deadline": null,
-   "source": "Zenn / wa_rp_studio",
-   "note": "「計測が重さの原因」だった実例。リリース前に確認したい点が分かる",
-   "reminded": []
-  },
-  {
    "id": "ab3fc755c04a4163",
    "url": "https://zenn.dev/logicdevsupport/articles/unity-partial-cover-visibility",
    "title": "敵の視界判定は「見えたか」ではなく「どれだけ見えているか」で作る",
@@ -10444,16 +10366,87 @@
    "source": "Gaffer on Games（Glenn Fiedler）",
    "note": "オンラインの動きがなめらかに見える理由を、数字つきで納得できる",
    "reminded": []
+  },
+  {
+   "id": "b7adf676e9c67078",
+   "url": "https://github.com/virgilvox/starcraft-ghost-restored",
+   "title": "幻のステルスゲーム『StarCraft: Ghost』を遊べる形に復元。「ルール」と「見た目」を分ける設計",
+   "category": "community",
+   "importance": 5,
+   "date": "2027-01-02",
+   "slot": "22",
+   "deadline": null,
+   "source": "GitHub（starcraft-ghost-restored）／Hacker News",
+   "note": "中止作の復元から学ぶ、「ルール」と「表示」を分けて同じ結果を再現する設計",
+   "reminded": []
+  },
+  {
+   "id": "b0a3c464888c78d9",
+   "url": "https://opengamemaster.com/",
+   "title": "AIが語り手、ルールはアプリが計算。D&Dを遊べる「Open Game Master」の役割分担",
+   "category": "community",
+   "importance": 4,
+   "date": "2027-01-02",
+   "slot": "22",
+   "deadline": null,
+   "source": "Open Game Master 公式ページ／Hacker News",
+   "note": "AIに任せる部分とコードで決める部分をどう分けるか、具体例で学べる",
+   "reminded": []
+  },
+  {
+   "id": "1f65a4e6cdda35b0",
+   "url": "https://qiita.com/teppei19980914/items/7ac4981ac31b5d3124d0",
+   "title": "480時間かけた個人開発はユーザー0人で終了。「作れる」と「作る必要がある」は別だった",
+   "category": "community",
+   "importance": 4,
+   "date": "2027-01-02",
+   "slot": "22",
+   "deadline": null,
+   "source": "Qiita（@teppei19980914）",
+   "note": "「作れる」時代に、作る前に確かめることを具体的な数字で学べる",
+   "reminded": []
+  },
+  {
+   "id": "63f0949cfc39f383",
+   "url": "https://zenn.dev/takahashin/articles/5b7a4c7a6154ca",
+   "title": "ChatGPT製のおみくじを読み解く。重み付き抽選と、PNGを「つなぐだけ」で作るシェア画像",
+   "category": "community",
+   "importance": 3,
+   "date": "2027-01-02",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（takahashin）",
+   "note": "ガチャや演出に使える「重み付き抽選」と、番号で作る再現可能な乱数の見せ方",
+   "reminded": []
+  },
+  {
+   "id": "210139d8e578584b",
+   "url": "https://zenn.dev/naokimat/articles/a8226c5a1ddc9f",
+   "title": "AIが作った「HTML1枚」のアプリを育てる。直す前にテストで「今の動き」を固定",
+   "category": "community",
+   "importance": 3,
+   "date": "2027-01-02",
+   "slot": "22",
+   "deadline": null,
+   "source": "Zenn（naokimat）／はてなブックマーク",
+   "note": "AI製の試作を壊さず育てる手順。セーブデータの互換性にも通じる",
+   "reminded": []
+  },
+  {
+   "id": "880bbca9c7d2f3d2",
+   "url": "https://togetter.com/li/2794060",
+   "title": "ブラウザで動く「夜行列車で作業する。」。25分＝25km、作業に物語を足すタイマー",
+   "category": "community",
+   "importance": 2,
+   "date": "2027-01-02",
+   "slot": "22",
+   "deadline": null,
+   "source": "X で話題（Togetter）／@yhirai_circle",
+   "note": "タイマーを「旅」に変えるだけで続けたくなる。反応から演出の加減を学べる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261203-22-211836",
-   "slot": "22",
-   "date": "2026-12-03",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/learn-20261204-learn-063629",
    "slot": "learn",
@@ -11495,6 +11488,13 @@
    "slot": "special",
    "date": "2027-01-02",
    "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20270102-22-211452",
+   "slot": "22",
+   "date": "2027-01-02",
+   "count": 6,
    "status": "ok"
   }
  ],
@@ -14691,6 +14691,27 @@
    "level": "応用",
    "area": "dx12",
    "theme": "コピー操作（CopyBufferRegion・CopyTextureRegion・CopyResource）",
+   "date": "2027-01-02"
+  },
+  {
+   "term": "ターゲットプロファイルとエントリポイント（-T / -E）",
+   "level": "基礎",
+   "area": "shader",
+   "theme": "シェーダーのコンパイル（DXC）",
+   "date": "2027-01-02"
+  },
+  {
+   "term": "デバッグ情報と最適化オフ（-Zi / -Fd / -Od）",
+   "level": "発展",
+   "area": "shader",
+   "theme": "シェーダーのコンパイル（DXC）",
+   "date": "2027-01-02"
+  },
+  {
+   "term": "リフレクション情報の分離（-Fre / -Qstrip_reflect）",
+   "level": "応用",
+   "area": "shader",
+   "theme": "シェーダーのコンパイル（DXC）",
    "date": "2027-01-02"
   }
  ],
@@ -19706,7 +19727,7 @@
   "feeling": 260,
   "prompt": 260
  },
- "last_daily_mail": "2027-01-01",
+ "last_daily_mail": "2027-01-02",
  "specials": [
   {
    "date": "2026-11-16",
