@@ -1,71 +1,6 @@
 {
  "items": [
   {
-   "id": "21ede7aaad5d608c",
-   "url": "https://automaton-media.com/articles/newsjp/20261128-481441/",
-   "title": "マイクラで「地球を実寸大」に。2PBは事前生成せず、訪れた場所だけ作る",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-28",
-   "slot": "22",
-   "deadline": null,
-   "source": "AUTOMATON（海外SNSで話題）",
-   "note": "2PBを事前に作らない、オンデマンド生成という発想",
-   "reminded": []
-  },
-  {
-   "id": "71a768e59726ce28",
-   "url": "https://zenn.dev/nexta_/articles/a3ff76a9f98f1c",
-   "title": "Claude Codeを5〜8本並べる人の自作ダッシュボード。「誰の番か」で状態を分ける",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-28",
-   "slot": "22",
-   "deadline": null,
-   "source": "Zenn",
-   "note": "「誰の番か」で分ける、並行作業の見える化の発想",
-   "reminded": []
-  },
-  {
-   "id": "9120df6adbdef7db",
-   "url": "https://tjo.hatenablog.com/entry/2026/11/28/185602",
-   "title": "生成AIで「できた気」になる罠。BCGの実験が示した、能力が身につかない理由",
-   "category": "community",
-   "importance": 3,
-   "date": "2026-11-28",
-   "slot": "22",
-   "deadline": null,
-   "source": "はてなブログ（はてブIT人気）",
-   "note": "AIで成績は上がるのに身につかない。その理由と対策を考える",
-   "reminded": []
-  },
-  {
-   "id": "1e7f81c23ed3d484",
-   "url": "https://automaton-media.com/articles/interviewsjp/20261127-481245/",
-   "title": "『Slay the Spire 2』を142億回プレイしたAI「AlphaDefect」：人間と違う「リスクの取り方」から見えるバランス検証のヒント",
-   "category": "planner",
-   "importance": 4,
-   "date": "2026-11-29",
-   "slot": "learn",
-   "deadline": null,
-   "source": "AUTOMATON",
-   "note": "企画に活かせる視点：AIのプレイ傾向は「強すぎる選択肢」を見つける手がかりになる",
-   "reminded": []
-  },
-  {
-   "id": "71c7aad5f1d4cec4",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "title": "イラストはAIに「コード」で描かせる。SVGなら後から直せる",
-   "category": "ai",
-   "importance": 4,
-   "date": "2026-11-29",
-   "slot": "10",
-   "deadline": null,
-   "source": "Simon Willison's Weblog",
-   "note": "素材をAIに頼むとき、画像ではなく「コード」で出させる発想が学べる",
-   "reminded": []
-  },
-  {
    "id": "00b58e4385b88b96",
    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
    "title": "「この出力はAIの学習に使う」と伝えるとClaude Codeはどう変わるか",
@@ -10444,16 +10379,74 @@
    "source": "4Gamer.net",
    "note": "作品を見せる機会を逆算できる、上半期の予定表",
    "reminded": []
+  },
+  {
+   "id": "cd0aab7e713749d6",
+   "url": "https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/",
+   "title": "スカルプトなしで怪物を作る。Houdiniの「最短経路」で血管状の体を生やす手順",
+   "category": "tech",
+   "importance": 4,
+   "date": "2027-01-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "80 Level",
+   "note": "「最短経路→管→3層」で生き物の体を生やす発想が、そのまま持ち帰れる",
+   "reminded": []
+  },
+  {
+   "id": "505586c9b61745ef",
+   "url": "https://qiita.com/Koukyosyumei/items/74a6b19e0e87fa54a268",
+   "title": "AIに最適化を任せ、正しさは「証明」と「差分テスト」で確かめる。行列積が最大3.4倍",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2027-01-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@Koukyosyumei）",
+   "note": "AIの速い提案を、同じ答えだと確かめる手順まで見せてくれる",
+   "reminded": []
+  },
+  {
+   "id": "17c1a463549aac60",
+   "url": "https://qiita.com/kkwork/items/3fc6c609c520daa91050",
+   "title": "AIへの依頼書を詳しく書いたら、そのままプロンプトになった。落とし穴は「検証」側にある",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2027-01-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "Qiita（@kkwork）",
+   "note": "プロンプトを「書く」より「確かめる」ほうが大変、と気づかせてくれる",
+   "reminded": []
+  },
+  {
+   "id": "ca07ed9e350d65ff",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "title": "2026年のLLMは「ツールをループで回す」年。Simon Willisonが整理した、コーディングエージェントの使い方",
+   "category": "ai_howto",
+   "importance": 3,
+   "date": "2027-01-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "Simon Willison's Weblog",
+   "note": "エージェント時代の「任せ方・確かめ方・お金の管理」が一本でつかめる",
+   "reminded": []
+  },
+  {
+   "id": "a9a36104f3dff597",
+   "url": "https://gafferongames.com/post/snapshot_interpolation/",
+   "title": "ネットの物理ゲームは「状態を送って補間」する。Gaffer on Gamesの『Snapshot Interpolation』",
+   "category": "classic",
+   "importance": 4,
+   "date": "2027-01-02",
+   "slot": "17",
+   "deadline": null,
+   "source": "Gaffer on Games（Glenn Fiedler）",
+   "note": "オンラインの動きがなめらかに見える理由を、数字つきで納得できる",
+   "reminded": []
   }
  ],
  "batches": [
-  {
-   "branch": "claude/inbox-20261203-17-161736",
-   "slot": "17",
-   "date": "2026-12-03",
-   "count": 8,
-   "status": "ok"
-  },
   {
    "branch": "claude/special-20261203-special-181942",
    "slot": "special",
@@ -11493,6 +11486,13 @@
   {
    "branch": "claude/inbox-20270102-10-091631",
    "slot": "10",
+   "date": "2027-01-02",
+   "count": 5,
+   "status": "ok"
+  },
+  {
+   "branch": "claude/inbox-20270102-17-161552",
+   "slot": "17",
    "date": "2027-01-02",
    "count": 5,
    "status": "ok"
@@ -14670,6 +14670,27 @@
    "level": "応用",
    "area": "cpp",
    "theme": "ぶら下がり参照（寿命の切れた参照）",
+   "date": "2027-01-02"
+  },
+  {
+   "term": "CopyBufferRegion",
+   "level": "基礎",
+   "area": "dx12",
+   "theme": "コピー操作（CopyBufferRegion・CopyTextureRegion・CopyResource）",
+   "date": "2027-01-02"
+  },
+  {
+   "term": "CopyTextureRegion（D3D12_TEXTURE_COPY_LOCATION）",
+   "level": "発展",
+   "area": "dx12",
+   "theme": "コピー操作（CopyBufferRegion・CopyTextureRegion・CopyResource）",
+   "date": "2027-01-02"
+  },
+  {
+   "term": "CopyResource と再解釈コピー（Reinterpret Copy）",
+   "level": "応用",
+   "area": "dx12",
+   "theme": "コピー操作（CopyBufferRegion・CopyTextureRegion・CopyResource）",
    "date": "2027-01-02"
   }
  ],
